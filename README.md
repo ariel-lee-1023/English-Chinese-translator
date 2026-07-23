@@ -168,3 +168,6 @@ request; new material generally belongs in a reference file behind a routing tri
 ## License
 
 MIT © 2026 Ariel Lee. [See LICENSE](LICENSE).
+
+This license covers the original text in this repository. It does not extend to any referenced source books, which remain the property of their respective copyright holders.
+
