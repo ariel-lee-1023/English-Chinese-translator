@@ -1,0 +1,61 @@
+name: Validate skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check frontmatter and relative links
+        run: |
+          python - <<'PY'
+          import re, sys, pathlib
+
+          root = pathlib.Path(".")
+          errors = []
+
+          # 1. SKILL.md must exist and carry valid YAML frontmatter.
+          skill = root / "SKILL.md"
+          if not skill.exists():
+              errors.append("SKILL.md is missing from the repository root")
+          else:
+              text = skill.read_text(encoding="utf-8")
+              m = re.match(r"^---\n(.*?)\n---\n", text, re.DOTALL)
+              if not m:
+                  errors.append("SKILL.md does not begin with a --- delimited frontmatter block")
+              else:
+                  fm = m.group(1)
+                  for key in ("name", "description"):
+                      if not re.search(rf"^{key}\s*:", fm, re.MULTILINE):
+                          errors.append(f"SKILL.md frontmatter is missing the '{key}' field")
+
+          # 2. Every relative markdown link must resolve to a real file.
+          link = re.compile(r"\[[^\]]*\]\(([^)#]+?)\)")
+          for md in sorted(root.rglob("*.md")):
+              if "node_modules" in md.parts:
+                  continue
+              for target in link.findall(md.read_text(encoding="utf-8")):
+                  target = target.strip()
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  if not (md.parent / target).exists():
+                      errors.append(f"{md}: broken relative link -> {target}")
+
+          if errors:
+              print("Validation failed:\n")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+
+          print("All checks passed.")
+          PY
