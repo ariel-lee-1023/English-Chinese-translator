@@ -167,4 +167,4 @@ request; new material generally belongs in a reference file behind a routing tri
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT © 2026 Ariel Lee. [See LICENSE](LICENSE).
