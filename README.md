@@ -104,7 +104,9 @@ perform. This is deliberate and load-bearing for pipeline use.
 ├── README.md
 ├── CHANGELOG.md
 ├── LICENSE
-└── .gitignore
+├── NOTICE.md                                 # originality and source-attribution statement
+├── .gitignore
+└── .github/workflows/validate.yml            # link and frontmatter CI check
 ```
 
 The four reference files are **not** loaded on every request. `SKILL.md` contains a routing

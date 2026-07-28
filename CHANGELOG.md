@@ -17,6 +17,17 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Fixed
+- Repository layout now matches the one documented in `README.md` and already referenced by
+  `SKILL.md`. The four reference files sat at the repository root while the preflight router
+  addressed them as `references/…`, so every on-demand load resolved to nothing. Moved into
+  `references/`; no file contents changed.
+- `validate.yml` sat at the repository root, where GitHub Actions never runs it. Moved to
+  `.github/workflows/validate.yml`, the location this changelog already claimed for it.
+- Added the `.gitignore` the layout block already listed.
+- Changelog comparison links pointed at a `<YOUR-USERNAME>` placeholder and the wrong repository
+  name.
+
 ## [1.0.0] — 2026-07-23
 
 Initial public release.
@@ -41,5 +52,5 @@ Initial public release.
 - Repository scaffolding: `README.md`, `LICENSE`, `.gitignore`, this changelog, and a link
   and frontmatter check in `.github/workflows/`.
 
-[Unreleased]: https://github.com/<YOUR-USERNAME>/chinese-english-master-translator/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/<YOUR-USERNAME>/chinese-english-master-translator/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/English-Chinese-translator/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/English-Chinese-translator/releases/tag/v1.0.0
