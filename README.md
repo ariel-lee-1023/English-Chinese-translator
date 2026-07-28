@@ -48,7 +48,7 @@ restore English given-before-new information flow.
 Clone the repo, or download it as a ZIP and unpack it.
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/chinese-english-master-translator.git
+git clone https://github.com/ariel-lee-1023/English-Chinese-translator.git
 ```
 
 **Claude Code / Claude Desktop** — place the folder in your skills directory so that
