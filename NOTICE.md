@@ -9,8 +9,7 @@ It reproduces no substantial portion of any copyrighted source work.
 
 Source works are named for two purposes only: attribution and verification.
 What is distilled here is **structure** — frameworks, decision rules, and
-named terminology — not expression. No prose, sentences, or expressive
-language from source works has been reproduced.
+named terminology — not expression. No substantial source passages are reproduced; short terminology or illustrative phrases may remain where needed for analysis.
 
 Framework names and named terminology are preserved exactly as they appear
 in the originals. Paraphrasing them would break traceability to the source
@@ -24,4 +23,4 @@ granted or implied by their citation here.
 
 ## Contributor
 
-Contributed by [@ariel-lee-1023](https://github.com/ariel-lee-1023).
+Original synthesis by Ariel Lee ([ariel-lee-1023](https://github.com/ariel-lee-1023)).

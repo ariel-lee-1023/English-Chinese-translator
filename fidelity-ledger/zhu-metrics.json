@@ -1,0 +1,143 @@
+{
+  "source_sha256": "3d4a3d713a94543f4779163247d0fec4fbe54d5eeac67299dea5b423a9f1870d",
+  "pdf_pages": 820,
+  "sample_pages": [
+    47,
+    55,
+    93,
+    101,
+    139,
+    147,
+    193,
+    201,
+    246,
+    254,
+    299,
+    307,
+    362,
+    370,
+    421,
+    429,
+    460,
+    468,
+    512,
+    520,
+    568,
+    576,
+    618,
+    626
+  ],
+  "sample_page_cjk": {
+    "47": 440,
+    "55": 441,
+    "93": 459,
+    "101": 401,
+    "139": 453,
+    "147": 480,
+    "193": 414,
+    "201": 480,
+    "246": 447,
+    "254": 387,
+    "299": 293,
+    "307": 469,
+    "362": 359,
+    "370": 448,
+    "421": 406,
+    "429": 360,
+    "460": 423,
+    "468": 461,
+    "512": 442,
+    "520": 282,
+    "568": 406,
+    "576": 438,
+    "618": 315,
+    "626": 420
+  },
+  "sample_cjk": 9924,
+  "lengths": {
+    "clause": {
+      "segments": 764,
+      "mean_cjk": 12.19,
+      "median_cjk": 12.0
+    },
+    "sentence": {
+      "segments": 243,
+      "mean_cjk": 35.42,
+      "median_cjk": 33
+    }
+  },
+  "counts": {
+    "的的": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "被": {
+      "occurrences": 15,
+      "per_10000_cjk": 15.11
+    },
+    "但": {
+      "occurrences": 23,
+      "per_10000_cjk": 23.18
+    },
+    "可是": {
+      "occurrences": 11,
+      "per_10000_cjk": 11.08
+    },
+    "不過": {
+      "occurrences": 14,
+      "per_10000_cjk": 14.11
+    },
+    "然而": {
+      "occurrences": 5,
+      "per_10000_cjk": 5.04
+    },
+    "使得": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "從而": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "進而": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "乃至": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "罷了": {
+      "occurrences": 0,
+      "per_10000_cjk": 0.0
+    },
+    "而已": {
+      "occurrences": 1,
+      "per_10000_cjk": 1.01
+    },
+    "雖然": {
+      "occurrences": 16,
+      "per_10000_cjk": 16.12
+    },
+    "儘管": {
+      "occurrences": 3,
+      "per_10000_cjk": 3.02
+    },
+    "或許": {
+      "occurrences": 2,
+      "per_10000_cjk": 2.02
+    },
+    "也許": {
+      "occurrences": 4,
+      "per_10000_cjk": 4.03
+    }
+  },
+  "limitations": [
+    "24 purposively spaced pages, not a representative whole-book corpus.",
+    "Native PDF text includes quotations, proper names, captions and apparatus on the sampled pages; no complete OCR correction.",
+    "Substring counts are not syntactic or semantic annotation (但 also counts 但是).",
+    "No aligned English source; no causal claims about translation transformations.",
+    "Clause/sentence boundaries are operational punctuation splits, not linguistic parses.",
+    "Old 175k-character / 463-page selection and code unavailable; previous figures not reproduced."
+  ]
+}

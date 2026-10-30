@@ -1,0 +1,282 @@
+{
+  "sources": {
+    "pellatt": {
+      "lines": 8401,
+      "output_budget": 8912
+    },
+    "zhang": {
+      "lines": 11143,
+      "output_budget": 7800
+    },
+    "baer": {
+      "lines": 14257,
+      "output_budget": 7269
+    }
+  },
+  "reads": [
+    {
+      "source": "pellatt",
+      "start": 155,
+      "end": 200,
+      "tokens": 427,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    },
+    {
+      "source": "pellatt",
+      "start": 2080,
+      "end": 2225,
+      "tokens": 2757,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    },
+    {
+      "source": "pellatt",
+      "start": 2530,
+      "end": 2625,
+      "tokens": 1321,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    },
+    {
+      "source": "pellatt",
+      "start": 3150,
+      "end": 3350,
+      "tokens": 3445,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    },
+    {
+      "source": "pellatt",
+      "start": 3510,
+      "end": 3725,
+      "tokens": 3587,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    },
+    {
+      "source": "zhang",
+      "start": 3896,
+      "end": 3938,
+      "tokens": 720,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 4250,
+      "end": 4440,
+      "tokens": 3043,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 4778,
+      "end": 4825,
+      "tokens": 773,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 1130,
+      "end": 1240,
+      "tokens": 1829,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 3250,
+      "end": 3390,
+      "tokens": 2788,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 5570,
+      "end": 5680,
+      "tokens": 1785,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 13423,
+      "end": 13520,
+      "tokens": 1954,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 3326,
+      "end": 3358,
+      "tokens": 587,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 7480,
+      "end": 7560,
+      "tokens": 1358,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 9670,
+      "end": 9735,
+      "tokens": 1092,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 11490,
+      "end": 11580,
+      "tokens": 1499,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 13520,
+      "end": 13578,
+      "tokens": 1118,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 4140,
+      "end": 4208,
+      "tokens": 1097,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 2368,
+      "end": 2432,
+      "tokens": 1082,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 8480,
+      "end": 8528,
+      "tokens": 811,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 9065,
+      "end": 9110,
+      "tokens": 766,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 10373,
+      "end": 10445,
+      "tokens": 1268,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "zhang",
+      "start": 10522,
+      "end": 10565,
+      "tokens": 741,
+      "reason": "targeted source verification and gap filling",
+      "question": "What qualifies cross-modal omission, and which omitted rhetorical model or empirical limitations change the decision?",
+      "resolution": "Added the three-dimension/four-strategy model, available-mode condition, dynamic-video method and non-monotonic gaze result. See coverage audit."
+    },
+    {
+      "source": "baer",
+      "start": 13280,
+      "end": 13355,
+      "tokens": 2264,
+      "reason": "targeted source verification and gap filling",
+      "question": "Do English-side genre observations and exceptions justify mandatory additions or deletions?",
+      "resolution": "Corpus patterns are conditional; the thank-you, image-manual and servings exceptions limit categorical move rules. See coverage audit."
+    },
+    {
+      "source": "pellatt",
+      "start": 2870,
+      "end": 2930,
+      "tokens": 853,
+      "reason": "targeted source verification and gap filling",
+      "question": "Which source conditions qualify naturalization, and what operational content was omitted from the specialist/business chapters?",
+      "resolution": "Retained technical repetition, legal scope and institutional register; added business modality, party identity and structural invariants. See coverage audit for exact spans."
+    }
+  ],
+  "token_measurement": "Approximate: CJK characters plus non-CJK characters / 4; not provider token usage.",
+  "limitations": [
+    "Ranges describe requested source spans; some long tool outputs were truncated. They are not proof that each line was inspected.",
+    "Token totals are conservative text-size estimates, not tokenizer or provider measurements.",
+    "Metadata and qualitative PDF inspections are recorded separately below."
+  ],
+  "pdf_inspections": {
+    "source": "zhu",
+    "text_pages": [
+      5,
+      10,
+      41,
+      43,
+      44,
+      45,
+      49,
+      91,
+      93,
+      299,
+      419,
+      420,
+      421,
+      626,
+      671,
+      691,
+      692,
+      693,
+      819,
+      820
+    ],
+    "rendered_pages": [
+      91,
+      419,
+      421,
+      819,
+      820
+    ],
+    "statistical_sample": "zhu-metrics.json; 24 computed pages, not all semantically read"
+  }
+}

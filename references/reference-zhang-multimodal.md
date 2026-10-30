@@ -1,10 +1,10 @@
 # Multimodal Approaches to Chinese-English Translation and Interpreting — ed. Zhang Meifang & Feng Dezheng (William) (Routledge, 2021)
 
-**Format**: md | **Sections**: introduction + 8 case-study chapters | **Depth**: study | **Direction**: C↔E, mostly C→E outbound
+**Format**: md | **Sections**: 9 (introduction + 8 case-study chapters) | **Depth**: study | **Direction**: C↔E, mostly C→E outbound
 
 ## Mental Model (read first)
 
-A text rarely travels alone. Meaning is orchestrated across modes — language, image, typography, gesture, sound, layout — and translation therefore involves shifts not only *within* language but *between* modes. Two consequences follow. First, the translator can deliberately move meaning across the mode boundary: drop a verbal element the picture already carries, add punctuation to carry a vocal quality, compensate a cultural loss with an image. Second, paratext — covers, titles, blurbs, illustrations, design — frames reception **before** the body text is read, and is often where a translation does its most consequential work.
+A text rarely travels alone. Meaning is orchestrated across modes — language, image, typography, gesture, sound, layout — and translation therefore involves shifts not only *within* language but *between* modes. Two consequences follow. First, translation may move meaning across the mode boundary, provided the target mode actually carries the relevant function and the commission permits the change. A described editorial or subtitling intervention is not automatic permission to omit source wording or create an image. Second, paratext — covers, titles, blurbs, illustrations, design — frames reception **before** the body text is read, and is often where a translation does its most consequential work.
 
 ---
 
@@ -83,11 +83,23 @@ Starting point is Delabastita's model of semiotic shifts across codes, derived f
   - Covers, illustrations, blurbs and jacket design are usually controlled by **patrons or publishing agencies**, so they tell you about the production and reception conditions of the translated work rather than about the translator.
 - **Practical rule**: when you are asked to translate "the book", establish which paratextual elements are within your remit and which are the publisher's. Your title may not survive; your footnotes may.
 
+### Ch. 3 — Intersemiotic translation of rhetorical figures in *The Art of War*
+
+**Author and locator:** Luo Tian (Kevin), pp. 66–89; especially §2.4, §3.2 and the concluding discussion. This chapter supplies a different model from Chapter 1's subtitle shifts; keep the two inventories distinct.
+
+- **Rhetorical figure (RF):** a patterned deviation from expectation that carries expressive or persuasive effect beyond literal statement. Recognize the effect before equating the words with the picture.
+- **Three dimensions:** (1) **semiotic resource**, such as words, sounds, shapes or colors; (2) **logic-semantic relation**, categorized as identity, similarity, difference, opposition or negation; (3) **deviational operation**, categorized as juxtaposition, suppression, substitution, destabilization or fusion.
+- **Operations:** juxtaposition places units together, enabling parallelism/anaphora; suppression leaves an inferable unit unexpressed; substitution replaces one unit with another; destabilization disrupts order or scale; fusion conjoins units so their interaction carries the effect. These are analytic categories, not instructions to alter a user's media.
+- **Four transfer strategies:** **equivalence** retains a counterpart figure across modes; **replacement** uses another type of figure for a related effect; **omission** removes a figure or renders it plainly; **addition** introduces a figure absent from the source. Distinguish the disappearance of wording from the disappearance of its rhetorical function.
+- **Method:** align source sentence, target sentence and visual episode; where the mapping is not one-to-one, prioritize the episode. Identify the source RF in all three dimensions, identify its target realization, then compare rather than inferring a shift from one side alone.
+- **Boundary:** visual resources do not necessarily reproduce phonetic rhyme or alliteration; abstract and concrete concepts may be easy to juxtapose verbally but hard to draw. The case establishes both transfer possibilities and failures. Do not claim that an image automatically compensates every verbal loss.
+- **Use for this skill:** preserve parallelism, antithesis, contrast or irony where it is doing work. With actual accompanying visuals, check whether the figure remains in the words, moves to the image, changes type or is absent. Without those visuals, translate the textual effect and do not invent an intersemiotic equivalence.
+
 ### Chs. 4–5 — Reshaping a figure; book covers as interpretation
 
 - Heroic image reconstruction (Monkey King) and the visual re-presentation of a canonical Western text in Chinese editions (Hamlet covers) both demonstrate that **the same narrative acquires different interpersonal positioning through visual choice alone**.
 - Observed pattern worth carrying into practice: participants shown **without eye contact with the viewer and in long shot** are positioned as objects of contemplation rather than as figures addressing the reader — a distance the accompanying blurb or caption can either reinforce or contradict.
-- **Anti-pattern — text/image contradiction**: cover copy that speaks intimately to the reader over an image that holds the reader at long-shot distance produces an incoherent transaction.
+- **Interpret disagreement before repairing it:** differing verbal and visual perspectives can create irony, tension or an intended audience relationship. Diagnose accidental contradiction separately; text translation does not authorize redesigning the cover.
 
 ### Ch. 6 — Metaphor across modes (Belt and Road discourse)
 
@@ -100,28 +112,28 @@ Starting point is Delabastita's model of semiotic shifts across codes, derived f
 ### Ch. 7 — Corpus-assisted multimodal analysis of promotional material
 
 - Combines corpus analysis of the verbal layer with multimodal analysis of the visual layer for city and event promotion — the methodological bridge between this volume and corpus-based genre work.
-- **Practical consequence for promotional translation**: verbal frequency patterns and visual salience patterns should be checked *against each other*. Promotional copy whose high-frequency lexis does not match what the images make salient is internally incoherent, and translating the words faithfully will preserve the incoherence.
+- **Method and boundary (§4, pp. 175–176):** pair verbal frequency/concordance and transitivity analysis with timestamped video analysis. The chapter supplements static visual grammar with Baldry and Thibault's micro/macro transcription because static-image categories alone cannot capture dynamic video. Shared themes can coexist with mode-specific emphases; a frequency/salience mismatch is not automatically incoherence. This case concerns selected official Macao promotional material, not every tourism genre.
 
 ### Ch. 8 — Non-verbal paralanguage in consecutive interpreting (the one empirical study)
 
 - **Setup**: a videotaped mock conference with one speaker and nine qualified student interpreters; analysis of the speaker's verbal speech and paralanguage, the interpreters' gaze, and their output. Framework: SFL plus Martin & Zappavigna's social-semiotic account of paralanguage; focus on **interpersonal meaning**.
 - **Theoretical basis**: process models of interpreting explicitly recognise multimodal input from verbal and non-verbal channels — intonation, facial expression, gesture and other visual means — and hold that interpreters must process acoustic and visual signs **together** to transfer the speaker's intended meaning. Context is what is "with the text" and goes beyond what is said and written to the total environment in which a text unfolds.
-- **Finding**: non-verbal para-linguistic elements **facilitate** rendition. Interpreters with **more frequent eye contact with the speaker during the input stage presented meaning more accurately and more completely** than those without.
-- **Honest limits stated by the authors**: the exact relationship between capturing paralanguage and interpersonal meaning transfer in output **remains to be explored**; the sample is small and single-experiment; prosodic features and further process variables were not modelled. Treat the finding as directionally supported, not established.
+- **Finding**: the selected comparisons suggest that non-verbal para-linguistic elements can facilitate rendition. Interpreters with **more frequent eye contact with the speaker during the input stage presented meaning more accurately and more completely** than those without.
+- **Counterexample and limits (discussion, pp. 213–214):** the low-gaze case slightly outperformed the middle-gaze case, and some meaning was recovered without gaze. This prevents a simple dose-response or causal rule. **Honest limits stated by the authors**: the exact relationship between capturing paralanguage and interpersonal meaning transfer in output **remains to be explored**; the sample is small and single-experiment; prosodic features and further process variables were not modelled. Treat the finding as directionally supported, not established.
 - **Implication**: an interpreter's visual access to the speaker is a working condition, not a courtesy — relevant to booth placement, remote-interpreting setups, and professional guidelines.
 
 ---
 
 ## Worked Example (study depth)
 
-**Task**: subtitle a costume-drama exchange in which a subordinate greets a superior with an elaborate self-deprecating formula while bowing, and the superior replies with a curt monosyllable delivered at high pitch, followed by a modal particle.
+**Constructed synthesis of Chapter 1's separate cases, not a verbatim single source scene. Task:** subtitle a costume-drama exchange in which a subordinate greets a superior with an elaborate self-deprecating formula while bowing, and the superior replies with a curt monosyllable delivered at high pitch, followed by a modal particle.
 
 **Bottom-up subtitle**: renders the self-deprecating formula in full, glosses the status term, translates the monosyllable flatly, and drops the particle as untranslatable. Result: a subtitle that is too long to read in the available time, redundant against the picture, and interpersonally flat.
 
 **Intersemiotic procedure:**
 
 1. **Inventory what each mode is already carrying.** The bow carries status differential and deference. The high pitch carries the superior's irritation. The modal particle carries the same attitudinal colouring the pitch does. The costume and setting carry period.
-2. **Apply Omission where a non-verbal mode duplicates the verbal.** The humbling self-designation goes, because the bow is on screen doing that work for a viewer of any culture. This is not loss — it is avoiding double-marking.
+2. **Apply Omission where a non-verbal mode duplicates the verbal.** The humbling self-designation goes, only if the bow is actually visible to the target audience and its deferential function is sufficiently legible in this context. Cultural interpretation and accessibility cannot be assumed. If that condition fails, retain a verbal cue.
 3. **Apply Addition where a source mode has no target-language home.** The para-verbal pitch has no lexical slot in English; an **exclamation mark** gives it one. Interpersonal relations conveyed by the salute get a lexical anchor: *sir*.
 4. **Apply Omission + Addition to the particle.** The particle is dropped and its attitudinal load is absorbed by the punctuation already added — one meaning, one carrier, no residue.
 5. **Apply Typographic Transformation if needed.** Had the same speaker's inner thought followed, italics would mark it off from spoken subtitle.
@@ -135,17 +147,17 @@ Starting point is Delabastita's model of semiotic shifts across codes, derived f
 ## Decision Rules & Judgment
 
 - **Inventory the modes before translating.** Ask of every meaning-bearing element: is another mode already carrying this for the target viewer?
-- **Omit what the picture already says.** Duplicating a visible gesture in words is redundancy, not fidelity.
+- **Omission requires verified redundancy and a suitable target channel.** Without the image, or in a transcript/description for users who cannot access it, preserve necessary verbal meaning.
 - **Add where a source mode has no target home.** Punctuation is the cheapest carrier for para-verbal meaning; an addressing term is the cheapest carrier for interpersonal positioning conveyed by gesture.
 - **Modal particles and repetition are prime Omission + Addition candidates** — drop the element, relocate its load.
-- **Italicise inner monologue and on-screen written text** to keep them distinct from spoken subtitle.
+- **Use the supplied platform's conventions** to distinguish inner monologue, on-screen text and speech; italics are the chapter's observed technique, not universal subtitle syntax.
 - **Reserve Compensation for genuinely stranded meaning**, and prefer verbal explanation where an added image would over-determine the scene.
-- **Never let wording contradict an accompanying image.** Check text–image agreement before finalising captions, blurbs and cover copy.
+- **Check the function of text–image agreement or disagreement.** Preserve intentional irony; do not manufacture visual evidence or silently repair the source by changing its claims.
 - **Match deixis to the real spatial relationship** — *above*, *左圖*, *the figure on the left*, *the red button* must still point where the layout actually points after translation.
 - **Read a layout for information value, salience and framing** before deciding what the caption must foreground: centre/margin, top/bottom, size/focus/colour contrast, connection/disconnection.
 - **In political and promotional material, look for the metaphor in the visual before concluding it was dropped.** Check whether selection, rearrangement or foregrounding has relocated it.
 - **Establish paratextual remit early.** Titles, covers and blurbs are usually the publisher's; notes, prefaces and afterwords are usually where a translator's own strategy can legitimately appear.
-- **For interpreting: preserve visual access to the speaker.** The one empirical study here supports it, with its limits acknowledged.
+- **Treat the interpreting chapter as bounded supporting evidence** for attending to available nonverbal cues, not a new interpreting/coaching task or proof that more gaze causes better translation.
 
 ## Key Takeaways
 
@@ -154,4 +166,4 @@ Starting point is Delabastita's model of semiotic shifts across codes, derived f
 3. Paratext is a zone of **transaction**, not decoration; peritext sits inside the volume, epitext outside, and the two are usually controlled by different agents.
 4. Omission is a legitimate and often correct move when a non-verbal mode is already carrying the meaning for the target audience.
 5. In political discourse a metaphor may migrate from words into images via literal translation, selection, rearrangement and foregrounding — driven by context and socio-political constraint, not linguistic difficulty.
-6. Interpreters who watch the speaker render meaning more accurately and completely — supported, but on a small sample the authors themselves flag.
+6. Gaze and meaning transfer were associated in selected comparisons; counterexamples and the small sample prevent a general causal rule.

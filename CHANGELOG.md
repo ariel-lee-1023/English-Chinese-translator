@@ -17,6 +17,18 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Added — 2026-10-30
+- Expanded Pellatt & Liu coverage of technical consistency, legal clause scope, and the previously omitted business chapter: obligations, party identity, deadlines and forensic revision.
+- Added English-side genre comparisons and exceptions to the Baer & Mellinger reference, including thank-you letters without an action request and image-organized manuals.
+- Added Luo Tian's rhetorical-figure model and cross-modal transfer limits; qualified gaze findings and dynamic-video analysis.
+- Added `fidelity-ledger/` with source hashes, targeted reading/coverage records, reproducible Chinese-side style sampling and an eight-task acceptance suite. Controlled model comparisons remain unrun.
+
+### Changed — 2026-10-30
+- Preserved the translation-only task, American English C→E default, and Traditional Chinese/Taiwan E→C default. Clarified the existing distinction between source text and explicit user controls.
+- Replaced universal passive, clause-length and connective prohibitions with context-sensitive fidelity rules. Genre and multimodal methods no longer imply permission to invent, delete or redesign content.
+- Replaced unverifiable whole-book style rates with a bounded 24-page observation; no claim of aligned English–Chinese transformations.
+- Reworked the README around the translator's reasoning and preserved existing repository architecture. Corrected the discovery alias to match the unchanged skill slug; retained the existing local AGENTS instructions.
+
 ### Fixed
 - Repository layout now matches the one documented in `README.md` and already referenced by
   `SKILL.md`. The four reference files sat at the repository root while the preflight router

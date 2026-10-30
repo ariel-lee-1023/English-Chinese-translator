@@ -1,10 +1,10 @@
 # Translating Texts: An Introductory Coursebook on Translation and Text Formation — ed. Brian James Baer & Christopher D. Mellinger (Routledge, 2020); Chinese sections by Sanjun Sun
 
-**Format**: md | **Sections**: intro + 6 text-type chapters + 2 appendices | **Depth**: study | **Direction**: bidirectional, corpus-based
+**Format**: md | **Sections**: 7 chapters (introduction + 6 text types), plus 2 appendices | **Depth**: study | **Direction**: bidirectional, corpus-based
 
 ## Mental Model (read first)
 
-The novice translates small units and produces translationese; the professional processes top-down, where "the top" is **the text as a whole**. The cure is not more vocabulary but *textual competence* — knowing how texts are made, and how they are made **differently** across languages. Every genre has conventions that can be verified empirically from a corpus rather than guessed at, and those conventions, not the source's sentence boundaries, tell you what the target text must contain and in what order. Translation is entering the protocols of a specific text, not applying the general laws of a language.
+The novice translates small units and produces translationese; the professional processes top-down, where "the top" is **the text as a whole**. The cure is not more vocabulary but *textual competence* — knowing how texts are made, and how they are made **differently** across languages. Every genre has conventions that can be verified empirically from a corpus rather than guessed at, and those conventions inform the target reader's expectations. A corpus description is evidence about a sample and context, not authority to alter the supplied content or layout. Translation is entering the protocols of a specific text, not applying the general laws of a language.
 
 ---
 
@@ -38,7 +38,7 @@ The novice translates small units and produces translationese; the professional 
 
 - **Register** (Halliday & Hasan) = **field** (content, the domain of discourse a text belongs to) + **mode** (how language is used — e.g. written-to-be-read, or written to document events) + **tenor** (relationship between author and audience — expert-to-nonexpert, or a difference in power or social standing).
 - **Rhetorical move** (Swales, Bhatia): a conventional structural part of a text. Moves differ across text types and genres and may be **mandatory or optional** in a given type. A greeting is a mandatory move in a business letter.
-- **Practical consequence**: mandatory target-language moves must appear even if absent from the source; source-only moves may be dropped; **move order frequently differs between languages** even when move content matches.
+- **Application boundary:** the book discusses adding, omitting and reordering moves in purpose-led translation. In this skill's default task, use that knowledge to interpret and phrase existing moves; preserve supplied content and structure. New facts or whole-document adaptation require an explicit remit and verified material. “Mandatory” describes a genre model or observed corpus, not a universal property of the language.
 
 **3. What texts are *made of* (lexis + cohesion)**
 
@@ -53,15 +53,17 @@ The novice translates small units and produces translationese; the professional 
 A corpus is a large collection of **authentic** texts gathered electronically according to a specific set of criteria and **representative** of the variety under investigation. Four defining factors: selection criteria, **authenticity**, size, and storage.
 
 - **Authenticity**: use naturally occurring language. **Steer away from ad hoc documents designed with a pedagogical purpose** — their language has been tweaked and simplified to teach a concept and is therefore artificial.
-- **Size is purpose-relative**: for specialised (LSP) corpora, ~10,000 words can yield more relevant results than a 100-million-word general corpus. Relevant data can come from a few texts; **two or three occurrences of a lexical pattern in a specialised corpus are enough to validate a hypothesis**.
+- **Size is purpose-relative**: for specialised (LSP) corpora, ~10,000 words can yield more relevant results than a 100-million-word general corpus. Relevant data can come from a few texts; **the cited guideline treats two or three lexical occurrences as useful support for a hypothesis**. This is a working heuristic for a narrowly selected corpus, not statistical proof of a universal convention.
 - **Working guidelines used throughout the book**: ~10,000 words; **full texts, not excerpts** (excerpts may omit features definitive of the text type); ~10 texts by a **wide range of authors** so the corpus represents the discourse community rather than a few individuals; a defined medium (here, written-to-be-read); one subject area and one text type per corpus; **authorship by acknowledged members of the subject field**, avoiding anonymous sources.
+- **Language, locale and date:** Appendix B specifies original target-language texts rather than translations, matching region/country, and recent publication (ideally the past year, expanding to three–five years when needed). Mainland Chinese samples cannot establish Taiwanese vocabulary by conversion to Traditional characters alone.
+- **CARS checklist:** Credibility, Accuracy, Reasonableness and Support assess source trustworthiness, currency/completeness, balance and evidential support. Retain the selection criteria alongside conclusions; avoid silently treating many copies of one template as independent support.
 - **Storage electronic**, so frequency lists and concordances can make patterns stand out that manual reading will not.
 
 ### Text type 1 — Recipes (Chinese corpus: 40 recipes, ~255 characters average)
 
 - **Mandatory moves**: 菜名 (title) → 材料／用料／食材明細 (ingredients; 材料 clearly preferred) → 做法／步驟 (directions; 做法 preferred). Move 2 typically has sub-moves 主料 / 輔料 / 調料.
 - **Optional moves**: 菜譜簡介 (features, before ingredients), 烹飪難度, 烹飪時間, 小訣竅／小竅門／烹飪技巧 (tips, usually at the end), 使用的廚具.
-- **Chinese–English delta**: Chinese recipes typically **lack** servings, author's name, date, and nutritional information. These moves are not vital to a Chinese recipe's success — so E→C may drop them, and C→E may need to supply them.
+- **Chinese–English delta**: Chinese recipes typically **lack** servings, author's name, date, and nutritional information. Their absence in this sample does not authorize deletion from an E→C source or invention in C→E.
 - **Register**: field = cooking, evidenced by frequency (適量, 放入, 分鐘, 少許, 洗淨, 翻炒, 生抽, 備用). Mode = written-to-be-read, consulted during the activity, no dialogue, none of the fillers and pauses of speech. Tenor = both equal and unequal; expert authorship but an audience that may or may not be expert, which shows in the deliberately **non-technical** cooking vocabulary. Function = informative with a degree of conative language.
 - **Micro-features**: imperative mood almost throughout the directions; 我 and 你 rare. **Reference rare**; among demonstratives only a handful genuinely function referentially (這, 這一步, 第一步, 這道菜) and *that / those / these / there* equivalents do not appear at all. **Substitution rare** (a few 其他). **Ellipsis is the workhorse** — subjects and objects are optional where context implies them, and simple sentences beginning with a verb are the norm. Conjunctions are less frequent than in English (然後, 接著, 並, 如果, 所以…), partly because a numbered step list removes the need for them. **Lexical repetition is arguably the most common form of cohesion in Chinese**, appearing repeatedly in compound sentences here.
 - **Noun domains**: ingredients (辣椒, 料酒, 生抽), quantities (適量, 少許), time (分鐘, 小時). Verbs cluster tightly: 放入, 加入, 倒入, 洗淨, 翻炒, 攪拌.
@@ -77,7 +79,7 @@ A corpus is a large collection of **authentic** texts gathered electronically ac
 
 - **Mandatory moves**: 博物館名稱 / 開放時間 / 門票情況 / 預約參觀・聯繫電話 (預約參觀 strongly preferred) / 地址.
 - **Optional moves**: 所屬分類, 路線, 博物館介紹, 注 (tips, usually last), 入館要求.
-- **Chinese–English delta**: Chinese museum guides typically **omit** services, parking, and security/accessibility information — moves that English-language guides commonly treat as necessary. This is the sharpest add-on-translation case in the book: **C→E for a real institution will usually need these supplied from the client, not invented.**
+- **Chinese–English delta**: Chinese museum guides typically **omit** services, parking, and security/accessibility information — moves that English-language guides commonly treat as necessary. This is the sharpest add-on-translation case in the book: **an explicitly commissioned adaptation may need client-supplied facts. Ordinary translation retains the actual source and adds no invented facilities.**
 - **Lexis**: 博物館, 開放, 參觀, 時間, 預約, 免費, 地址, 閉館, 門票, 展覽, 歷史, 文化, 開館, 位於 — visiting information, institutional introduction, and solicited action.
 
 ### Text type 4 — Patient education materials (Chinese corpus: 9 texts)
@@ -105,46 +107,53 @@ A corpus is a large collection of **authentic** texts gathered electronically ac
 
 ---
 
+### English-side comparison: check both corpora, not just the Chinese inventory
+
+**Locator:** the ENGLISH subsections of Chapters 2–7; Chinese analyses by Sanjun Sun. English analyses are credited in the volume to Jeffrey Killman and Leonardo Giannossa. The six genres are samples of particular domains and publication settings, not timeless national templates.
+
+| Genre | English evidence | Translation decision and exception |
+|---|---|---|
+| Recipes, Ch. 2, pp. 18–19 | 25 recipes; title, servings, ingredients and preparation are described as core moves; the prose reports servings in 24/25 despite the initial mandatory label. Author, date and nutrition are optional. | Preserve quantities, sequence and yield when supplied. Do not infer portions from ingredient amounts or delete nutrition because the Chinese sample often lacks it. |
+| Manuals, Ch. 3, pp. 60–63 | Installation for experts, operating leaflets for mixed audiences, user manuals for lay readers; warnings in 10/10 English manuals, contents in 9/10. One image-organized manual supplies access through labeled images. | Match product, user and task, preserve warning force and steps. A long manual is often consulted nonlinearly; each instruction must keep its referent clear. A table of contents is not an unconditional requirement. |
+| Museum guides, Ch. 4, pp. 106–107 | 12 guides; visiting information in all, mission explicit in five; some guides assume the reader is already onsite. Parking appears in certain cases. | Distinguish an onsite guide from a pre-visit webpage. No generic expectation establishes the actual institution's hours, access, services or parking. |
+| Patient education, Ch. 5, pp. 141–144 | 12 brochures; informative title in all, symptoms/consequences and treatment/remedies in 11, causes/risk factors in six. | Preserve the actual advice and uncertainty. Plain wording must remain actionable and understandable; do not supplement missing treatment sections with medical advice. |
+| News, Ch. 6, pp. 183–186 | 10 articles; the lead foregrounds essential information, with decreasing importance afterward; a quote can perform explanatory work. Headline omission of articles/auxiliaries is common. | Preserve attribution, allegation versus established claim, and the relation between caption and article. Do not export headline grammar into the body or rearrange supplied paragraphs without adaptation instructions. |
+| Business letters, Ch. 7, pp. 220–221 | 33 letters; sender/receiver addresses, greeting, purpose, elaboration, soliciting action, closing and signature form the stated pattern. Three thank-you letters omit soliciting action. | Identify the speech act before the template. A thank-you letter need not become a request; a source without addresses does not authorize inventing them. |
+
+**Understandability versus actionability (Chapter 5 introduction):** the book discusses PEMAT as attention to comprehension (organization, layout, vocabulary and visuals) and ability to act (manageable steps, tools and concrete directions). Use this distinction internally to avoid a fluent but unusable instruction. It is not a claimed current clinical standard or a reason to expand this skill into patient counseling.
+
+### Appendix A — assessment, kept subordinate to fidelity
+
+The volume includes a sample grading rubric. Its classroom scoring is not this skill's output format. An internal review can distinguish genre/function, register, cohesion and local accuracy; no quality score or explanatory report is appended to a translation. The full rubric is not reproduced or presented as an independently validated benchmark.
+
 ## Worked Example (study depth)
 
-**Task**: translate a Chinese museum guide into English for a real institution's website.
+**Source-grounded reconstruction: the English business-letter corpus, Chapter 7, pp. 220–221.** Start from the apparent rule that a business letter solicits action. The actual analysis includes three thank-you letters without that move. First identify the letter's act (thanking rather than requesting); then recognize that the absence serves its purpose. Translate the gratitude and closing naturally, preserving the supplied structure, without inserting a request merely to complete a template.
 
-A bottom-up translator renders the five Chinese moves in order and stops: name, opening hours, admission, booking line, address. The English text is grammatical and complete relative to the source — and fails as an English museum guide.
-
-**Top-down procedure:**
-
-1. **Establish the target-genre move set from a parallel-text corpus.** Ten full English museum guides, from ten institutions, written by acknowledged members of the field — not tourism blogs, not pedagogical samples. Two or three recurrences are enough to establish a pattern.
-2. **Compare inventories.** The Chinese source has all five obligatory Chinese moves. The English corpus additionally treats **services, parking, and security/accessibility** as expected — moves the Chinese corpus systematically lacks because they are not vital to a Chinese guide's success.
-3. **Diagnose the gap as a move gap, not a wording gap.** No amount of better English on the existing five moves fixes a visitor who cannot find out whether the building is step-free.
-4. **Act on the gap correctly.** These are *facts about the institution*, not linguistic material — so they are **queried from the client**, never inferred. Where the client cannot supply them, the omission is flagged rather than papered over.
-5. **Re-order to target convention.** English guides typically front practical visit-planning information; the Chinese preference for 預約參觀 as the contact move reflects a booking culture that may need re-framing as general enquiries.
-6. **Re-weave cohesion.** The Chinese source relies on lexical repetition and ellipsis; English will want reference chains and articles. Do not transplant the repetition.
-7. **Check register.** Field is the institution; mode written-to-be-read-before-visiting; tenor institution-to-visitor. Function is informative with a strong conative component — it wants people to come.
-
-**The general lesson**: the unit of translation is the text, so a translation can be wrong at the level of *what the document contains* while being right at every sentence.
+This example changes the decision: genre analysis must be corrected by the particular text and the corpus's exceptions. It is a reconstruction of the book's reported comparison, not a new client corpus collected for this repository.
 
 ---
 
 ## Decision Rules & Judgment
 
-- **Before translating a recognisable genre, establish its target-language move set** — from parallel texts, not memory. Mandatory target moves must appear; source-only moves may go.
+- **Use authentic comparable texts to test a genre hypothesis when research is needed.** They guide wording and structure within the requested remit; their move inventory cannot override source fidelity.
 - **Move content matching does not imply move order matching.** Check the order separately.
-- **When a target move has no source content, query the client. Never invent facts to fill a structural slot.**
-- **Ten full texts, ten authors, ~10,000 words** is enough for a specialised corpus. Two or three occurrences validate a pattern.
+- **Never invent facts to fill a move.** In ordinary translation, preserve the supplied content without unsolicited gap commentary; seek client facts only within an explicit adaptation task.
+- **About ten full texts and 10,000 words** are the book's manageable starting guidelines, not a universal adequacy threshold. Match locale, purpose, time period and authorship; inspect exceptions before generalizing.
 - **Never build a corpus from pedagogical or simplified material** — its language is artificial by construction.
 - **Use full texts, not excerpts**, or you will miss the features that define the type.
 - **Check every dictionary sense against the context before using it.** Failure to do so is a documented novice marker.
 - **Diagnose repetition and substitution first when crossing languages** — they are where tolerance differs most and where translationese shows first.
 - **Where the target lacks a specific term, try hypernym + adjective** before resorting to a gloss.
-- **Ellipsis in, reference out (C→E); reference in, ellipsis out (E→C).** Chinese leans on lexical repetition and zero elements; English leans on reference chains and articles.
+- **Check referents before replacing repetition or restoring ellipsis.** The book's Chinese samples often use repetition and zero elements; English frequently uses reference chains. Neither tendency overrides clear party names, technical terms or literary repetition.
 - **Identify the dominant function, then check that the expected language type is actually present** — referential density for informative, emotive/poetic for expressive, conative/phatic for operative. A mismatch means you have translated the content and lost the purpose.
-- **If you are reluctant to depart from source patterning, that reluctance is the diagnosis, not the caution.** It is the documented cause of translationese.
+- **Distinguish unnecessary calquing from purposeful source structure.** A repeated clause may be anaphora, a stable term may identify a component, and a long legal sentence may preserve scope.
 
 ## Key Takeaways
 
 1. The text — not the word, phrase or sentence — is the unit of translation, and translationese is the measurable signature of forgetting it.
 2. The equivalent-code assumption is the root error: no dictionary is large enough to make translation an exchange.
-3. Genre conventions are **empirical**. A small, well-built corpus of full authentic texts settles questions that intuition cannot.
+3. Genre conventions are **empirical**. A carefully selected corpus tests intuitions; its size, locality and counterexamples limit the conclusion.
 4. Register = field + mode + tenor; rhetorical moves = the genre's structural slots, mandatory or optional, and reorderable across languages.
 5. Chinese cohesion runs on ellipsis and lexical repetition; English runs on reference chains, articles and substitution. Re-weave, never transplant.
 6. Enter the protocols of *this* text — the laws specific to it — rather than applying the general laws of the language.

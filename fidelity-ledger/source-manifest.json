@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-30",
+  "sources": [
+    {
+      "file": "Multimodal Approaches to Chinese-English Translation and Interpreting (Meifang Zhang, Dezheng Feng).pdf",
+      "sha256": "7ebb0ff1b17fa12fc2562eb9cd339a431d7c05853932410a7e1ab02f84b1675f",
+      "bytes": 8203277
+    },
+    {
+      "file": "Multimodal-Approaches-to-Chinese-English-Translation-and-Interpreting-Meifang-Zh.md",
+      "sha256": "a21ac36e0ce691b536d021a9098ac870b55378134cc599952d799326f9d75b8c",
+      "bytes": 653333
+    },
+    {
+      "file": "Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).pdf",
+      "sha256": "718ad016dc2c73ad9c56d0d2b814159f81fd1460d03211ec80e6d0ca191d6b21",
+      "bytes": 6061113
+    },
+    {
+      "file": "Thinking-Chinese-Translation-A-Course-in-Translation-Method-Chinese-to-English-V.md",
+      "sha256": "b7d099385bad709fe36de4c151e747ea5bc902a2b9099d63ff0a2cf3891e1093",
+      "bytes": 510777
+    },
+    {
+      "file": "Translating Texts An Introductory Coursebook on Translation and Text Formation First Edition (Brian James Baer  Christopher D. Mellinger) .pdf",
+      "sha256": "e461e548a719cd257209866468d600f7a53e51c21b630cda6556bac6f0840a80",
+      "bytes": 8978190
+    },
+    {
+      "file": "Translating-Texts-An-Introductory-Coursebook-on-Translation-and-Text-Formation-F.md",
+      "sha256": "a18222e798ae7e99ca539a30f5e24b6b03a2bc738cbe1dea8136ff19df06953d",
+      "bytes": 1070286
+    },
+    {
+      "file": "為神而辯：一部科學改寫宗教命運的歷史 = The Case for God What Religion Really Means (凱倫 · 阿姆斯壯 (Karen Armstrong) 著；朱怡康 譯).pdf",
+      "sha256": "3d4a3d713a94543f4779163247d0fec4fbe54d5eeac67299dea5b423a9f1870d",
+      "bytes": 6382936
+    }
+  ],
+  "distinct_books": 4,
+  "note": "Three Markdown companions are extraction derivatives, not additional books."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "unrun",
+  "content_hash": "sha256:53d000aa14ef119951025cbb765a44ad61e3ffb433db67101709a6bcf2eb9ad7",
+  "suite_sha256": "0b2c26330c98c6acea0a5542cd52fed5fcb13a14dedc5bf56e6bb540c2076ae2",
+  "runs": 0,
+  "reason": "No user-selected endpoint/model settings available for controlled fresh-context comparison. No model responses or grades fabricated."
+}

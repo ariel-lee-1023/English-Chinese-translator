@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "errors": [],
+  "relative_links_checked": 38,
+  "canonical_references": 4,
+  "runtime_sha256": {
+    "SKILL.md": "440ffd0c3e90a532a4c52d6301b399256c6119c53afd8060261c8f9646b84b8b",
+    "references/reference-baer-text-formation.md": "f159722748aa9f585caecf2ccd51bc371b2f50503cca26446630a88ac7dc68ec",
+    "references/reference-pellatt-schema.md": "a54c76a54b33c5897f4d8f774cf5b32da61a521c70e891abc681b47222ed95cf",
+    "references/reference-zhang-multimodal.md": "dfdc18055ad9220a9229228ffd1b51102456eee1548d5531933c23440b4a21bd",
+    "references/reference-zhu-yikang-voice.md": "1a2abc65b275cdbcc5b1856bc69340e6e6ed8663ca2f20fec64b152fd9086f90"
+  },
+  "scope": "Packaging, links, discovery and raw-material exclusion only; not translation quality."
+}

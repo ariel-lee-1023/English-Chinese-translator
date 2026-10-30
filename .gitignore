@@ -9,3 +9,12 @@
 
 # Packaged skill uploads
 *.zip
+
+# Raw books and local extraction/build material
+*.pdf
+*.epub
+*.docx
+full_text.txt
+metadata.json
+__pycache__/
+*.pyc

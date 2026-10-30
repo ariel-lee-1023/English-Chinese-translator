@@ -1,6 +1,6 @@
 # Thinking Chinese Translation: A Course in Translation Method, Chinese to English — Valerie Pellatt & Eric T. Liu (Routledge, 2010)
 
-**Format**: md | **Sections**: 14 + intro/postscript/glossary/appendix | **Depth**: study | **Direction**: C→E
+**Format**: md | **Sections**: 14 (plus introduction/postscript/glossary/appendix) | **Depth**: study | **Direction**: C→E
 
 ## Mental Model (read first)
 
@@ -43,21 +43,52 @@ Translation begins before reading, in the knowledge you bring. Reading is not li
 - **Anti-pattern — solemnity as verbosity**: inexperienced translators equate formality with long words and complex sentences. What is actually required is **concision and precision**.
 - Formulaic texts, texts without sentences (menus, accounts, lists) are handled by convention, not by construction. Knowing conventions is a core part of the translator's education.
 
-### Chs. 4–6 — Technical, scientific, medical, and traditional Chinese medicine
+### Ch. 4 — Technical and scientific translation: comprehend the process
 
-- **Core idea**: At this end of the continuum, information may not deviate. Formal schema in technical translation is largely about process comprehension — understand the process before you name its parts.
-- **TCM**: the underlying principles and the language are inseparable; the terminology is not a set of Western equivalents waiting to be found. Public-health leaflets (persuading) and patient notes (reporting/diagnosing) demand different registers within the same medical field.
+**Locator:** Chapter 4, especially “Formal schema in technical and scientific translation” and “Content schema: understanding the processes,” pp. 52–59.
 
-### Ch. 7 — Translating for legal purposes
+- **Skopos** means the purpose and use of the translation, including its audience. It directs the research needed to build a content schema; it does not supply missing technical facts.
+- **Teague's research sequence**, discussed by the authors: orient to the topic → begin a draft → collect specialist sources → refine those sources and terminology → pause for focused research → evaluate the translation → consolidate the references and terms. This is iterative comprehension, not dictionary substitution. Notes and research remain internal in this skill's translation-only task.
+- **Process model before labels:** understand positioning, shape, relative size, operations and causal sequence well enough to detect nonsense. Grammatical polish cannot repair a misunderstood process.
+- **Consistency exception to stylistic variation:** once the correct technical term is established, repeat it. The chapter explicitly rejects variety that causes component or process confusion. Patents/specifications use both active and passive constructions; instructions rely on imperative and modal force.
+- **Numbers are semantic content:** check the Chinese four-place grouping against English three-place grouping, dimensions, units and prefixes. American-English style changes presentation, not a measurement's value. Do not silently convert currency, tolerances or precision.
 
-- **Core idea**: Legal texts are **speech acts**. Translation carries authority and the translator carries responsibility.
-- Variations in legal *systems* precede variations in legal language — the concepts may not have counterparts.
-- Attend to: sentence structures, verb forms, terminology, logical relations, and culture-and-ideology embedded in the law. Domestic law translated for foreign visitors and UN-drafted international law are different jobs with different constraints.
+### Chs. 5–6 — Medical reporting versus public persuasion; TCM concepts
 
-### Ch. 9 — Translating the nation (official discourse) — *the richest operational chapter for C→E*
+**Locator:** Chapter 5, pp. 63–71; Chapter 6, pp. 72–77.
+
+- Public-health information addresses nonexperts and may aim to change behavior; patient notes transfer clinical information between professionals. A suitable note form, abbreviations, table structure and reference values may be more faithful than polished narrative sentences.
+- The exercises distinguish examination notes, blood tests, graphical analysis and handwritten reports. An unreadable value is not a license to guess; recognize genuine illegibility. Preserve confidentiality when choosing a means of clarification.
+- **TCM:** translating between traditions requires understanding their conceptual systems; a familiar Western medical label is not automatically a counterpart for a TCM concept. Retain conceptual identity, distinguish literal organ names from theoretical usage, and use consistent context-appropriate terminology.
+- These are translation distinctions, not current diagnostic or treatment guidance. Do not add recommendations to the translated document.
+
+### Ch. 7 — Legal language: action, scope and authority
+
+**Locator:** Chapter 7, pp. 78–97, especially “Legal texts as speech acts” and “Sentence structures.”
+
+- **Speech acts:** legal language describes and prescribes; it confers rights, assigns obligations and constrains conduct. Translate its force, not only its topic.
+- Parse each provision into **what must/may be done, by whom, under which conditions, within which time, with which exceptions**. Long clauses can encode a logical hierarchy. Split only if that scope remains unambiguous and the supplied numbering and cross-references survive.
+- Definitions, recitals, liability, termination and language clauses have different functions. Follow document definitions before ordinary dictionary senses, and keep distinct concepts distinct across legal systems.
+- **Agency exception:** the chapter's public-regulation example uses an English passive because the Chinese supplies no actor. It contrasts a person being sentenced with an act being punished. Grammatical completion must not create a new actor or change the object of a sanction.
+- **Institutional register exception:** the discussion of UN drafting explains why an institutional variety may sound unlike everyday native prose. Its long structures, abstractions and terminology cannot simply be replaced by a translator's preferred personal style.
+- Historical legal examples and descriptions of 2009 institutional practice are evidence about translation problems, not a statement of present law or current institutional procedure.
+
+### Ch. 8 — Translating the business world: trust and obligation
+
+**Locator:** Chapter 8, pp. 98–107; “MOU, MOA and contract,” “Tenses,” “Idiomatic usage,” “Complex sentences,” “Distinguishing the parties.”
+
+- **Reciprocity and precision:** negotiations establish who contributes, who pays and who has which rights. Politeness must not disguise an unequal obligation or make a commitment sound optional.
+- **MOU/MOA/contract:** preserve the document's own title, definitions and degree of commitment. The chapter's general descriptions of legal status are contextual discussion, not universal rules about enforceability. Do not upgrade an intention into an obligation because a document is called an agreement.
+- **Tenses and modality:** infer the time frame from the contractual event and conditions, rather than mapping each Chinese aspect marker mechanically. The chapter uses *shall* in some performative obligations; this is not an instruction to replace every 應 with *shall*. Distinguish a binding duty from advice, permission, prediction and intention; follow an established drafting convention where supplied.
+- **Party identity:** in a two-party agreement, *the other Party* identifies the counterpart; *another Party* can imply a third participant. Repeat the defined party name when a pronoun could point to the wrong actor. Breaching and non-breaching parties cannot be merged for smoother prose.
+- **Logical operators and deadlines:** preserve *and/or*, additive versus alternative conditions, negation, trigger dates, periods and exceptions. The book's deadline idiom example shows why direction and context matter; do not use it as permission to silently reverse a genuinely contradictory source deadline.
+- **Structural invariants:** numbered articles exist for reference and must not be renumbered. Definitions and references bind across the document; a fluent local sentence is wrong if it breaks that linkage.
+- **Proofreading and forensics:** the MOA exercise compares original, translation and back-translation. Back-translation can reveal a suspected discrepancy; lexical identity is not a test of equivalence. Check the disputed proposition against both texts rather than rewriting to make the back-translation resemble the original.
+
+### Ch. 9 — Translating the nation (official discourse)
 
 - **Core idea**: Narrative is how a group tells the story of events unfolding. Retelling past narratives normalises them until they seem self-evident, benign and uncontestable — and is thereby a means of control. Chinese official discourse draws continuously on claimed millennia of unbroken history to justify the present.
-- **Translator positionality**: the translator inevitably identifies either with the producers of the text or with a critical view. Commissioners may want the target text to carry veiled criticism. Translation can support a regime's status quo or challenge it. There is no neutral seat.
+- **Translator positionality:** the chapter examines how commissioning and ideological viewpoint affect translations. For this skill, recognize that possibility to avoid unrequested shifts: retain the source speaker's position and attribution rather than inserting endorsement, skepticism or criticism.
 - **House style of official translation**: punctiliously correct grammar, formal, over-elegant, long, and — to a British ear — flowery. The vehement propaganda of the post-1949 years is gone; the patriotic idealism and sunny self-confidence remain.
 - **Deixis** — literally "pointing"; more than pronouns, it fixes the utterance's time, place, speaker, addressee, and objects. **The most delicate area of judgement in this genre.**
   - 我國 → *our country* / *China* / *the PRC* / *we* / sometimes *they* / sometimes nothing at all if the discourse already gives it. Once you choose a deictic focus, **every succeeding reference must sustain it** — formality, terms of reference, and sense of belonging must stay consistent.
@@ -75,7 +106,7 @@ Translation begins before reading, in the knowledge you bring. Reading is not li
 
 ### Chs. 10–11 — Collaboration and paratextual re-adjustment
 
-- **Core idea**: When a book is translated, the **translation and editorial team create yet another new formal schema**, geared to the target culture. Paratextual change is not peripheral to the translation; it often *is* the translation's main intervention.
+- **Core idea**: Translation and editorial teams may create a new formal schema for a publication. These are analyzed editorial interventions, not default permission to retitle, reorganize or politicize a supplied passage. Preserve the user's format and remit.
 - **Worked case — Zhao Ziyang's memoirs**: 《改革歷程》(*The Course of Reform*) became *Prisoner of the State*. The Chinese title is unprovocative; the English is eye-catching and arguably sensational — Zhao was under house arrest, not imprisoned, and *prisoner* recalls a whole genre of prison narratives. *State* puns on the man who embodied it. Chapter titles were re-created: a neutral date-reference became "The Tiananmen Massacre"; a factual description of illegal house arrest became "Zhao's Lonely Struggle". Motives are twofold: brevity and readability, and the introduction of drama plus the translators' political perspective.
 - **Dust jackets are part of the translation**: sepia photograph, magnolia, left-aligned type, subdued and near-bereavement in Chinese; red, PRC flag, the tank-man image, centred white and yellow type in English. Two designs, two audiences, two political effects.
 - **Footnote compensation strategy**: copious Chinese footnotes were largely dispensed with and compensated — brief parentheticals inline (a hall name followed by its gloss and the location's function), a potted biography, and a list of protagonists at the back. Chapter-opening synopses prime the reader, which is arguably interference but helps readers without background.
@@ -96,7 +127,7 @@ Translation begins before reading, in the knowledge you bring. Reading is not li
 
 ### Chs. 13–14 — Poetry
 
-- **Core idea**: The poet designs or selects a metre to cradle the content; the verbal fireworks are timed to go off inside that framework. The translator's dilemma is a **trade-off** among content meaning, musicality of form, and images and sonority. **Exactitude probably cannot even be considered.** Elegance, balance, musicality and message must be found in linguistic *difference*, not in a vain search for similarity.
+- **Core idea**: The poet designs or selects a metre to cradle the content; the verbal fireworks are timed to go off inside that framework. The translator's dilemma is a **trade-off** among content meaning, musicality of form, and images and sonority. Exact correspondence across all dimensions may be unavailable; that does not excuse factual or semantic carelessness. Elegance, balance, musicality and message must be found in linguistic *difference*, not in a vain search for similarity.
 - Chinese is uninflected: word order specifies, rhymes are less decorative, almost every syllable can carry content and paint its own image. The absence of inflectional endings creates greater room for the poet's implication and the reader's inference.
 - English can veer between elegant polysyllabic cascades and bouncing monosyllables; it can reach either the succinctness or the rhythm of the Chinese.
 - **Rhyme risk**: emphasis on rhyme risks doggerel. Both Pound and Waley minimise rhyme and emphasise rhythm. Rhyming translation requires much longer lines and heavy grammatical and lexical reorganisation.
@@ -125,13 +156,15 @@ The general lesson: fidelity to a rhetorical text is fidelity to the *relationsh
 
 ## Decision Rules & Judgment
 
+**Application guard:** genre adaptation and editorial examples remain bounded by the core's supplied-text, formatting and translation-only contract.
+
 - **Read punctuation before you restructure.** A comma that lists and a comma that links are different instructions.
 - **Restructure because meaning requires it, never reflexively.** Same pathway in both brains → same pathway on the page.
 - **Formal ≠ long.** Certificates, laws and ceremonial texts want concision and precision.
-- **When Chinese official redundancy grates in English, cut it.** The simplest expression usually sounds the most sincere.
+- **Distinguish padding from intended emphasis in official discourse.** Remove only semantically redundant wording; retain stance, attribution and rhetorical force rather than making the speaker more restrained than the source.
 - **Choose your deictic focus once, then sustain it** through every subsequent reference, or the reader loses their footing.
 - **When a chengyu has no landing equivalent, stop trying to translate the unit** and let the surrounding context carry the meaning.
-- **In poetry, decide what you are trading away before you start** — you cannot keep content, metre, and sonority simultaneously.
+- **In poetry, identify the likely trade-off before revising.** When content, metre and sonority compete, preserve the specified priority and the author's meaningful structure.
 - **Explicitate only where the target reader's schema genuinely fails.** Explaining what the source left implicit destroys the effect the source was creating.
 - **Numbers**: translate the *function* (many / immeasurable / mnemonic), not always the figure.
 - **In literary work, cast the voice before writing**; in technical work, understand the process before naming its parts.
@@ -140,7 +173,7 @@ The general lesson: fidelity to a rhetorical text is fidelity to the *relationsh
 
 1. Decode the formal schema → build the content schema → re-house it in a **new** target formal schema. That is the whole method.
 2. The minutest particles — a comma, a zero pronoun, a colon — can invert the meaning of an entire testimony.
-3. Official Chinese discourse is a narrative system; translating it is an ideological act whether or not you intend one.
+3. Official discourse carries narrative and positioning; preserve whose position it is without importing the translator's own politics.
 4. Chengyu are recognisable by shape; English idioms hide in plain sight. C→E means hunting the ordinary-looking *mot juste*.
 5. Paratext — titles, jackets, notes, prefaces, chapter headings — is where translations most visibly re-aim a book at a new audience.
 6. Locate every text on the technical↔literary continuum first; it sets how much latitude you have.

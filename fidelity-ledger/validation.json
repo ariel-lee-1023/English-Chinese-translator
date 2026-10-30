@@ -1,0 +1,54 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/chinese-english-master-translator",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 2657,
+    "master_budget": 3600,
+    "master_capabilities": 6,
+    "references": {
+      "reference-baer-text-formation.md": {
+        "tokens": 6328,
+        "cap": 14000,
+        "depth": "study",
+        "type": "text",
+        "sections": 7,
+        "budget": 7269
+      },
+      "reference-pellatt-schema.md": {
+        "tokens": 7148,
+        "cap": 14000,
+        "depth": "study",
+        "type": "text",
+        "sections": 14,
+        "budget": 8912
+      },
+      "reference-zhang-multimodal.md": {
+        "tokens": 5668,
+        "cap": 14000,
+        "depth": "study",
+        "type": "text",
+        "sections": 9,
+        "budget": 7800
+      },
+      "reference-zhu-yikang-voice.md": {
+        "tokens": 1797,
+        "cap": 14000,
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      }
+    },
+    "books": 4
+  }
+}
