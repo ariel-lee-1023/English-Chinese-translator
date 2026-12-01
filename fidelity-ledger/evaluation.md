@@ -4,7 +4,35 @@
 
 以上七題記錄的是擴寫前的參照。十月凍結的八題及受控三條件比較狀態保留在原處。這次的試譯使用不同委託及具名編輯判斷，獨立執行緒在各自的同一批次處理多題。[八題題組](acceptance-suite.json) · [歷史執行狀態](acceptance-status.json)
 
-## 參照擴寫後的兩題抽查
+## 英文參照重寫後的雙向抽查
+
+審讀者以這次的核心與參照完成兩個新題。檢查項目是實際選用哪份參照、說話人與條件是否清楚、註號是否隨句保留。
+
+**英譯中。** 原文為「The archivist conceded that two pages might be missing. Only if the ink had faded, she added, would the dates be hard to read.[4]」
+
+> 檔案管理員承認，可能少了兩頁。她補充說，只有墨跡褪了色，日期才會難以辨認。[4]
+
+第三階段依朱怡康參照把插在條件與主句之間的發話提示移到句首。第四階段依余光中參照通讀兩句，再就原文確認「可能」修飾缺頁，墨跡褪色仍是日期難辨的必要條件。
+
+**中譯英。** 原文為「這份報告由值班員填寫。只有在主管書面同意後，副本才可交給訪客。[2]」
+
+> The staff member on duty fills out this report. A copy may be given to a visitor only with the supervisor’s prior written approval.[2]
+
+第三階段依 Williams、Bizup 讓值班員擔任第一句主詞，次句以副本承接報告，用被動保留交付者未明。第四階段依核心回查書面同意必須在先、交付屬許可，並檢查註號。這兩題用來核對路由及特定語義，沒有做版本間的盲評。
+
+## 朱怡康參照重寫後的英譯中抽查
+
+審讀者讀過依雙語選段重寫的中文手冊後，翻譯一段未收入參照的文字。此題看三件事：作者盼事情有定論，與事情果真有定論，分別落在哪裡；移動石頭的可能性由誰提出；筆記的直接引語實際說了什麼。
+
+> I wish I could say the map settled the matter. It didn't. The surveyor may have moved the stone, but her notebook says only, ‘I found it here.’
+
+審讀者交付的中文如下。
+
+> 我很想說，這件事有了這張地圖就有了定論。可惜沒有。測量員也許挪過那塊石頭，但她在筆記本裡只寫了一句：「我是在這裡找到它的。」
+
+「可惜沒有」收住作者的願望，「也許」落在移動石頭的推測，引號內保留發現石頭的人、動作與地點。這是一次單題試用，並未做不同版本的盲評。
+
+## 英文參照重寫前的兩題抽查
 
 另一個對話收到兩個新委託，分別依任務查讀擴寫後的五份參照。下列保留初次輸出及對照原文的判讀。這兩題用來看規則在實際句子上如何運作，沒有做盲評，也沒有重跑上一版七題的完整比較。
 
@@ -21,7 +49,7 @@
 
 否定涵蓋兩個日期，懷疑只落在較早者。句中未指定查證人或更換說明牌的人。[3] 仍接在查證狀態之後。
 
-查讀段落包括[時間與受事焦點可以保留，不必逐項仿造語形](../references/reference-yu-chinese.md)、[第一章〈宗教人〉｜從眼前所見到考古推測](../references/reference-zhu-yikang-voice.md)。
+這題在朱譯參照改依雙語證據重寫前執行，以下保留當時的小節名稱。查讀段落包括[時間與受事焦點可以保留，不必逐項仿造語形](../references/reference-yu-chinese.md)、[第一章〈宗教人〉｜從眼前所見到考古推測](../references/reference-zhu-yikang-voice.md)。
 
 ### 會議紀錄（中譯英）
 

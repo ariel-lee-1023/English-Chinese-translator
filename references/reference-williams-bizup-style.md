@@ -1,159 +1,115 @@
-# Style: Lessons in Clarity and Grace — Joseph M. Williams、Joseph Bizup
+# Revising English from the Reader’s Point of View
 
-**Format**: md | **Sections**: 6（第 12 版指定課次） | **Depth**: study | **Direction**: 中譯英的英語審讀
+**Format**: md | **Sections**: 6 | **Depth**: study | **Direction**: Chinese to English
 
-**Source**: Pearson，第 12 版，©2017。據指定的英文 Markdown 選讀第 3–6、9–10 課。頁碼依書內目錄，各節附可檢索的小標。
+**Source**: Joseph M. Williams, *Style: Lessons in Clarity and Grace*, 12th edition, revised by Joseph Bizup. Lessons 3–6 and 9–10. Locators give lesson numbers and line numbers in the supplied English Markdown edition.
 
 ## Mental Model (read first)
 
-讀者讀一句英文，同時得弄清楚文法上哪個主詞配哪個動詞、事情發生在誰身上，以及眼前的訊息怎麼接上已知的事。作者熟知所寫的材料，能自行補足這三層關係，第一次閱讀的人卻得從實際出現的字句辨認。將主要角色放在主詞位置，讓動詞交代重要行動，通常能給讀者一個起點。若改成主動後反而打斷整段的話題，讓已知資訊先出場、讓新資訊在句尾獲得重音，更能幫助讀者往下讀。（第 3–6 課）
+Read the English paragraph once with the Chinese source out of sight. At the first place where the English makes you look back, identify what you had to recover. Perhaps a noun announced an event but left its participants unclear. Perhaps the beginning of the second sentence introduced three new concepts and the last few words finally revealed how it followed the first. Perhaps the grammar was clear but emphasis fell on the writer's aside, so that you missed the distinction the writer wanted you to remember. Each of these experiences calls for a different edit. Naming the difficulty gives a much better reason to change the sentence than a general impression that the English sounds awkward. (Lessons 3, 5–6, lines 1407–1463, 2325–2331, 2721–2765.)
 
-句子可以容納複雜的意思。先找出究竟是主幹難認、資訊順序不合讀者預期、限定語太多，還是讀者無從辨認哪項意見最重要，再決定要改哪裡。壓短句子會改變聲音，有時還會改變斷言的強度。切分長句、刪字或選擇語態，都要回到改寫後那一段，聽聽讀者實際會接收到什麼。（第 6、9、10 課）
+Read the sentence on three levels. Grammatically, identify its main subject and verb. In the account it conveys, identify the significant participants and what happens. As a delivery of information, identify what the reader can already recognize and what the sentence asks the reader to take in. In a readily intelligible passage, the subject often names a familiar participant early, the verb conveys an important action, and new information arrives with enough context to understand it. These arrangements can also pull in different directions. A passive can give a familiar object the early position readers need, then reserve the unfamiliar cause for the end. Judge the result across both adjoining sentences. (Lessons 3–5, lines 1207–1265, 2037–2083, 2337–2399, 2617–2633.)
+
+Familiarity changes the outcome of this test. A translator who has spent an hour working out an implied relationship can silently supply that relationship in a second. The first English reader gets only what the passage says and what that reader can reasonably be expected to know. Look briefly at a group of sentence openings on their own, then at their endings. The openings show whose or what story the reader will follow. The endings show what the writer has made prominent. Return to the intact passage to decide whether these two patterns support the author's point. A subject that seems abstract to a general reader may be immediately intelligible to a specialist. An unexpected ending may be exactly where a distinction first comes into focus. (Lessons 3–6, lines 1407–1425, 1939–1967, 2497–2530, 2761–2791.)
+
+Evaluate any proposed change in two readings. First read it as English, in context, and identify the particular gain. Then recover the actor, action, scope, stance, and relative emphasis of the source. A sentence can be easier to parse after an editor supplies a named decision maker or strengthens a claim of association into a causal explanation. Those changes require evidence in the original. A useful English revision can instead leave an agent unspecified, qualify a causal relation, or keep a technical noun in view. These choices often produce clearer prose because they give the reader better grounds for understanding what the author actually claims. (Lessons 3–4, 9, lines 1441–1463, 1895–1925, 2037–2065, 3893–3955.)
 
 ## Frameworks & Structure
 
-### 第 3 課　Actions（pp. 28–45）
+### Lesson 3. Find the event inside the grammar
 
-**先區分文法和事件。** 主詞是文法上的位置，角色是這段敘述關心的人或事。動詞是文法上的詞類，行動則是角色所做、所經歷或所處的變化。即使一句話有完整的主詞和動詞，主詞仍可能只是一串行動的名字，主要動詞也可能只表示存在、具有或似乎如此。若讀者要穿過這兩層才看見發生了什麼事，就有理由改句。引導童話情節的角色和行動，也能組織嚴肅的分析與說明。專業問題有多複雜，和句子是否能讓人認出它在談什麼，是兩個問題。
+Start with the finite verb of the main clause. Say what it contributes on its own. A verb such as *intend*, *investigate*, or *lose* tells the reader what happened or what someone proposes to do. A verb such as *have* or *be* can leave all of that work to an abstract subject or object. Scan roughly the first seven or eight words, setting aside a brief introductory phrase. If the main verb still lies out of sight, or if the grammatical subject names an action that somebody performed, try stating the event in a clause. The span is a quick way to find places worth reading again. The grounds for changing them are what the reader has difficulty recovering. (Lines 1419–1463.)
 
-**標出真正費力的位置。** 略過簡短的句首引導語，劃出開頭七八個詞。這個範圍能否認出主要主詞和它的動詞？若讀到這裡還得把長主詞懸在心裡，或者只遇到抽象名詞作主詞，先記為候選，再查本句要交代誰的哪個行動。名詞化包括由動詞或形容詞構成的名詞，有些有常見字尾，有些由動名詞構成，也有名詞和動詞拼法完全相同。只查字尾會漏掉 *hope*、*request* 這類字在句中的實際用法。有時動作落在形容詞裡，查出形容詞和繫動詞共同表達什麼，才看得出有沒有更直接的動詞可用。
+Distinguish several causes of the same surface impression. A committee's intention can become a verb with the committee as subject. An agency's investigation can become the verb governing the matter investigated. A sentence about one company's loss of sales and another company's expansion contains two events and two participants. Replacing just one noun may leave the important relationship obscure. Give each event its appropriate subject, then decide how the events are connected. A cause, a condition, a concession, and a sequence of events license different English conjunctions. A clean pair of verbs is only half the revision if the passage leaves the reader to infer the wrong connection between them. (Lines 1467–1531.)
 
-**拆開角色、行動和關係，再寫回句子。** 先圈出所有重要行動，找回各自的主詞。原句的所有格可以藏著做決定的一方，介系詞的受詞裡也可能藏著執行的一方。把每一組先念成簡短的「角色＋動詞」，然後看原有語意如何把這幾組連起來。主句要說哪件事，哪些是發生的原因、成立的條件、違反預期的情況？改寫要交代這些關係，光把幾個名詞換成動詞，順次用 *and* 串起來，仍可能讓讀者猜測原本已知的關係。若原句只有兩件事相連，也不能僅憑句形決定哪件事導致哪件事。
+Read strings of nouns and prepositions from the inside out. Find the action with the fewest plausible actors, express it as a verb, and see how much structure becomes intelligible. When an author recounts reviewing an account of change, the account itself can remain a noun or the change can become a subordinate clause explaining what evolved. Each version directs attention differently. Keep the noun if the subject under review is an established field or topic. Expand it if the process matters and the actors or sequence would otherwise remain buried. An existential opening deserves the same discrimination. A sentence announcing that someone need not study a topic can give that person a verb directly. (Lines 1531–1571, 1661–1707. See also Lesson 6, lines 2793–2809.)
 
-**五種名詞化會把動作藏在不同位置。**
+Retain a noun that does work which a new clause would undo. A short name for an argument or decision lets the next sentence refer back to a whole preceding claim. A request can denote the thing accepted, whose identity matters more than the act of asking for it. A familiar concept can function as a participant throughout a professional discussion. Even a noun derived from a verb may save readers from unpacking a cumbersome clause beginning with *the fact that*. For each candidate, ask whether the writer is narrating an action here, referring to its result, or bringing an already established idea back into view. Only the first of these provides a strong initial reason for turning the noun into a verb. (Lines 1661–1713.)
 
-1. 名詞化在空泛動詞前面。先找出哪個人或機構有意做什麼，試把意圖改成動詞，讓抱持意圖的角色作主詞。這能區分「打算辦」和「已經辦了」兩種情況。
-2. 名詞化跟在空泛動詞後面。若原來的主詞已經是重要角色，通常只需要換掉後半。把「進行一項調查」的名詞還原為「調查」之後，考察它的受詞是否也已清楚。
-3. 空泛動詞前後各有一個行動名詞。還原兩組角色與動詞，再用連接詞交代兩件事的關係。銷售下滑的一方與擴張據點的一方不同，把兩個動作分配給同一主詞，句子即使更短，講的也會是另一件事。
-4. 存在句後接名詞化。找出這裡實際是誰需要或無須做哪件事。「還有沒有必要研究」的判斷帶有否定和必要性，即使把「研究」還原為動詞，也得保住這份判斷。
-5. 幾個名詞靠介系詞排成一列。先還原第一個動作，再看下一個名詞是已知對象，還是得讓讀者看見的一段過程。例如「演變」既能是研究的題目，也能展開成「某事物如何演變」的子句。兩者各有用處，取決於讀者需要的是題目名稱，還是可辨認的過程。
+### Lesson 4. Choose whose story the reader follows
 
-**有四種名詞化常值得留下。** 一個短名詞可以收束上一句已經說完的事件，讓讀者以那件事為起點往下讀。名詞也能替代笨重的 *the fact that* 子句，讓主句不至於遲遲不能開始。若它命名的是動作的對象或產物，換成動詞反而要兜一圈才說得出來，例如請求本身可以被接受。最後，對特定讀者已經熟悉的概念，可以像人物一樣成為敘述的主角。把這些名詞全部攤開成動作，未必有助於認出概念、承上啟下或維持視角。相反地，周圍若塞滿同樣陌生的抽象詞，就要再想想讀者能從哪裡開始。
+A grammatical subject and a character are different things. An empty *it* can fill the subject position while naming no participant at all. A patient, a corporation, a scientific concept, or the result of an earlier action can be the character that readers follow. In a passage with misplaced characters, underline the main subjects and identify the participants currently relegated to possessives, prepositional phrases, or the objects of verbs. Decide which participant provides the relevant point of view. Choose a subject that lets the reader recognize that point of view early, then check two or three later subjects to see whether the passage continues from it or deliberately changes direction. (Lines 1803–1895, 1939–1967.)
 
-定位見 *Telling Stories: Characters and Actions*、*Verbs and Actions*、*The Problem of Familiarity*、*How to Revise: Characters and Actions*、*Some Common Patterns*、*Some Happy Consequences*、*A Qualification: Useful Nominalizations*、*Clarity, Not Simplemindedness*。
+A missing participant presents a problem of interpretation before it presents a problem of style. A decision to study a disagreement can involve three different groups. Distinguish those who decided, those who will investigate, and those who disagreed. A first-person plural English subject can refer to the authors alone, an institution, author and reader together, or a wider public. Reconstruct the most specific participant the text warrants for each distinct action. Where an actor is unknown or unimportant, the passive can express precisely that degree of knowledge. Where the original differentiates decision maker and investigator, a single *we* across the two clauses can erase the distinction. The reader should be able to identify anyone whose responsibility affects the meaning. (Lines 1895–1935, 2037–2055.)
 
-### 第 4 課　Characters（pp. 46–63）
+An abstraction can stay in the subject position if readers know it well enough to follow its successive actions or properties. The discussion of freedom of speech maintains one topic across statements about its scope, history, and recognition. The changes in voice help keep this familiar right in view. A discussion of unfamiliar kinds of intention makes greater demands because it asks readers to keep several closely related abstract ideas distinct before they know how those ideas work. Recast an explanatory clause around people planning or monitoring actions when that makes the distinction intelligible. Keep the established names of the concepts where later reasoning depends on recognizing them. The purpose of the concrete clause is to give the technical distinction a foothold. (Lines 1939–1967.)
 
-**找出誰的故事，不必把每個角色都寫成人。** 讀主詞時，先問它指向一句話中的主要角色嗎？通篇若充滿抽象動作，試在物主代名詞、介系詞片語或形容詞中找參與者。有時只是角色離自己的動詞太遠；有時確實沒有任何字說出負責行動的人。後一種情形需判斷能否重建那個角色。在不同位置試放 *I*、*we*、*you* 或特定身分，讀到的責任或讀者關係會各不相同。*We* 可能單指作者群，可能包括讀者，也可能泛指某個群體；對沒有被直接稱呼的人說 *you*，則會平添原先沒有的對話關係。只有能認出最具體而合適的角色時，補出主詞才會增加清楚度。
+Choose voice by asking who must be identified, what information has just been given, and whose experience organizes the passage. An account of events late in a war can follow the advancing forces or the country undergoing the advance. Many events remain the same under either description. The sequence of subjects, however, makes a sustained difference to the reader's perspective. The active can keep one group in view. The passive can keep the other in view and still name the agent when needed. In academic prose, an account of a procedure may put what was examined first. A statement about the authors' choice of variables or the interpretation they propose may benefit from a first-person subject that acknowledges the judgment. (Lines 2037–2137.)
 
-研究、觀念或制度本身也能貫穿一段話。例如一項權利可以產生影響、經歷變化，也可以受其他權利所限。讓同一概念在相鄰句裡一再作為主詞，並用有內容的動詞說明它的作用，讀者便能一路跟著它。若概念本身陌生，句內其他成分又全是陌生的抽象詞，先試著從人的角度寫草稿，把參與者怎麼想、做了什麼說清楚。再比較兩種語法有沒有改變觀點。能寫出人物版本，只能說明有另一個可能的角度，不能證明換過去之後意思相同。
+Read dense English noun compounds as instructions to recover relations. If an editor has coined a group of nouns to stand for a diagnosis, a population, and a kind of disorder, readers must work out which word modifies which and who makes the diagnosis. Find the head of the group. Place the people or concepts it concerns where their relation can be expressed by a preposition or a clause. Preserve a conventional compound that the intended specialists recognize as one term. Expand the unfamiliar part of a longer group around it. The objective is to let readers identify the term and understand its relation to the surrounding words on the first reading. (Lines 2181–2207.)
 
-**選主動或被動時逐問三件事。**
+### Lesson 5. Trace the route between sentences
 
-- 讀者需要知道是誰做的嗎？責任歸屬正是關鍵時，明白寫出已知施事。有時流言是誰傳的確實不明，或專業讀者對例行作業的執行者心知肚明，句子的任務只是說明發生了什麼。在這些情況下，沒有施事的被動句可以提供完整而適量的資訊。另一種情況是故意隱去責任。讀到兩種同樣無施事的句子，仍要辨認該沉默是否影響讀者理解。
-- 哪種語態讓讀者容易從上一句走到下一句？主動句有時得從一段陌生的長主詞講起，到句末才出現讀者剛讀過的題目。若被動能讓題目在開頭出現，把陌生的因素留到後面，讀者能從上一句的落點直接接上。這種選擇在兩種語態都明白交代施事時仍有意義。
-- 整段要保持誰的視角？同一場歷史事件可以沿勝方的行動推進，也可以沿另一方的遭遇推進。若第二種視角需要連續用被動，讀者還是知道從誰的處境來看這件事。每遇一個被動就改成行動方起首，可能造成逐句明快、全段觀點卻變了好幾次。
+Test a pair of sentences in both directions. Read the end of the first and the opening of the second to see what the second takes as given. Then read the end of the second and the opening of the third. A revision at the first join can create a difficulty at the second. In the passage about black holes, starting the middle sentence with the phenomenon just introduced lets readers recognize its topic immediately. Ending it with the unusually small space occupied by the collapsed star gives the next sentence a basis for discussing concentrated matter. The passive works well because of both connections. An isolated vote for the stronger-sounding activity of a star would miss the reason for that choice. (Lines 2335–2367.)
 
-**必要的第一人稱與不必要的自我解說。** 學術文中有些工作屬於任何人依同法即可重做的程序，有些判斷和推論則是此文作者自己的。前者把受處理的事物放在主詞位置，有助於說明流程。後者使用第一人稱，可以交代提出主張或採取立場的人。將每句都改成無人稱語氣，容易模糊哪些是觀察，哪些是作者對觀察所得的解釋。相反地，每項步驟都先說一次「我們」也可能讓讀者錯把操作者當成全段焦點。主詞要反映作者與所述內容的關係。
+Familiar information comes from recent wording and from the audience's background. In an account of space, astronomers can enter as a recognizable group even before they have been explicitly mentioned. Work out which kind of recognition a transition requires. A recurring technical term can carry readers across a sentence boundary. A related professional role can sometimes do as much. A pronoun does less when several entities in the previous sentence could be its antecedent. In that case a short descriptive noun may provide more concise reading even if it adds a word. At a point of transition, look for the narrowest reference that carries precisely the part of the previous sentence on which the new information depends. (Lines 2369–2407.)
 
-用來引讀者看圖、回到上節、辨別論證轉折、區分結論與推測的語句，都是談論文章本身的用語（*metadiscourse*）。它們所交代的是作者、讀者和文章之間的關係。先問刪掉某個提示之後，讀者能否仍辨認出主張是誰提出的、證據在哪裡、目前讀到了哪一步。若幾句輪流預告「我們要說的事情很重要」卻不增加這些資訊，可直接切入所說之事。若一句話交代的是作者保留判斷的程度，把這句引導語剪掉，縱使餘下文法完全正確，也會讀出不同的態度。
+Cohesion is local. Coherence depends on the paragraph as a whole. A series can connect each sentence smoothly to its predecessor and nevertheless drift from snowmobiles to mashed potatoes to a conversation with an analyst. In the classroom experiment behind the example, each successive writer saw only the preceding sentence. The result shows the limit of editing one join at a time. Read down the subjects and early topic phrases in a paragraph. Which small set of people, things, or concepts are the sentences collectively about? Would someone reading just those openings be able to anticipate the subject of the paragraph? If a sequence wanders, restoring the main topics can help more than adding another connective. (Lines 2419–2443, 2473–2531.)
 
-**連續名詞先辨認中心詞與術語界線。** 英文原可用一個名詞修飾另一個名詞，常用的搭配尤其容易辨認。問題出在把幾個動作、階段、對象層層疊在同一個中心詞前，讀者得一路記到結尾才能猜出哪個修飾哪個。試從末尾的中心詞反向展開，把行動還原為動詞，再用介系詞或子句表示對象、時間或關係。如果組合裡已有專業上通行的術語，先把那一組看成整體，再拆外圍。例如 *thought disorders* 有自己的專業意義，改成把「失序」單獨放回描述思考的句法，可能使讀者失去熟悉的概念。展開幾層的理由是讓關係可辨，算名詞數量無法決定在哪一層停手。
+Short phrases can obscure a topic cumulatively. A transition, a comment on the writer's certainty, a geographic qualification, and a date may each occupy little space. Put them all before the subject and readers have to hold the entire sequence in mind before they learn what it qualifies. Give early position to the qualification that relates the sentence to its predecessor. Keep any necessary expression of uncertainty close to the claim it limits. Place the rest where readers can tell what it modifies. The topic can then appear early enough to take its place alongside the other topics in the paragraph. This adjustment is especially helpful where the same topic continues through several changes of time or circumstance. (Lines 2497–2555.)
 
-定位見 *The Basic Procedure*、*Reconstructing Absent Characters*、*Abstractions as Characters*、*Choosing between Active and Passive*、*The “Objective” Passive vs. I/We*、*Metadiscourse*、*Noun + Noun + Noun*。
+A regular sequence of subjects can feel monotonous to a writer who has looked at it for days. A reader encountering the argument for the first time may welcome the repetition. Vary an opening when perspective, emphasis, or the relation of ideas calls for a change. Read causal, additive, and contrastive transitions in context. Does the new sentence actually follow as a conclusion, add one item, or qualify what preceded it? An explicit *however* can mark a genuine reversal that readers might otherwise miss. Successive additive connectives cannot establish what a group of observations has in common. Give the reader that common subject or idea in the sentences themselves. (Lines 2553–2589.)
 
-### 第 5 課　Cohesion and Coherence（pp. 64–78）
+### Lesson 6. Let readers hear the intended emphasis
 
-**先讀相鄰兩句，再拉遠看整段。** 句際銜接（*cohesion*）處理的是讀者如何從這一句接到下一句。篇章連貫（*coherence*）處理的是這些句子合起來在談哪一件事。相鄰兩句可以靠同一個字扣合，接連幾句卻從一個題目一路聯想到毫不相干的另一個題目。只有第一種問題時，換語態、移句首或換一個能承前的詞，便可能足以修好。第二種問題得找出哪些角色和觀念應該持續出現，再觀察現有的句子有沒有讓讀者看得見它們。每句添一個轉接詞，無法補出整段缺少的主題。
+The end of a clause attracts stress. Read a sentence aloud and give its last few words the weight a speaker would naturally give them. Which claim, qualification, or image receives that weight? A specification of who made a claim can displace the claim itself if the attribution comes last. Move the attribution earlier when the assertion is the news. Keep it late if the identity or extent of agreement among the sources is the news. This small choice affects how the next sentence is heard. A sentence that follows with the effects of a change will connect more readily to an ending about those effects than to a trailing reminder of who reported them. (Lines 2721–2765.)
 
-**辨認對讀者已知的資訊。** 已知可以是前一句剛交代的事，也可以是讀者從文意和常識足以預期的事情。文章談太空，後面以天文學家作主詞，即使前一句沒有用過這個名詞，讀者也能辨認兩者的關係。反過來，作者熟知某項專業概念，仍不能假定第一次讀到的人知道這個概念在此刻為何重要。讀到後半才恍然大悟的句子，可以倒回去看起首那個陌生名詞，要問的是讀者在當時握有什麼線索，不能借用已經讀到段尾才得到的知識。若需要先認出熟悉的事，便從熟悉的對象講起，再引出陌生的名稱、判斷或屬性。
+Distinguish two kinds of difficulty near the beginning. A long subject can be grammatically taxing because the reader has to carry it to its verb. A short, unfamiliar technical term can be taxing because the reader does not yet know what it denotes. In the account of muscle contraction, much the same vocabulary becomes more manageable when the function or structural relation comes first and the unfamiliar names arrive in positions prepared for them. In another example, a group of cells is described before its technical name is introduced. Once the name is established, it can become the familiar topic of what follows. Check that both forms of the term still designate exactly the same thing after moving the definition or label. (Lines 2651–2719.)
 
-**檢查兩端怎麼接。** 把上句收尾和下句起首連起來念。關係很清楚時，銜接可以靠同一名詞、指得明白的代名詞或上句概念的簡潔改述完成。指示詞和表示「另一個」或順序的詞，本就提示讀者接回前文，藏在長句後半就浪費了它們引路的作用。不妨把回指的片語移到下句前面，試看後面的新資訊是否因此容易理解。若連續三句，還應由第二句往第三句再試一次。把第二句開頭改順，卻把原來要在第三句承接的材料從句尾挪走，有可能把原本的障礙推到下一個接縫。
+Try the smallest edit that restores the intended stress. If the last phrase restates the meaning of the preceding one, end at the precise term. If a peripheral qualification qualifies the whole proposition, move it forward where it can be understood without taking the final emphasis. If the final detail is new but the writer's main idea appears as an unwieldy subject, try moving the long element to the right. English offers several ways of doing this. An introductory *there* can bring a new entity into the discussion. An *it* construction can postpone a long subject clause. A *what* clause can establish a question or requirement before identifying its answer. Choose the construction for what it makes audible at the end, then check the emphasis against the source. (Lines 2761–2837.)
 
-**話題和文法主詞有別。** 子句的主詞可以只是沒有實際所指的 *it*，真正的話題卻落在後面的名詞片語。句首介系詞片語也能先告訴讀者本句要談哪個問題，然後才出現文法上的主詞。檢查整段時只圈每句第一個名詞，容易漏掉這些位置。依序找出各句開始時要讀者想到的人、物或概念，將它們排在一起。若看不出一條合理的主線，想像要為這一段擬一個標題，判斷其中哪些角色或核心概念應該佔據較多句首，再回頭調整主詞。穩定的話題可以用名稱、代名詞和意義密切相關的詞承接，不必每句原封不動重複同一串字。
+A final position can also prepare the reader for an entire paragraph. In the discussion of early diagnosis, physicians and tests supply fairly consistent topics, yet the underlying problem concerns what to tell people whose risk has been identified before symptoms appear. If the opening ends with progress in diagnosis, readers initially expect a paragraph about diagnostic improvement. If it also introduces the problem that progress creates, the subsequent remarks about knowledge and uncertainty acquire a purpose. Trace concepts through the paragraph as well as subjects through its openings. A repeated term, a related expression, and a consequence can develop one theme even when they use different words. Choose an opening that accurately anticipates the treatment that actually follows. (Lines 2881–2929.)
 
-**挪開擋在話題前面的東西。** 試單讀每句到第一個主要動詞為止。如果先來段落間的轉折，再來作者的評語，接著放入時間與地點，真正的話題就可能連續好幾句都很晚才出現。保留必要的接續或評價，刪去只預告要說話的成分，或把背景資料移到不妨礙讀者辨認主題的位置。再聽一次，看看讀者是否能及早知道接下來會談什麼。刪去評價之後若丟了關鍵的歸屬或立場，則應尋找其他位置或更合宜的形式。把句首騰出來，有時靠移位即可，不必靠刪除有意義的字。
+A qualification after the main claim may be the most important part of the sentence. Preserve a genuine concession or exception in that position when the author's argument turns on the limit. Conversely, a familiar or predictable closing word can flatten an intended accent on a preceding contrast. A pronoun or an understood repeated element sometimes lets English readers hear the informative difference. Read the last clause with its natural accent and then read the next sentence. The strongest ending will often give prominence to the right information and leave readers ready to recognize what comes next. (Lines 2721–2763, 2823–2853.)
 
-**重複話題或更換主詞，要看段落走到哪裡。** 如果段中一直在談同一對象，放在主詞位置適度重複，通常比為了變化而突然從枝節開講容易跟讀。相反地，如果每句都用完全相同的長詞組作主詞，讀者也聽得出機械的節奏。先看看指示詞、代名詞與明確的縮稱能否保留同一所指。段落真的轉入另一個題目時，讓讀者在前句認識它，再把它放到新句開頭。若換詞、換主詞或改被動只為避免看見相同的字，要再檢查讀者是否仍看得出話題持續。連續性來自可辨認的意義，形式上的變化本身不會產生連貫。
+### Lesson 9. Shorten the expression without enlarging the claim
 
-**邏輯連接詞得指向真實關係。** *However* 可以引出與上文相牴觸的事，*therefore* 可以承接已備妥的推論。若只是多說一件事，卻選了表示推論的連接詞，讀者便會去找不存在的論證。連續用「此外」「其次」也可能只是把材料列成清單。遇到這類段落，把接續詞暫時遮住，讀一讀其餘的主詞、動詞和關鍵概念，看看兩句本來是讓步、補充、因果、例證還是彼此無涉。先把根本的話題順序理好，再保留讀者辨別轉向時確實需要的詞。
+Begin with the claim in its present form. Which words identify an entity, restrict its extent, mark time, attribute a judgment, or convey the author's attitude? Set these aside long enough to look for material that duplicates another word's work. An adjective can repeat the ordinary meaning of its noun. A category word can merely name what an adjective or a specific term already conveys. A string of general words can occupy the place of one ordinary preposition or conjunction. Remove the repeated work and read the whole proposition again. A shorter phrase that changes a condition into a cause has saved words at the cost of accuracy. (Lines 3605–3767.)
 
-定位見 *The Sense of Flow*、*Managing Information: Old before New*、*A Sense of the Whole*、*Subjects and Topics*、*How to Revise: Topics*、*Beginning Sentences Well*、*Alleged Monotony*、*Faked Coherence*。
+Use three different tests for three kinds of apparent redundancy. With a conventional pair, read each member alone to see whether it covers the entire intended sense. With a noun naming a category, ask if the specific word already identifies that category. With an extended expression, ask whether a short verb or connective can carry the same grammatical relation and force. A phrase conveying a requirement may reduce to *must*. One expressing possibility can reduce to *may*. Those words are equally short and serve very different purposes. Keep the distinctions the author actually makes, including any distinction encoded in a term of art that looks repetitive to an outsider. (Lines 3647–3767.)
 
-### 第 6 課　Emphasis（pp. 79–92）
+Negatives need special attention because English expresses negation through ordinary verbs, prepositions, and conjunctions as well as through *not*. Rewrite a complicated eligibility or notice condition so that the reader can say who has to do what and under what circumstances. An *only if* clause identifies a necessary condition. An instruction to provide a document for a particular purpose can state the practical consequence more economically. Choose between them according to the proposition the text must deliver. In a statement about entitlement, keep the necessary condition identifiable. In directions addressed to someone who wants to apply, a direct verb can foreground the action. Retain an author's explicit rejection when the point of the passage is to deny an earlier claim. (Lines 3769–3813.)
 
-**把困難的部分放在讀者已經站穩之後。** 複雜可以來自文法，也可以來自概念。句首如果同時出現很長的主詞以及幾個陌生的專有名詞，讀者得一邊記著還沒等到主要動詞，一邊自行理解初次見到的概念。如果能先給出熟悉而簡單的主詞和動詞，較複雜的從屬成分就有地方依附。在面向非專家時，先用讀者理解的現象或過程搭起句子，在後面介紹技術名稱；下一句便可把剛介紹的詞當作已知資訊使用。這個辦法能保留同一套必要的術語。專業名詞集中出現在句首造成的閱讀障礙，有時完全可以靠次序化解。
+Metadiscourse tells readers about the writing, the writer's judgment, the progression of the argument, or their own part in following it. A transition introducing a second problem can often become a short ordinal or comparative expression. A sentence that announces its own topic twice can usually begin with the topic. A first-person statement identifying whose interpretation is at issue, or a reference that sends the reader to a particular figure, still performs a job. Remove an introductory frame only after determining whether it adds a perspective or attribution that the English claim would otherwise lose. The result should deliver the same statement in the same voice with less verbal preparation. (Lesson 4, lines 2133–2157. Lesson 9, lines 3849–3889.)
 
-**檢查重音落在哪裡。** 句尾是讀者自然會加重語氣的位置，尤其是在一個足以獨立講完的子句末尾。輕聲讀出整句，然後刻意加重最後三四個字詞。再問自己，這些詞是否值得讀者帶走？若現在加重的是可有可無的重述、資料出處或例行的作者評語，而真正的判斷埋在主句中間，可以移動枝節。引語出自誰有時正是爭議所在，歸屬便可能值得留在句尾；歸屬只是交代讀者怎麼得知消息時，讓它早一點出現，可以把句尾留給消息本身。要先辨明在此處該讓哪一項有分量，再判定資訊位置是否有問題。
+Read hedges by their scope. A reporting verb can qualify how strongly evidence supports a conclusion. A quantifier can limit how many cases it covers. An adverb may restrict how consistently the relation holds. These limits can legitimately coexist. In the comparison of explanations for differences in rhetoric, qualification of the evidence and restriction to some aspects of the phenomenon do separate work. A string of tentative expressions all marking the same uncertainty can usually be reduced. A bare assertion, however, may sound more certain than the named author. The converse applies to intensifiers. Distinguish a documented universal from an emphatic word that contributes only insistence. Read the resulting degree of commitment back to the source. (Lines 3893–3955.)
 
-**三種先試的改法。** 第一，削去句末同義重述，讓有分量的詞自己收尾。第二，將確實要留下的周邊資訊往前挪，例如一個只適用於整體判斷的附帶限制，提早安置之後，結尾便能讀出重點。若它原本只限定某一動作，則要移到仍能看出該限制的位置。第三，將新資訊或需要凸顯的內容往後放。應先讀前後句，免得把需要及早交代的已知話題推到了最末。三種處理從不同位置下手，不必為了一個無力的句尾把整句倒裝，也不必為了製造重音刪掉有作用的語氣。
+### Lesson 10. Give a long sentence an intelligible shape
 
-**可以移動重音的六種英文句形。**
+A reader can handle considerable length after a short clause has established the point. In the discussion of distrust between two political parties, both versions contain multiple relevant facts. The more readable version gives readers a question to consider, then arranges the parties' disagreements, values, constituencies, and history so they can be taken in as details bearing on that question. A version split into short statements can feel abrupt because it repeatedly starts the same explanatory work. Before dividing a sentence, specify the relation that currently holds its parts together. Preserve the opportunity to hear details as members of a group where their common relation supplies the point. (Lines 4089–4141.)
 
-1. 存在句能讓一項新事物在動詞之後才登場。如果接下來一段就要談那個新角色或概念，這個引介便有用。若早已談到該角色，反覆宣告它的存在，則可試著直接以它作主詞。
-2. 被動式能交換施事和受事的資訊位置。若本句打算引出接下來詳談的因素，把這個因素留在句尾，下一句便有自然的話題起點。能否帶出下一句，有時比單讀兩個版本哪一個較短更值得比較。
-3. 使用 *what* 引出的結構可以先提綱，再於後半明確說出所需、所得或所指的東西。重述一遍相同內容時，若這種安排沒有實際改變重音，只多了一層引導，就無須特意套用。
-4. 長名詞子句作主詞時，先用形式主詞 *it* 撐住句首，把長子句後移。讀者可先讀到短短的評價或認定，再處理受到評價的整件事。若評價本身才是新訊息，先交代它可能會改變句子應有的著力點。
-5. *Not only … but also …* 可將兩項共同成立的內容排出強弱，通常後項更突出。用對照句把稱許放末尾和把否定放末尾，會把讀者帶往不同的理解。只有兩項原本就有這一層分量差別時，這樣寫才合適。
-6. 句末重複一個剛出現、讀者已充分認出的長名詞，念起來往往聲音掉下去。若所指清楚，換成代名詞可以讓前面的詞受重讀，能按英文習慣省略重複成分時也可就此停住。但原文刻意重複以突出概念時，題目是那個詞是否該得重音，不能只看它出現幾次。
+To repair a delayed beginning, find the subject of the main clause, its finite verb, and any object that the verb immediately leads readers to expect. A long opening clause postpones the subject. A long noun phrase or intervening explanation postpones the verb. A qualification inserted between a transitive verb and its object interrupts a relation that readers have already begun to build. Try moving the interruption to the beginning if it supplies familiar context or to the end if it supplies new explanation. When neither position will accommodate it, give it a sentence whose subject connects to its neighbors. A very short interruption can be easier to process before a long object than after it. (Lines 4155–4253.)
 
-**段落的主題也會受句尾安排影響。** 話題是各句依次在談誰或什麼，主題則包括在段中以不同詞類反覆出現的觀念。一個段落可以持續以研究者為主詞，卻同時反覆談檢查、心理狀況和告知風險的難題。若開首只讓讀者注意技術進步，後面才出現作者在意的風險，即使各句都接得上，讀者對整段的預期也可能偏了。在有充分發展的段落中，可找出開頭一兩句的重音位置，看看有沒有提示後文持續展開的主要觀念。如果開頭只是過渡或極短的導言，則不必以同一標準要求它預告整段。把段內反覆出現的概念並置起來，再看句首話題和開頭的重音是否指向相容的理解。
+A sentence can start clearly and still lose its shape when each successive clause attaches to the last word in the preceding clause. Find the first point at which the sentence could come to a grammatical and conceptual close. Decide which of the remaining claims develops that point, which introduces a second point, and which merely expands one noun. A separate sentence can give a second point the strength it deserves. A restrictive phrase can sometimes express the local detail. Where several equally important elements belong to the initial claim, coordinate them so that the reader can recognize their shared function. Reshaping the end should reveal the relation among ideas that an accumulation of relative clauses made hard to hear. (Lines 4283–4323, 4397–4427.)
 
-定位見 *Complex Grammar*、*Complex Meaning*、*Emphasis and Stress*、*Three Tactical Revisions*、*Six Syntactic Devices to Emphasize the Right Words*、*Topics, Stress, Themes, and Coherence*。
+Three forms of modifier offer different ways to carry a thought beyond a possible ending. A resumptive modifier repeats a significant word and develops it. A summative modifier names what the preceding clause amounts to and then develops that description. A free modifier comments on the subject of the nearby clause, often through a participial or adjectival phrase. The second form needs a summary noun faithful to the preceding proposition. In the population example, a term for demographic change gives the following comment about social implications a specific antecedent. The third form needs an unmistakable subject. Attach a description of a person's awareness to that person rather than to the action or object that happens to stand nearest. (Lines 4323–4395.)
 
-### 第 9 課　Concision（pp. 122–136）
-
-**先辨認字詞究竟承擔什麼。** 一句話若給人拖沓的感覺，癥結可能是幾個詞各自很短，彼此卻重複同一層意思。逐一看它們是不是提供了新的動作、限制、數量、態度或對照。若一字拿掉，剩下的意思和語氣都沒變，才有刪字的理由。若幾個字散在不同位置，共同造成同一效果，光替換其中一個「冗詞」可能仍無濟於事。精簡的單位可以小到字或短語，大到一段連續預告下文的話。先試著說出這段話本身要傳達的事，再判斷剩下的字是在幫助還是拖慢讀者。
-
-**六種不同的刪改。**
-
-1. **少有內容的填充詞。** 某些常用副詞、形容詞或概括名詞容易成為口頭習慣。讀到強調真實、特定、基本或個別的詞，先把它拿掉，看它原來區分了哪兩種情況。如果本來就在對比實際與假設、一般與特殊，這個詞可能恰好是重點。列為檢查對象，不等於每次遇見便可直接刪除。
-2. **同義的並詞。** 成對出現的字有時由不同語源或措辭習慣留下，兩者在眼前這個短語中可能都只表達「完整」。保留一個即能說足時，讀者不必再猜兩字有何差別。若兩詞各自命名一個對象或程度，或作者另有分別，則須依實際意思比較是否重複。
-3. **已經含在別詞裡的內容。** 一個具體詞有時已含修飾語指出的特性，動作也可能預設了一部分情境。描述形狀、大小、色彩等屬性時，若形容詞本身已直接交代所問的屬性，額外的類別名詞就不一定需要。先指出究竟是哪個詞已涵蓋被刪的意思。看似可由常識補出的細節，和另一個詞本來就表達的內容，有不同的刪除理由。
-4. **用一個足義的詞替代片語。** 若一長串字只是交代條件、時間或讓步，可以用能表達同一關係的連接詞。若片語其實交代某個行動，可以改用準確動詞，再檢查誰做、做了什麼。一個表示「有可能」的架構有時可以收進情態動詞，不能把表示可能的部分也一併壓掉。可用字數較少的換法很多，能保留相同關係的才是真正的替換。
-5. **把難解的否定化為可讀的說法。** 除了 *not* 和 *no*，表示禁止、欠缺、排除、除非或例外的字也帶有否定。先把每個否定連回它管轄的動作或條件。若同時有被動和名詞化，不妨先找出哪個動詞配哪個角色，再判斷能否正面表述。改完重讀兩邊，注意哪些情況下條件成立、哪些情況下不成立。當作者的重點就是要否定某件事，保留否定句可以維持該有的重音。正面措辭本身不能證明判斷等值。
-6. **試刪形容詞與副詞，再補回讀者需要的部分。** 先遮住修飾語，重讀剩下的內容，看有沒有丟失辨別對象、行動或程度所需的條件。有些修飾語只是告訴讀者「這很重要」，卻說不出何處重要。另一些則是讀者區分兩類資料的唯一線索。判斷應建立在刪前和刪後還能理解多少，不能把副詞或形容詞當作先天多餘的詞類。
-
-**辨別預告、歸屬與態度。** 在簡單主張前連續堆上「我要談的是」「我們必須注意」「值得指出」，會讓讀者讀進很遠才碰到所談的事。省去預告後，若轉折或段落順序仍不明確，可以留下足以引導的短詞。在專業論證中，某些看似同類的詞卻把觀察與推論分開，或提示後面的話只是某人的判斷。尤其要查看原句表達的確信程度。*May* 或 *suggest* 把主張限定為可能的情況；*some* 則顯示這項判斷只涵蓋一部分。只在語意和管轄範圍真的重疊時，兩個限定才可能互相取代。
-
-**判斷保留幾層限定。** 接連以「似乎」「某些」「可能」「多少」形容同一主張，會使讀者難以判斷作者願意承擔多強的主張。但把所有限定一概刪除，會使本來可信而審慎的陳述變得冒進。先確定哪個詞界定證據與結論的關係，哪個界定涵蓋的數量或頻率，哪個只在替另一個限定再墊一層。比較刪改前後，讀者是否仍能聽出同樣的自信和保留。強化語也類似，*clearly* 不能把證據補強。相反地，一個看似無修飾的直述句，光靠欠缺限定就可能比原來任何一個強調詞都更肯定。
-
-**保留可聽見的說話者。** 說明文中的閒談、安慰與直接稱呼，看起來都能縮，但這些字會讓讀者感到有人陪著他完成困難的工作。同一段給寫作者的建議經過多次縮減，寄託在話裡的親切與從容也會逐漸消失。若本來是需要快速查閱的指示，省去繞路的說明可能合宜；若讀者現在感受到的善意和親切正是這段文字的一部分，就應聽一聽縮短後是不是太生硬。字數只能證明有多少字被刪，無法證明讀者還聽得到一樣的聲音。
-
-定位見 *How to Revise: Concision*、*Redundant Metadiscourse*、*Hedges and Intensifiers*、*Concise, Not Terse*。
-
-### 第 10 課　Shape（pp. 137–159）
-
-**找出句子在哪一刻成立。** 長句有兩種常見的吃力方式。一種是一直讀不到可以獨立成立的主句，讀者手裡已累積許多條件卻還不知道它們在說明什麼。另一種是主句早已說清楚，後面卻逐層附上解釋，讀者失去連接點。可先把主詞、主要動詞和必要的受詞讀在一起，再把其他成分逐一放回去。若是前面太重，提早給讀者一個短而明白的主張。若是後面拖長，先問後續材料要支援哪一件事，再選擇分句、平行並列或另起一句。兩種問題若都只用句長診斷，很容易拆錯地方。
-
-**三處容易切斷主幹。** 一是主詞之前放入太長的引導從句，讀者讀完還得回憶它在限定什麼。可以把長背景移到已清楚表明的主張後，或讓背景獨立成句。若一句簡短的條件或讓步正好連回上文，保留在開頭反而自然。二是主詞本身包進整套說明，或在主詞與動詞中間插入很長的修飾。先寫短主詞和動詞，再把較長的補充挪到主句旁邊。三是動詞和它的受詞被插語隔開，讀者需要等很久才能知道這個動作指向什麼。移走插語時順便看下句談什麼；可以接下文的那一部分若放在本句末尾，往往同時改善句形和銜接。但受詞特別長、可移的介系詞片語很短時，先短後長也可能讓整句更順。
-
-**延遲和失控之間的差別。** 有些長句故意將幾個同形的條件或情境放在前面，讓讀者等著主句落下，最後的判斷才有力。只要並列形狀明白，讀者知道各部分累積到哪裡，這種延宕就會形成節奏。若聽者在主句出現時已經忘了開頭支配的是什麼，或每個條件其實修飾不同的動作，原有延宕就造成了負擔。檢查時要問能否聽出一整組條件和它所指向的結論。只要句首超過若干字就將主句提前，可能把原先有意安排的高潮改成一般說明。
-
-**收拾無止境的句尾。** 一串關係子句可能各自文法正確，最後一個 *which* 卻讓讀者找不到所指。先在能自然收束的地方停一下，再判斷後面的材料值不值得另起一句。若只是關係代名詞和繫動詞撐長了修飾語，可試著縮成短語。若後半其實解釋另一個需要正面介紹的新概念，可提成獨立句，讓讀者獲得新的起點。若幾個成分共同支援同一點，可將它們並列，看層次和比重是否更明白。分句會改變讀者感到的附屬關係，改成並列也會把幾項材料放在相近層次，應先辨認關係再挑句形。
-
-**三種能讓長句從中途重新起步的修飾。** 重提式（*resumptive modifier*）在一個已完整的片段後重複承接用的關鍵詞，再展開該詞所帶出的說明。它特別適合隔了幾個可能的先行詞後，需要提醒讀者接回哪一項的情形。總括式（*summative modifier*）用一個名詞片語概括剛講完的整件事，再對這件事補說。讀者得能認出那個概括詞何以貼切，若它偷帶了一個更強的評價，後面接得再順也會改變立場。自由修飾語（*free modifier*）則補充說明附近主句的主詞，形式可以是現在分詞、過去分詞或形容詞。它能放在前或後，取決於讀者在那裡是否能辨認它在講誰。若隱含的角色和主句主詞不相符，這種縮寫反而會製造懸垂修飾語。
-
-**並列有兩道檢查。** 先問文法上每一項能否與同一個起頭相接，尤其主詞後串接兩項較長的補語時，讀到第二項開頭能否找回第一項的起點。再問概念上這幾項究竟是不是同層。原本分別是理由和反面的情況，卻全用 *and* 平排，讀者便得自己推斷關係。在並列長短差別明顯時，可以試著把短而熟悉的一項放前，長而需解釋的一項留後，聽整組有沒有較自然的終點。有些不同文法形式在英文裡能協調並列，例如名詞片語和表示方式的子句；當功能與節奏都清楚，不必為了詞形齊整重寫。用成對的連接詞時，把兩邊應比較的項目放在相應位置，讀者才知道被比較的究竟是兩個動作、兩個對象，還是兩個判斷。
-
-**讀到指向模糊時，先修指向。** 如果前一項長到讀者忘了第二項從哪裡接出，可縮短前半，或重複一個能提醒讀者接點的詞。代名詞若可能同時指學生或成人，重提名詞往往比換一個更短的代名詞清楚。副詞介於兩個動作之間時，先試讀兩種位置，看它說的是行動發生太常，還是結果出現太常。句末時間片語有時可修飾觀察的時間，也可修飾觀察所得的情況，必須回到原意才能移位。句首非限定修飾語隱含的人或事若和主句主詞不同，可把修飾語改為有明確主詞的子句，或調整主句主詞，使實際參與者接得上。這幾種修法都針對讀者要用哪個詞來理解其他詞，未必需要縮短整句。
-
-定位見 *Starting with Your Point*、*How to Revise: Long Openings*、*How to Revise: Sprawling Endings*、*Resumptive Modifiers*、*Summative Modifiers*、*Free Modifiers*、*A Unifying Principle: Short to Long*、*Troubleshooting Long Sentences*。
+Read coordinated phrases for their grammar as well as their lengths. Items that answer the same question can share a frame. A correlative conjunction should introduce comparable constituents on both sides, so readers can anticipate what the second part will supply. Shorter items can prepare the way for a longer one that carries a qualification or an important distinction. That order is especially effective when the reader can recognize the first element at once. If the author builds toward a particular conclusion, preserve that progression in choosing which element to expand or place last. An intentionally suspended main clause can produce a strong close. Its value depends on the shape of the buildup and the force of the arriving assertion. (Lines 4173–4181, 4397–4479.)
 
 ## Worked Example
 
-談一家公司的近況時，兩項事實同時成立。銷售表現依然強勁，股價卻已下跌。要檢查句尾的重音，先把兩種句形分別讀給同一位想了解公司處境的讀者聽。
+### Two ways of looking at a minor work of art
 
-第一個版本以 *although* 領起銷售狀況，把跌勢留給主句收尾。聽者先承認業績仍好，再接到真正需要注意的警訊，股價正在滑落。第二個版本仍用讓步結構，卻把股價下跌放在前面的子句，用銷售強勁作結。這次壞消息成了已承認的背景，讀者可能讀到一個值得把握的投資機會。兩個版本所含的公司事實一致，語法也都清楚，作者希望讀者對公司形成的整體判斷卻相反。
+Eva Hoffman's discussion of minor art in Lesson 10 distinguishes two audiences. An aspiring artist can learn from the minor, the unfinished, and even the unsuccessful. For the amateur spectator these works provide daily sustenance. The further pleasure they might lead to is a possibility. The lesson compares Hoffman's two-sentence passage with an editorial variant that puts both perspectives into one chain of subordinate clauses. The useful difference is visible even without counting words. The passage gives each audience an entry point and makes the development within each point of view audible. (Lesson 10, lines 4397–4427.)
 
-此時再試「大聲讀出句末幾個詞」的檢查。第一個版本讓人聽見跌勢，第二個版本讓人聽見銷售表現，正好說明為什麼檢查重音不能只驗「兩件事都有寫」。改動若只是讓句尾更俐落，卻把原先要讀者擔心的事壓進讓步從句，就要把主從關係改回去。（第 6 課，*Emphasis and Stress*、*How to Revise: Stress*）
+**Recover the two points of view.** Mark the phrase introducing the aspiring artist and the phrase introducing the amateur viewer. Each tells readers for whom the following judgment holds. The work is the object of attention in both sentences, so it can recur in a short, recognizable form in the second. Making the artist and the viewer interchangeable would spoil the argument. A model can teach a maker how to proceed or what to avoid, while a regular pleasure can help a spectator reach a further kind of appreciation. These two circumstances explain why the second sentence can repeat the first sentence's pattern without merely restating its content. (Lesson 10, lines 4399–4427. Lesson 5, lines 2421–2441, 2567–2589.)
+
+**Listen to what the coordinate elements do.** The first group enlarges the kinds of work worth looking at until it reaches work that has gone wrong. The second part of that sentence turns a prospective artist's attention in two directions, toward a way of working and toward what can go wrong. In the second sentence the viewer's regular enjoyment and the possibility of further appreciation have a common source in those works. A string of dependent clauses can make the final appreciation appear to grow only from the nearest detail. Coordination gives the reader an audible return to the shared subject and enough room for the last idea to develop. (Lesson 10, lines 4397–4431.)
+
+**Try an independent rendering of the structure.** Here is an editorial paraphrase of the passage's reasoning. *For an artist learning the craft, even an unfinished or unsuccessful work can teach a lesson in what to do and what to avoid. For the amateur viewer, such works offer everyday sustenance and can open the way to deeper pleasures.* The repetition at the two openings makes the change in perspective explicit. Within each sentence, a common grammatical frame groups the contributions of these works. Read the two predicates of the second sentence separately. The viewer receives nourishment now. What the works may open up later remains a possibility. (Lesson 10, lines 4397–4427.)
+
+**Make a decision about what survives the edit.** The paired openings and the increasing elaboration can be recovered from a bare account of the ideas. Hoffman's shift from everyday sustenance to deeper pleasure adds a way of experiencing those ideas. If a source passage makes comparable use of imagery, keep enough of that movement to give the reader more than an inventory of benefits. A long relative clause can stay if it completes a parallel structure and the reader knows what it modifies. A repeated word can stay when it marks the step from a first pleasure to a fuller one. Judge shape and concision together by comparing who is speaking, who is being addressed, and what the reader is invited to feel at the close. (Lesson 10, lines 4397–4459. Lesson 9, lines 3971–3991.)
 
 ## Decision Rules & Judgment
 
-| 讀者遇到什麼困難 | 比較哪兩種讀法，怎麼決定 |
-|---|---|
-| 動詞到得太晚，讀者還說不出誰做了什麼 | 一次只作一項改動，先讓重要角色和動作成為主詞與動詞，再看抽象名詞中是否仍有需要保留的概念。若短名詞本來用於回指前一事件，展開它反而會截斷句際銜接。（第 3–5 課） |
-| 一句改成主動後看起來乾脆，放回段裡反而跳題 | 把主動和被動都接在同一個上句後，並各接一次下句。比較施事是否已知、前句能否帶到句首、本句句尾能否帶出下句。能延續原本視角並保住必要責任的一版更合適。（第 4、5 課） |
-| 同一話題的字反覆出現，試用代名詞後指涉卻不穩 | 遇到兩個可能的先行詞，寧可重提能辨認的名詞。到了句末，讀者剛聽過的字若只造成無力的收尾，而且所指清楚，就可試用代名詞或省略。（第 5、6、10 課） |
-| 名詞已拆開，子句之間卻仍不清楚 | 試用原因、條件、讓步或並列的連接讀回各子句，看哪種真正符合兩個判斷的關係。若讀者能明確看出彼此只是接續，務必避免強加推論。碰到概念不平行的內容，靠文法平行也無法補救。（第 3、5、10 課） |
-| 專業說明生硬，讀者卻需要其中的名稱 | 找出專業詞在段中第一次出現的位置。先讓讀者理解它所命名的現象，在句尾引進名稱；下句可以從已介紹的名稱起步。在複合名詞裡保住必要術語，展開術語外面的動作和對象。（第 4、6 課） |
-| 把一個片語刪去之後，聲音變強或結論變大 | 判斷被刪的是空話、程度或證據限度，還是把注意力引向特定詞的語句。訊息相同但語氣不同時，應比較作者願意承擔的斷言有多強。讓步與歸屬也要查它們現在支配的是哪一項主張。（第 4、6、9 課） |
-| 結尾接連出現修飾語，讀者已有三個可能的接點 | 保住原本要說明的對象，依情況選重提關鍵詞、概括已說事件、還原明確主詞或另起一句。若試改後仍可讀成兩種不同的動作或時間範圍，先移回能排除誤讀的位置。（第 10 課） |
+**When two revisions both sound natural, read the neighbors.** Put one version back in the paragraph. Name the topic it inherits and the information it leaves for the next sentence. Try the other version. Prefer the transition that keeps the intended perspective and connects the two sides. Decide about a passive, a repeated noun, or a delayed technical label at this scale. (Lessons 4–6, lines 2037–2083, 2337–2399, 2673–2719.)
+
+**When a cut feels costly, say what disappeared.** An attribution identifies the owner of a claim. A hedge calibrates confidence. A repeated image can sustain a voice. Restore the wording needed for the particular job, then see whether the remainder can be shorter. Compare the resulting scope and strength with the source, especially after changing a negative or moving a qualification. (Lesson 9, lines 3769–3813, 3849–3955, 3971–3991.)
+
+**When the sentence feels long, locate the wait.** Mark where the main clause becomes available and where each later element attaches. Repair the first delay a reader would experience. Read the close aloud to see whether the listener can hear the point and the relations among its details. (Lesson 10, lines 4109–4141, 4155–4253, 4283–4303.)
 
 ## Key Takeaways
 
-1. 判斷詞形前先認出角色和動作。短名詞可承接事件、命名對象或保住熟悉的概念。語法上的主詞也能是受事、事物或概念。（第 3、4 課）
-2. 句首讓人辨識話題，句尾讓人聽出重點。前後句能否承接和整段是否維持主線，要分別檢查。（第 5、6 課）
-3. 當改句牽涉語態、重音和讓步，逐項事實仍然正確並不足夠。讀者接收到的歸屬、觀點和判斷也會隨著位置改變。（第 4、6 課）
-4. 精簡要分辨哪些意思已由其他詞交代，哪些詞正好限定了命題。移除作者的保留、親切或謹慎，有時是很高的縮句代價。（第 9 課）
-5. 長句可以清楚，前提是主幹可辨、並列項目層次一致、修飾有所依附。短句若各自拋出陌生概念，也可能使讀者寸步難行。（第 5、6、10 課）
+- Use a specific subject and verb when they reveal who does what. Keep a useful abstraction or passive when it carries the reader's topic forward. (Lessons 3–5, lines 1661–1707, 1939–1953, 2337–2367.)
+- Place enough familiar information early to make the next distinction intelligible. Give the words that carry that distinction room to register at the end. (Lessons 5–6, lines 2369–2399, 2761–2791.)
+- Accept a shorter or differently shaped sentence when its readers can recover the same claim, hear the author's degree of commitment, and follow the passage on the first reading. (Lessons 9–10, lines 3893–3955, 3971–3991, 4431–4463.)

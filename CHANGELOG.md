@@ -19,9 +19,13 @@ For a skill, the version numbers are read as follows:
 
 ### Changed — 2026-12-01
 
+- Distilled the five English guides directly from the supplied English texts. The two Taiwan Chinese guides use Chinese headings and prose. Recorded the source and writing language per file.
+
 - Made drafting, bilingual revision, target-only editing and source-checked sign-off explicit for both directions. Added local diagnostics, revision choices and delivery checks.
 - Reworked the four existing references against the supplied Markdown versions. Added references for 余光中, Williams and Bizup (12th edition, Lessons 3–6 and 9–10), and Orwell.
-- Added source-located examples and counterexamples, a seven-file source manifest and comparative editing trials.
+- Added source-located examples, counterexamples and comparative editing trials.
+- Assigned Zhu Yikang to stage 3 Chinese prose revision and Yu Guangzhong to the stage 4 grammar read. The reference router now specifies stage, direction and scenario for all seven guides.
+- Replaced the chapter-by-chapter Zhu reference with a Chinese prose revision manual. The source manifest pairs the published translation with Armstrong’s English original.
 
 ### Added — 2026-10-30
 - Expanded Pellatt & Liu coverage of technical consistency, legal clause scope, and the previously omitted business chapter: obligations, party identity, deadlines and forensic revision.

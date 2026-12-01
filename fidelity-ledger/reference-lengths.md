@@ -4,19 +4,19 @@
 
 | 來源 | 全檔下限 | 全檔實測 | 扣除標題與書目列 | 超出下限 |
 |---|---:|---:|---:|---:|
-| [Pellatt、Liu](../references/reference-pellatt-schema.md) | 8,912 | 9,678 | 9,370 | +766 |
-| [Baer、Mellinger 編](../references/reference-baer-text-formation.md) | 7,269 | 7,667 | 7,345 | +398 |
-| [Zhang、Feng 編](../references/reference-zhang-multimodal.md) | 7,800 | 8,128 | 7,840 | +328 |
-| [朱怡康譯本](../references/reference-zhu-yikang-voice.md) | 8,496 | 9,253 | 8,845 | +757 |
-| [余光中](../references/reference-yu-chinese.md) | 4,800 | 5,375 | 5,083 | +575 |
-| [Williams、Bizup](../references/reference-williams-bizup-style.md) | 6,974 | 7,703 | 7,512 | +729 |
-| [Orwell](../references/reference-orwell-english.md) | 4,800 | 5,188 | 4,898 | +388 |
+| [Pellatt、Liu](../references/reference-pellatt-schema.md) | 8,912 | 9,912 | 9,545 | +1,000 |
+| [Baer、Mellinger 編](../references/reference-baer-text-formation.md) | 7,269 | 8,060 | 7,734 | +791 |
+| [Zhang、Feng 編](../references/reference-zhang-multimodal.md) | 7,800 | 8,681 | 8,339 | +881 |
+| [朱怡康譯本](../references/reference-zhu-yikang-voice.md) | 8,496 | 9,608 | 9,191 | +1,112 |
+| [余光中](../references/reference-yu-chinese.md) | 4,800 | 5,401 | 5,083 | +601 |
+| [Williams、Bizup](../references/reference-williams-bizup-style.md) | 6,974 | 7,724 | 7,498 | +750 |
+| [Orwell](../references/reference-orwell-english.md) | 4,800 | 5,414 | 5,157 | +614 |
 
 單位為估算 tokens。依工具的字元算法，漢字、假名等密集字元每 1.5 字折算一個 token，其他字元每 4 字折算一個，對全檔求和後取整數。全檔計算包含書目和段標。「扣除標題與書目列」另將標題、來源列、格式列與空行去除，段落以單換行相接，包含隨文定位與方法名，七份單計正文也都達到各自的下限。數值可用上游 `tools/count_tokens.py` 或本專案的檢查程式重算。[本機檢查](check_repo.py) · [逐檔檢查結果](repository-check.json)
 
 ## 內容配置與回查
 
-每份參照有五個主要區段，以該來源的一個完整案例收束分析，其他章節按需要使用短例、條件及反例。以下記錄此次擴寫中實際回看的材料，供維護者查證。「規劃值」採全檔估算，以各書篇章數代入 study／text 公式，本次採用全值作為下限。較長的篇幅用來交代會影響定稿選擇的實例與例外。翻譯時按任務載入相關檔案。
+每份參照有五個主要區段，以該來源的一個完整案例收束分析，其餘內容依來源選擇短例與適用條件。英文各檔這次重新從原文撰寫，主案例與覆核位置見[英文原文重讀紀錄](coverage-audit.md)。以下亦保留編稿過程中查讀的其他來源位置。「規劃值」採全檔估算，以各書篇章數代入 study／text 公式，本次採用全值作為下限。較長的篇幅用來交代會影響定稿選擇的實例與例外。翻譯時按任務載入相關檔案。
 
 ### 余光中
 
@@ -24,7 +24,7 @@
 
 ### 朱怡康譯本
 
-由前言及十二章到結語，追蹤各段的行動者、視角、引述、預測與實際結果。第 163 行區分「很想回嘴」與已說出口；第 1517 行區分獲准行事與事情已發生；第 1833–1843 行區分讓步、必要條件及推測；第 2551–2563 行核對多恩轉入萊修斯的完整段落。只分析中文成品，沒有拿中文段落反推譯者如何改動英文。
+現版依英、中兩份 Markdown 重寫為中文技術手冊。原書十二章是篇幅配置的依據，正文依寫作問題分節。定位可核對英 177／中 253 的寫景次序、英 151／中 197 的自述、英 689／中 1517 的許可語氣，以及英 131／中 177 的完整實例。正文以正面寫法、可採用的中文措辭和驗收條件說明各項技術。其餘定位見[雙語選段的審讀紀錄](coverage-audit.md)。
 
 ### Williams、Bizup
 

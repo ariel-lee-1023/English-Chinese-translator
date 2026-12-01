@@ -1,114 +1,87 @@
 # Politics and the English Language — George Orwell
 
-**Format**: md | **Sections**: 1 | **Depth**: study | **Direction**: 中譯英的英語審讀
+**Format**: md | **Sections**: 1 | **Depth**: study | **Direction**: Chinese to English, target-language revision
 
-**Source**: 指定的英文 Markdown 單篇本文。以下行號是該檔案的一基行號。開頭五段例文各有自己的發話者，第 65–77 行的現代英文仿寫才是 Orwell 刻意寫成的壞例。檔案夾入的 Stanford 申請文件頁尾不屬於文章。
+**Source**: George Orwell, *Politics and the English Language*. Line numbers refer to the supplied English Markdown. The five opening specimens are quotations from other writers. The later rewriting of Ecclesiastes and the imagined defense of repression are Orwell's own demonstrations.
 
 ## Mental Model (read first)
 
-一句英文已經成形，仍可能沒有說明發生什麼事。現成片語之所以省力，在於選了一半，另一半就自己跟上來。寫的人可以藉聲調表達贊同或厭惡，讀的人也能認出他站在哪一邊，至於他究竟肯定了什麼、能舉出什麼證據，雙方可能都沒有多想。審讀表意散文，要找回本來想傳達的意思，再看實際選中的字能不能讓別人也想到那件事。若整段原本就在表現某人迴避直說，這種迂迴本身也有可辨認的作用。（第 17–23、43–45、79–103、117–119 行）
+A phrase can arrive complete with a respectable rhythm and leave its user little occasion to decide what actually happened. Before polishing such a sentence, recover the action, the people affected, the grounds for the judgment and the person making it. Then listen for what the chosen English will lead a reader to picture or believe. A public speaker's evasiveness, a critic's praise and an essayist's qualified guess carry different commitments even when their sentences use much the same vocabulary. (Lines 43–53, 79–97, 103–119.)
 
 ## Frameworks & Structure
 
-### 模仿成習之後，語句也會反過來影響思考
+### Find out how much of the thought the words actually carry
 
-開頭討論一個看似合理的推論。若語言必然隨政治經濟環境而改變，個人修一個動詞似乎無足輕重。問題在於影響可以往兩個方向走。含混的想法容易寫成鬆散的句子，別人仿效這些句子，又更容易在沒有想清楚時就完成一段話。若已能認出一種可以避免的習慣，改掉這種習慣就有具體作用，即使整個社會的語言不可能一下子改觀。檢查的起點可以小到一個有實質意義的介系詞或一個寫反的形容詞。（第 17–25、79–81、109–117 行）
+Start with a sentence whose general drift feels immediately familiar. Read it once for the feeling it conveys and once for the particulars that would let someone agree or disagree. A writer can express hostility to an organization with considerable force while leaving the reader little idea which action deserves criticism. Equally, a cautious writer can know precisely which two things are being compared and lose the direction of the comparison in a chain of qualifications. The general impression tells you where to look. It cannot settle which of these problems you have. The repairs differ markedly. One comparison may need a single connective corrected. A string of accusations may still need an account of what the accusers allege. (Lines 23–45, 77–81.)
 
-這也關係到如何判斷一個用字的年代。長久使用的詞可能仍然好用，新造的詞也可能精確。值得問的是它在這裡是否還能讓讀者掌握事物。文章末段舉出兩種一度隨處可見的說法，一個承諾遍尋所有途徑，一個承諾翻遍每一塊石頭。某些記者加以嘲弄，它們在當時便少有人用了。這是局部風氣可以改變的例證，無須據此認定這兩個片語在任何年代、任何人的口中都沒有用途。（第 111–117 行）
+Try breaking the unit of composition at a different place. A familiar group of words often comes to mind with its partners already attached. Taking one word at a time restores choices which a polished English formula can obscure. A statement that someone acted, stopped acting or prevented somebody else from acting calls for a decision about that action. Adding an impressive adjective to a general noun seldom settles it. Work back far enough to decide whether the speaker is reporting an event, predicting it, judging it or repeating the approved description of it. These are different things to do in English. They also place different demands on a reader who wants to know what supports the sentence. (Lines 43–53, 75–81.)
 
-### 五段壞例要分開讀，同樣不流暢可能有不同病因
+### Give an operator its actual job
 
-第一段談 Milton 的思想轉變，一個五十三詞的句子裡疊了五重否定，還用了一個方向相反的詞。逐一弄清各否定究竟落在哪個命題，會發現其中有一個使原來的判斷說不通。另有一處本想說關係變得相近，寫出的 *alien* 卻使人讀成更加疏遠。把句子分成數句或刪一個長詞，未必能挽救錯了方向的敘述。這種情形得先處理肯定、否定以及比較關係，否則修出來的通順英文反會把錯意說得更篤定。（例 1，第 25–27、77–81 行）
+In English a predicate can pass most of its semantic work to a noun or adjective. A general verb then supplies tense and a link to the rest of the sentence. To revise such a predicate, first say what change the object underwent or what someone did to it. Look for a verb that expresses that change on its own. Consider a device described as having been rendered inoperative. Breaking a device, switching it off and preventing it from operating can leave it in much the same immediate condition. The verbs commit the speaker to different methods and consequences. If the source establishes only the condition, select a wording that preserves that limit. If it names the method, a precise verb can carry both action and result. The value of the shorter construction depends on this distinction. (Line 51.)
 
-第二段批評一套英語慣用法，卻讓好幾個慣用意象在同一句話裡打架。詞語單獨查都有義，放在一起卻無法理解一個能做遊戲的語彙組合怎麼又成了開處方的人。批評者嫌棄日常說法，自選的艱深形容詞也沒有用準。遇到類似的不協調，查最罕見那個字的實義是一個動作，把兩個片語當成看得見的事情、試著說明它們如何同時發生則是另一個動作。只修拼字，前後情境仍可能互相牴觸。（例 2，第 29、79–81 行）
+Work through the rest of the clause as well. An action can hide inside a prepositional phrase even when the main verb is serviceable. Naming an examination, for example, can be expanded into an account of someone examining something. In one sentence the inspection itself is the topic. In another it supplies the means by which an investigator learned something else. Keeping the method in a subordinate phrase while restoring an ordinary verb can give the reader both relations. Apply the same scrutiny to the links between clauses. A long phrase announcing that a consideration bears on the matter may express a reason, a condition, a topic or little more than a pause. Decide which relation is present before choosing the smaller connective that fits it. (Line 51.)
 
-第三段心理學文章一連使用人格、制度、社會聯繫等抽象說法，又用鏡子互映收束。能看出它在比較兩種立場，不等於已經明白比較的內容。孤立段落不足以確定時，整篇的上下文也許能補足。第四段政治傳單的情形不同，讀者大致知道它指斥哪些人、傾向哪一邊，許多本來能分別查證的指控卻全擠進熟套的辱罵裡。前者須尋找能解釋詞義的上下文；後者即使陣營一望即知，仍得分清具體指控和純粹發洩。這五份文字是選出來展示問題的例子，並沒有以統計方式確立當時所有英文的面貌。（例 3、4，第 23–33、79–81 行）
+### Decide whether an image can still be seen
 
-第五段來信大談廣播口音。讀者聽得出寫信人的慷慨激昂，卻得在一連串英國、獅子、吼聲和其他形象中猜他究竟要廣播機構怎麼改。越激烈的形容詞，並沒有讓改革內容越清楚。要區分判斷與姿態，可試著指出有哪些字真的區分了兩種做法，哪些字只告訴讀者「我很贊成這一方」。後者仍是這位來信者的聲音。若一段話的功能正是引來信為例，讀懂它的空泛和把它當作作者自己的文風，是兩件不同的事。（例 5，第 35–45、79–81 行）
+There are at least three reasons an English figure may be easy to understand. A fresh image lets readers picture a relation they would otherwise struggle to grasp. A once-figurative expression can become an ordinary, economical word for a quality. A familiar slogan can also be recognized instantly by anyone who knows the political group or profession that repeats it. Ease of recognition tells you little about which kind of work it is doing. Think of the physical scene only when the figure actually calls for one. A description of someone's resolve in terms of iron may already function as a compact statement of firmness. The reader can use it without reconstructing a metal object. (Lines 47–49.)
 
-### Dying metaphors：一個意象現在還做不做事
+The more revealing case lies between a fresh figure and an ordinary word. A phrase may retain enough imagery to propose a scene even though its users have stopped noticing which scene it proposes. The hammer and anvil illustration asks the writer to consider which object suffers in the familiar figurative assignment of roles. The point of checking the image is to discover whether the sentence gives the relation the writer intends. An expression that draws much of its force from everyone having heard it before is especially worth the trouble: the reader who sees the scene may draw a different conclusion from the reader who merely recognizes the expression. In a translation, decide which relation the source gives before trusting a familiar English counterpart. (Lines 47–49.)
 
-新鮮的比喻能讓人想見事物，看出原先沒注意到的一種關係。另一端是已經成為普通詞義的死喻。平時談堅強意志，未必要逐次想像金屬，聽者也能立刻明白。容易造成麻煩的是處在兩端之間的成套說法：還扛著一個具體形象，看似生動，實際寫下時卻沒有人把那個形象想到底。單憑「很常見」不能斷定一個詞的使用有誤。要看慣用的說法在這個位置是否仍幫讀者辨識一件事，或只是代替寫作者思考應用哪個詞。（第 45–49 行）
+Several figurative expressions may be intelligible in isolation while competing badly for the reader's attention in a single sentence. The Hogben specimen moves among incompatible activities while objecting to someone else's vocabulary. Asking the reader to picture who or what can perform each activity brings the conflict into view. One repair is to keep the single image that expresses the relation most exactly. Another is to put the underlying objection into ordinary words. There is no requirement to find a fresh figure every time a borrowed one is removed. The question is what helps this reader grasp an actual point. A speaker who deliberately makes a conceit topple into absurdity poses a different editorial problem: the collapse may be the effect an English version needs to reproduce. (Lines 29, 45–49, 77–89.)
 
-有時拼法只改一個字母，整個動作就變了。靠腳趾對準一條線，與用繩子把線拖走，是兩個不同的動作。若只是因為兩個詞聽起來相近而接上後半句，套話的外形幾乎完整，理解卻已經中斷。另一種錯位出現在鐵鎚與鐵砧的說法裡。說話者藉兩者的相遇暗示哪一方受損，若真正想一想器物如何碰撞，承受敲擊和最後被敲壞不是同一回事。審一個比喻可以問兩個問題：形象本身容許這樣的動作嗎？它給事件雙方分配的力量與結果，是否符合此處想說的意思？（第 47–49 行）
+### Separate a term's meaning from the prestige it confers
 
-混用意象則不一定有拼錯的字。頭半句借一種行為起勢，後半句的固定搭配又召來另一種，一個主詞被迫承擔兩個互不相容的動作。讀者若只接收到大致的厭惡或讚許，可以一路忽略這個困難。遇到此處，不妨還原各片語真正讓人看見的東西，再判斷是否有一個形象值得保留。如果各自都沒有使意思更清楚，換一個更新奇的比喻也不一定有用，平實表達原意即可。（第 47–49、79–89、117–121 行）
+Word choice can tell the reader how to regard an event before the writer has offered reasons. Technical-sounding diction can make a judgment look like the result of impartial measurement. An adjective of historical grandeur can lend an ordinary dispute the scale of an epoch. Archaic military imagery can cast an account of international affairs as a pageant. In each case ask what claim survives when the words carrying prestige are provisionally removed. If something was measured, the English should permit the reader to identify what it was. If an event marks a turning point, the surrounding account should make the nature of that change intelligible. If the speaker is deliberately celebrating it, that act of celebration is itself part of the meaning. (Lines 53–57.)
 
-### Operators or verbal false limbs：主句有動詞，動作卻不在動詞裡
+An unfamiliar term may mark a real distinction, identify an institution or establish that the speaker is quoting a particular tradition. Its origin alone cannot tell you whether to change it. Try stating the idea in familiar language. Compare the boundaries of the two descriptions. If the ordinary term covers a much wider set of actions, or leaves out the historical use on which the author relies, the specialist wording has a function. If both expressions cover the same cases, compare their effects on the speaker's standing. The long form may lend a modest judgment the air of a settled finding. The essay's own discussion of classical roots is explicitly qualified near its end. A preference for words that cover the meaning economically is compatible with keeping a word of Latin origin that does the job well. (Lines 53–57, 115–131.)
 
-許多英文句子表面上配齊了主詞、動詞和受詞，主要動詞實際上只是在替一個形容詞或名詞搭架子。表示讓某物不能運作、與人接上聯繫、產生某種效果之類的片語，都容易變成伸手就拿的半成品。句子每多一層支架，就少一次非把動作認清不可的機會。辨別時，可先把最具體的意思指出來：是某物停了，有人使它停下，還是它遭到破壞？若幾種不同事件都能套用初稿中的同一個萬用動詞，真正要選的詞往往藏在其餘成分裡。（第 51 行）
+### Ask what a reader would have to observe
 
-把事件寫成名詞又加介系詞，動作和執行者會離得更遠。以檢查某物所用的手段為例，英文可直接說明「藉著檢查」做到了什麼。若把檢查改排成靜態名詞，句子還得再安置被檢查的對象，讀者才知道事情的方向。被動形式亦可和這種表達相互支撐：句法只讓人看見處置已完成，至於有誰做了什麼，反而難從表面讀出。這組診斷針對的是有更明白的動作可寫、卻以慣用片語掩過它的情形。第六則準則也留下實義和可讀性優先的例外。（第 51、121–131 行）
+Two critics can give opposite verdicts about the same work of art and still sound equally persuasive. In the essay their verdicts turn on whether the work has life. Neither critic supplies a feature a reader could go back to the work and recognize. Literal descriptions of opposed colors would at least identify a disagreement that inspection might resolve. The distinction is between an elusive property that the critic helps a reader recognize and a piece of praise that can be reversed with no change in the account of the work. An English editor can ask what the critic noticed in this particular work and which phrase carries that observation. If the source gives an answer elsewhere in the paragraph, that connection belongs in the reading of the adjective. (Lines 59–63.)
 
-動詞的選擇若已很窄，再把一小組常用詞規律地裝上字尾或字首，就能造出大批外形相似的說法。平常的判斷也可能因成對的否定顯得特別審慎。一個否定的形容詞前面再加否定，究竟表達介於兩端的分寸，還是把一項簡單肯定說得迂遠，要連同原本的判斷讀。開頭 Milton 那一段更提醒讀者，輪到多重否定時，檢查的結果可能涉及正反顛倒。這時減字是最後的步驟，先要知道句子的極性。（第 25–27、51、79–81、113–115 行）
+Political vocabulary presents a different kind of uncertainty. Sometimes several incompatible uses are current. Sometimes almost everyone wants the commendation attached to a term while resisting any test that could deprive their own side of it. In the essay, disputes over democracy illustrate the second difficulty. A more precise English synonym may quietly resolve a dispute which the speaker has a reason to leave open. Ask separately what the speaker claims about the government and what the audience is invited to admire. A definition actually given by the source should govern the term when it recurs. Where a slogan depends on different audiences understanding it differently, do not manufacture a definition on behalf of all of them. The political examples are part of the essay's historical argument; their use by Orwell does not settle how a particular word is used by a present-day speaker. (Lines 59–63, 133–137.)
 
-### 過場和句尾也會替人完成尚未說出的意思
+### Recover the event inside its official name
 
-長片語未必含有比短連詞更多的邏輯。帶出一項話題、交代做事所憑的事實、說明在何種假設下結論才成立，三種關係各不相同。如果都用一串近似公文的詞把前後兩句接起來，形式愈整齊，差異反而愈難讀。可試著說出前半句是話題、理由、手段還是尚待成立的假設，再選能表達這層關係的連接方式。若刪去一段套話後連原來是條件還是原因也辨不清，刪法就失去了意義。（第 51 行）
+An official designation can make an event easy to mention in public while making it extraordinarily difficult to imagine. The essay moves from acts done to people and their possessions to the names under which those acts can be reported. The reader who has already pictured the acts hears something in the official label that a reader encountering the label alone might miss. Order matters. When the source builds that sequence, retain enough of the particulars to make the subsequent act of naming intelligible. The phrase naming a policy, the account of what happened, and the narrator's exposure of the distance between them each belong to a particular voice. An English translation needs words for all three where all three are present. (Lines 97–107.)
 
-句尾常出現另一種誘惑。句子走到這裡需要一個像樣的結束，於是加上值得認真考慮、預期來日會有進展、事情已獲圓滿解決之類的收束。它們替停筆提供了節奏，並未一併提供「誰應當考慮」「預期來自哪裡」「究竟解決了什麼」的內容。有的結語只是把一項常識說得隆重，有的卻偷偷蓋上了原來沒有的肯定。哪一種問題，要以讀者在讀完最後幾個詞後比先前多知道什麼來判斷。（第 45、51、95 行）
+Take a label claiming to restore peace. The grammatical subject may be an operation or an administrative measure. The accompanying account gives the label a concrete test. The villagers are driven from their homes and their huts are burned. The moral evaluation is not confined to an adjective for the policy. It emerges when the reader can compare the human consequences with the institutional self-description. Making the institutional words fiercer can actually weaken that construction by telling the reader what to feel before the comparison is available. Conversely, rendering the whole passage in the smooth diction of the institution would conceal the comparison altogether. Preserve the division of labor between description, designation and judgment. (Lines 103–107.)
 
-### Pretentious diction：慎辨術語、氣派與判斷的出處
+### Test whether greater compression preserves the particulars
 
-長詞可以命名真有區別的事物，也可以使偏向一方的判斷披上科學觀察的外表。當句子以看似中性的字指稱人，再把推動、構成、有效等一套正式詞彙排在一起，先問客觀性究竟來自具體證據，還是只來自詞的外貌。若原句只說對某人有利，不該因為選了一個更正式的動詞，便讓人聽成某種效果已經證實。相反地，若某個專門字確實區分了兩種機制，用一個籠統的常用字換掉它，也達不到準確表意的目的。（第 53–57、117、129–131 行）
+The Ecclesiastes passage and its deliberately modernized paraphrase provide an unusually well-controlled comparison. Both say something about capability and worldly outcomes. One brings together several pursuits of recognizable people, each with an expected reward. The pattern allows the reader to anticipate a reward, register that the outcome may differ, and encounter the next instance in its own terms. The modernized rendering makes it possible to assent to a general proposition about outcomes without going through that experience. Such an English paraphrase might correctly identify a topic. It would still leave considerable translation work undone. The particulars constitute part of the evidence for the generalization and part of the force with which the reader encounters it. (Lines 65–77.)
 
-形容詞也能替讀者先做判斷。把一件事叫作劃時代、史無前例、勢不可免，除了說出發生了什麼，還替它安排了歷史分量。歌頌戰爭的文字常借用古代武具、旗幟或王權的語彙，讓現代行動帶上史詩的光彩。若讀者受這種氣派鼓動，卻無法指出事件哪一項特徵足以支撐評價，便能看出修辭是如何起作用的。要把發話者自己的褒揚讀出來，也要把這份褒揚和可核對的事件分得開。（第 53、97–105 行）
+The counts make a limited, important observation possible. On the essay's reckoning, the verse has forty-nine words and sixty syllables. The recasting has thirty-eight words and ninety syllables. The version containing fewer words takes more syllabic effort and transmits fewer particulars. The comparisons involve these two sentences and specific losses identifiable in the text. They provide no target proportion of short words for business writing and no numerical measure of the right rhythm for modern American English. They do show why a word-count improvement is weak evidence when the part apparently saved is an example on which an inference depended. A parallel series can be long because it is doing several distinct things. Restore those functions before deciding whether its English needs to be shorter. (Lines 65–77, 117–131.)
 
-外語詞可以因為有特定含義而有用，也可能只在向讀者展示教養。一個熟悉的日常說法已能顧全原意時，換入外來片語往往只改變作者擺出的姿態。相同道理也適用於帶希臘、拉丁字根的新造詞：有時寫作者發現替熟悉的字根加一個習見字尾，比細想英文中已有哪個字貼切來得容易。這裡真正要比較的是兩個說法能涵蓋多少意思，而非看詞源來決定用字的好壞。文中既承認少數通行縮略語有用，末段也明白排除了按語源決定寫法的做法。（第 53–57、117、129–131 行）
+### Read the finished words from the listener's position
 
-### Meaningless words：先問一個評價詞能排除什麼
+Formulae have a genuine attraction to someone writing or speaking against the clock. They supply rhythm, agreeable endings and a sequence of familiar associations all at once. A speaker can sound fluent before deciding what relation holds between two propositions. The example of the pamphlet about postwar Germany illustrates the mechanism: the occasion may be urgent and the speaker may have a real political commitment, yet readers encounter general promises of transformation and cooperation in a highly predictable arrangement. Ask what changes are being proposed, who could bring them about, and what is supposed to prevent the stated danger. Some answers may lie outside the excerpt. The fact that the proposal has acquired a confident English cadence does not supply any of them. (Lines 75–77, 95–101, 111–115.)
 
-藝評裡兩位批評者可以對同一作品下看似截然相反的判語，一人強調其中的生命力，另一人偏偏認出它的死氣。兩種說法能否構成有內容的爭論，取決於哪一項可辨認的特徵能使人有理由採此而捨彼。拿黑與白來比較，人們至少知道什麼觀察能動搖原判。若評語的作用只剩下表明「我喜歡」或「我不喜歡」，語勢再強都無法替讀者補出二者各自所指。要緊的不是為每一個審美詞索取數字，而是看發話者到底用它劃開了什麼差別。（第 59–63 行）
-
-政治詞的含混有不同機制。有些詞剩下近乎純粹的貶義，人一用就表明了反感；另一些詞則同時保有互不相容的意思。後者的危險在於，說的人和聽的人都以為自己理解了同一句話，卻各取了不同定義。「民主」同時帶有褒義，不同制度的擁護者都樂於把它用在自己這一方。名詞底下若有強烈的讚許，在尚未交代標準之前，給制度貼上這個標籤，不能算已經說明它怎麼運作。（第 63 行）
-
-還有意圖上的差別。一個人可能自己也弄不清楚所用詞的意思，也可能心裡自有一個很窄的定義，卻故意讓聽者按寬泛的褒義去聽。表面皆是抽象詞，前者的毛病是語義空轉，後者則在利用歧義。愛國、自由、反迫害等說法在文中並列，重點是它們怎麼把聽者熟悉的好印象移給一個仍有爭議的主張。當發話者的用法能從前後文明辨時，回到那個用法，才知道此處是否在偷換概念；若片段不足，便無從單憑詞形判定他的動機。（第 43、59–63、79–81 行）
-
-### 委婉語能保住名稱，同時把事情從讀者眼前移開
-
-如果目的是替一項行動辯護，句子可能面臨一個具體困難：直稱行動將迫使讀者看見後果，那些後果又與公開宣示的原則不易相容。此時，把動作重新命名成一種抽象程序，通常比公開駁斥反對理由更容易。文章用村莊遭襲、農民離鄉和人遭拘捕等情況作對照。一個名稱可以說得出口，眼前卻沒有了遇害的人、遷徙的身體或被焚毀的住處。它替換掉的首先是讀者能想見的經驗，其次才是某個難聽的單字。（第 103–107 行）
-
-三個命名動作的重點各不相同。把傷害平民的行動概括成平定，詞裡剩下了秩序恢復的結果。以人口轉移稱呼遭迫離土，從詞面已分不清是本人選擇還是受到驅逐。以消除不可靠的成分指稱對人的處置，人的性質又在尚無論證時就已被宣判。依次追問結果屬於誰、行動可由誰選擇、對受事者的評價根據何在，就能辨別這三處語言各替論證省去了哪一步。把所有這些字一概改叫「不好」，會再一次丟失原來的差別。（第 103–105 行）
-
-文中假設有一位立場安穩的教授，想辯護的其實是結果良好便足以正當化對反對者的殘酷處置。他大可先表示人道主義者的確可能有所不滿，再換作抽象的權利限縮，以歷史過渡期提出必要性，最後訴諸整體成就。這樣排列，會使「有人為之付出代價」聽成「一個時期自有它的伴隨現象」。限定語不都只是冗字；此處恰恰是讓步、必然性與肯定成就分別做了不同的辯護工作。把它當成一個假想發言，才能辨清哪些話屬於示範中的說客，哪些話是在分析他的措辭。（第 103–107 行）
-
-因此，不真誠可以在一句話的目的與措辭之間留下線索，卻不能由句子很長就反推出作者有意欺騙。文章自己談到德、俄、義的語言與當時政局的關係，便特別說明這只是缺乏充分知識可供驗證的猜測。評論者的確信程度也有層次，不能因批評口吻強烈，便把各段一律讀成已經證實的通則。這種保留與假想教授用來淡化處置的保留，在表面都能叫作「限定」，在論證中卻承擔不同責任。（第 105–109 行）
-
-### 聽得出立場，還要能聽出是誰在說
-
-不同派別有各自愛用的形容詞、敵人和榮譽稱號。文章關注的是，語彙可以彼此對立，拼裝語句的方式卻極為相似。演講者只要起了頭，下半句便會按他向來熟悉的節奏到來。聽眾也知道哪裡應該同意，哪裡應該鄙棄。此時一句話或許很有辨認團體身分的作用，卻未必能讓人辨認某一位發話者的獨特觀察。選擇獨立表達意見的人，有機會在同樣題目下作出不同的措辭；華麗和樸素兩邊都不能單憑外形包辦真誠。（第 95–103 行）
-
-一份談德國局勢的小冊子提供了更細的判別。開頭自稱覺得非寫不可，讀者自然期待某件特別值得說的事情。隨後卻是一串談徹底改造、避免反動、奠定基礎的現成說法。它們彼此銜接順利，卻讓人幾乎猜得出下一組片語，反而難說究竟有哪一項發現迫使這個人執筆。碰到有強烈個人聲音的引介，再讀後面的正文，要比對的是引介承諾的具體性有沒有兌現；若只看句子結構勻稱，就會錯過本文所揭示的落差。（第 111–115 行）
-
-### 先把意思想出來，再挑可用的詞
-
-處理具體事物時，人往往先看見形象，再找字讓形象準確落到紙上；表達抽象判斷時，卻容易一開始就抓住某種現成措辭。對一個不是直接可見的判斷，也可以先嘗試透過眼前景象、聲音或感受把它想清楚，再回頭選詞。這個辦法並不要求每句都寫成比喻。它要防的是一開頭便以熟悉的詞串替寫作者決定自己究竟在說什麼。選完字還要想像另一個人第一次讀到時會得到什麼印象；作者知道自己本意如何，不能代替讀者真的收到了那個意思。（第 81–95、117–119 行）
-
-文中列出的自問有先後。先問真正想表達什麼，再問哪些字承擔得起它，接著才有條件判斷某個形象或慣用語是否使意思更清楚、是否還有足夠力量。最後才問能不能更短、是否有原可避免的彆扭。如果順序倒過來，從「應該少幾個字」開始，就可能先刪掉一個明白的對照，或把一個有指涉的動作換成涵蓋範圍更廣的名詞。《傳道書》的仿寫正提供了能夠檢驗這個差別的一組英文。（第 65–93 行）
-
-### 六則準則適用在哪一種猶疑
-
-前五則指向五種選擇。意象有沒有被廣泛套用到失去力量？長詞可否由意思相當的短詞承擔？拿掉一個字是否仍把事情說全？有可用的主動表達時，被動是否妨礙理解動作？碰到外語、科學或行業用字，日常英語中有沒有真正相當的說法？像「可以刪」「有相當說法」這些條件都構成規則的一部分。若略去條件，全文最在意的意義差別反可能消失。以短詞為例，先找到合義的詞才有長短可比，不能在沒有確定術語實義時只比較兩個詞的音節。（第 117–131 行）
-
-第六則讓寫作者在照做將產生惡劣表達時打破前面任何一則。它使判斷回到眼前這句，而不必為每一種有效用法另造許可名單。反過來，即使五則都做到了，英文也可能寫得壞。把一句有立場、有目的的話分解成短詞、主動語態和簡單句，無法自動替它補出清楚的思想。這些原則所能提供的，是在直覺失靈時逐項檢查哪一種措辭正替作者敷衍過去，並留下改用更合適說法的機會。（第 119–135 行）
+The six maxims near the end apply at the point where judgment about a word or phrase remains uncertain. They offer tests for an image already familiar from print, a needlessly long word, a dispensable word, a passive with a viable active alternative, and specialized or foreign diction for which everyday English may supply an equivalent. The final maxim makes room for the sentence for which following one of those preferences would yield an intolerable result. The preceding discussion has already supplied limits: the aim concerns language used to convey thought; the essay disowns a campaign against American usage, an inflexible standard of grammatical correctness and the affectation of easy conversation. A scientific finding, a character's ornamental boasting and a bureaucrat's studied evasiveness present quite different requirements for a faithful English version. (Lines 115–135.)
 
 ## Worked Example
 
-《傳道書》的經句談人的稟賦與人的遭遇。跑得快的人未必贏得競賽，強者未必贏得戰鬥，智慧也沒有使人必然得到食物。還有財富與青睞的兩重對舉，最後才將各種際遇繫於時間與機運。讀者先走過幾種不同的處境，才遇到將它們合起來的判斷。這個推進過程也是意思的一部分。若只把最後的普遍判斷抄成一句摘要，人在什麼意義上無法左右自己的命運，就少了具體支撐。（第 65–77 行）
+**A listener's letter about the sound of the BBC.** The fifth opening specimen is identified as a letter published in *Tribune*. The immediate editorial problem is to hear a real grievance through an extraordinary sequence of figures. The letter eventually names something one might actually hear at a particular hour: an announcer's pronunciation. The correspondent would prefer to hear speakers naturally drop their initial h sounds, a pronunciation set against the announcers’ claim to speak standard English. The demand concerns the sound of speech and the social performance the correspondent hears in it. Those are more precise objects of criticism than the general decay of a nation. A reading of the passage needs to reach that concrete preference without losing the fact that the writer arrives there with extravagant rhetorical indignation. (Lines 35–43, 77–81.)
 
-現代英文仿寫保留了兩端的大意：觀察現象，得出天賦與結果不成正比、不可忽略不可預測因素的結論。中間卻只剩下一般競爭中的成敗，跑者、戰士和要吃飯的人都看不見了。按文中的計數，原句四十九詞、六十音節，仿寫三十八詞、九十音節。若驗收只看詞數，仿寫會被誤認為改善。若改問讀者能回想哪些場面、哪一方的處境能與哪一種天分對照，損失就在幾組具體關係消失的地方。多音節和拉丁語根是這段仿寫可以觀察到的特徵，真正讓它失準的是語句保住了概括，卻放棄了使概括有意義的材料。（第 65–79 行）
+First, follow the claims in their order. A proposal to reform the broadcaster is made to sound like a project of national revival. The language of bodily illness, the national heart, the voice of a lion, a theatrical allusion and birds all enter before the reader gets to the nine o'clock broadcast. The figures draw their energy from distinct scenes. Imagining one at a time identifies which work the prose is asking each to do. A bodily symptom suggests a need for a cure. A roar suggests a demand for national vigor. A judgment about a manner of pronunciation calls for close listening to a voice. There is no single physical scene in which all these implications have to agree. By the time the letter switches from eyes to ears, the switch itself tells us how far the language has traveled from the object under discussion. (Lines 35–41.)
+
+Next, listen for who is creating this sound. In the closing burst the piling up of adjectives and conspicuous repetitions of initial sounds performs some of the letter writer's anger. A neutral paraphrase could accurately record the preference for another kind of broadcast voice while removing the specimen that the surrounding essay has undertaken to exhibit. Conversely, a translator using this scene as a model for a neutral sentence about a radio announcer would have no warrant for importing the letter's zoological imagery or its description of national decline. Distinguishing the correspondent's display from the essayist's placement of it allows an editor to decide what to preserve in the quotation and what to keep out of the surrounding commentary. (Lines 35–45, 77–81.)
+
+Finally, check the strength of the diagnosis. The passage does eventually convey a preference a reader can identify. It is the long distance between the expressions used and the details of that preference that makes the example illuminating. Calling the letter entirely devoid of meaning would erase its recoverable grievance. Treating every insult in the letter as a separate factual claim about the BBC would mistake performance for evidence. The defensible account includes the actual preference, the exuberant means used to express it and the essayist's diagnosis that words and meaning have almost parted company here. The qualification matters. It permits a reader to hear exactly what was worth saying through the noise, and to hear the noise as well. (Lines 39–45, 79–81.)
 
 ## Decision Rules & Judgment
 
-- **一個比喻引出前後不同的動作。** 逐一指出字面情境中的人、物、動作與結果，再問兩個形象能否共同說明眼前的情況。若發現只是按聲音搭錯了詞或把受損的一方寫反，改正這一點會比找更漂亮的比喻有效。若它早已成為意思穩定的普通用語，讀者不需喚起形象也能掌握所指，原來的診斷就不一定適用。（第 47–49、117–121 行）
-- **長詞似乎顯得更精密。** 先把它能區分的事物指出來，再拿日常詞試說一遍。若較長用語明確標示了前者無法傳達的概念，就有保留理由；若兩者區別只在說話的人顯得更有學問，平實的說法能讓讀者更直接檢驗其中的主張。固守古字、排斥美式用語或勉強使書面英文像聊天，都無助於完成這項比較。（第 53–57、117–119、129–135 行）
-- **讀者知道態度，說不出贊成的命題。** 查所用的評價詞在上下文裡究竟指向何物，換成它的反義詞將造成什麼可辨識的差別。若確有不同定義，先分清說者採取的意思和他預期聽者接受的意思；若這篇文章只是在引用他人的套話，還要辨認批評者的距離。如此才能保住言論中的含混或諷刺，也能發現敘述者自己意外寫出的含混。（第 59–65、79–81、103–107 行）
-- **句子聽起來很肯定，理由卻尚未建立。** 分開列出可觀察的事件、該事件得到的名稱，以及名稱暗示的正當性或必然性。若第三項只是從第二項的褒貶帶出，就不能讀成已由第一項證成。政治委婉語與真實的不確定並非同一回事；要不要保留一項限定，須看它有無忠實交代說者對證據的把握。（第 63、103–109 行）
-- **原意、已選措辭、讀者印象彼此不合。** 把原意暫時撇開原有說法重新想一遍，再核對實際字句能不能喚起它。若一個限定、實例或具體意象少了就改變讀者對整段話的理解，其存在已有理由。若另一個成分唯一的作用是讓句尾聽來整齊，就有刪減的餘地。這個先後次序使精簡有意義，也保住了在需要時選擇長句的自由。（第 65–93、117–131 行）
+- **A negative or comparative sentence sounds more intelligible after rewriting.** Reconstruct its direction before accepting it. Name the things compared, the speaker's degree of certainty and the proposition to which the negative applies. Where the supplied words themselves appear damaged or the surrounding argument is missing, qualify the reading. A newly lucid sentence projects much more confidence than an obviously tangled one. (Lines 25–31, 77–81, 109.)
+- **A short English verb suggests itself.** Make explicit what the verb commits the writer to about action, agency, means and completion. Use it when the material makes those commitments. Where the text identifies only a condition, a contribution or the experience of a recipient, keep that distinction in the revised predicate. (Lines 51, 103–107, 121–131.)
+- **A label carries political approval or condemnation.** Find its user, its target and the features given as grounds for it. A partisan's name for a policy may deserve to remain recognizable as a name; an account of the policy's effects may require several concrete verbs. Preserve the relationship between the two when the reader is invited to judge it. (Lines 59–63, 103–107.)
+- **An ordinary word could replace specialized language.** Compare what readers could infer from either expression. Keep a precise term when it identifies a real distinction or when the word itself is the subject of the passage. Prefer an accessible equivalent when it carries the same meaning, tone and degree of authority for the intended reader. (Lines 53–63, 117–131.)
+- **A revision cuts examples or repeated structures.** Identify what each member of the series contributes to the argument. If only the general topic survives the edit, restore the particulars and listen for a rhythm that can carry them. Where a repeated expression merely saves the writer the trouble of choosing an ending, a shorter sentence can land directly on the claim. (Lines 65–77.)
+- **A translated voice is strikingly vague.** Trace the effect to its source. Preserve a speaker's deliberate euphemism, rhetorical excess or practiced conformity where the passage puts it on display. Remove formulae contributed by the translator that give a candid speaker an unintended tone of distance or evasion. A reader should still know who is using the words and who is examining them. (Lines 95–107, 117–135.)
 
 ## Key Takeaways
 
-1. 五段語料顯示了不同的失準方式。逐字極性寫反、比喻互斥、抽象詞指涉不明、套語淹沒指控，以及用聲勢取代內容，需要不同的修訂動作。（第 23–45、77–81 行）
-2. 辨認動作遭名詞或萬用動詞架空之後，還得找對動作由誰承受、結果如何；找回這些關係才足以判斷是否真的改善。（第 45–53、103–107 行）
-3. 一個審慎的詞能告訴讀者證據還有限，一串貌似審慎的用語也可能掩飾本來很強硬的判斷。辨別須靠上下文及說者角色。（第 79–81、103–109 行）
-4. 精簡的成效可由讀者還能還原哪些事物、差別與關係來檢驗。詞數、詞源和主被動各只提供一項觀察。本文末段談的是英文表意散文，文學語言另有工作。（第 65–77、117–137 行）
+1. A fluent sentence can conceal uncertainty about what is actually being claimed. Recover a particular action, relation or judgment and its owner before settling on an English expression.
+2. A figure earns its place through what the reader can see or understand with its help. An established term may also earn its place by naming something economically. Each demands a different reading from a phrase sustained only by habit.
+3. Read an assertion, an official designation, a reported claim and an author's conjecture at their respective levels of commitment. Clear English can preserve a speaker's hesitation or evasion just as precisely as it can preserve certainty.
+4. Test the revised line from the reader's point of view. The final decision rests on what it means, what it makes imaginable and what it sounds like in this passage.

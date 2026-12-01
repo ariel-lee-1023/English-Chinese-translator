@@ -8,7 +8,9 @@
       "bytes": 633079,
       "sha256": "55046e858434a227c536d8d193b7c68798a9b027ce556bee5edc97727a069602",
       "lines": 7562,
-      "minimum_estimated_tokens": 8912
+      "minimum_estimated_tokens": 8912,
+      "source_language": "en",
+      "reference_language": "en"
     },
     {
       "file": "translation/Translating Texts An Introductory Coursebook on Translation and Text Formation First Edition (Brian James Baer  Christopher D. Mellinger) .md",
@@ -16,7 +18,9 @@
       "bytes": 831607,
       "sha256": "88767a76b928397c1aeac8cb941c2d957aa22e870be81d8b95a0aa975f125d83",
       "lines": 8569,
-      "minimum_estimated_tokens": 7269
+      "minimum_estimated_tokens": 7269,
+      "source_language": "en",
+      "reference_language": "en"
     },
     {
       "file": "translation/Multimodal Approaches to Chinese-English Translation and Interpreting (Meifang Zhang, Dezheng Feng).md",
@@ -24,7 +28,9 @@
       "bytes": 643803,
       "sha256": "461c436d6e2dc6e3f0351cc7e29ab83764a586917f3c558f9d6615962709e4fe",
       "lines": 7457,
-      "minimum_estimated_tokens": 7800
+      "minimum_estimated_tokens": 7800,
+      "source_language": "en",
+      "reference_language": "en"
     },
     {
       "file": "translation/為神而辯：一部科學改寫宗教命運的歷史 = The Case for God What Religion Really Means (凱倫 · 阿姆斯壯 (Karen Armstrong) 著；朱怡康 譯) (Z-Library).md",
@@ -32,7 +38,18 @@
       "bytes": 1070969,
       "sha256": "b14b9cc993946cfe23e6ae86f29b5fef7cf4b509aca86aeecaa09f18dcd126eb",
       "lines": 7136,
-      "minimum_estimated_tokens": 8496
+      "minimum_estimated_tokens": 8496,
+      "comparison_text": {
+        "file": "translation/The Case for God (Karen Armstrong).md",
+        "edition": "Karen Armstrong, The Case for God, Alfred A. Knopf, 2009. eISBN 978-0-307-27292-8.",
+        "bytes": 1114594,
+        "lines": 5166,
+        "sha256": "5dfa10dbd2c22e447369bdc0a5944e2b6a72a5bedf5fb8299d30f78874496f4b",
+        "role": "English text used to check sentence structure, voice, scope and the referents of the published Chinese translation.",
+        "language": "en"
+      },
+      "source_language": "zh-Hant",
+      "reference_language": "zh-Hant-TW"
     },
     {
       "file": "余光中《怎样改进英式中文——论中文的常态与变态》.md",
@@ -40,7 +57,9 @@
       "bytes": 35919,
       "sha256": "2bb39c11fa7727c68174d6a77ae8108f492bd79007877d4f70ac3bb4c04de3a0",
       "lines": 351,
-      "minimum_estimated_tokens": 4800
+      "minimum_estimated_tokens": 4800,
+      "source_language": "zh-Hans",
+      "reference_language": "zh-Hant-TW"
     },
     {
       "file": "Style Lessons in Clarity and Grace (Joseph Williams, Joseph Bizup).md",
@@ -48,7 +67,9 @@
       "bytes": 572135,
       "sha256": "af679828d4b75d518007f90cf4f94a5c896c76136e690648e44418a1ddc2bd9c",
       "lines": 9105,
-      "minimum_estimated_tokens": 6974
+      "minimum_estimated_tokens": 6974,
+      "source_language": "en",
+      "reference_language": "en"
     },
     {
       "file": "Politics and the English Language (George Orwell).md",
@@ -56,7 +77,9 @@
       "bytes": 32197,
       "sha256": "440541c9fc06513a55821430b6480276609c43259cf11c1aa66788d48b929676",
       "lines": 139,
-      "minimum_estimated_tokens": 4800
+      "minimum_estimated_tokens": 4800,
+      "source_language": "en",
+      "reference_language": "en"
     }
   ],
   "previous_snapshot": {
@@ -100,5 +123,10 @@
     ],
     "distinct_books": 4,
     "note": "Three Markdown companions are extraction derivatives, not additional books."
+  },
+  "skill_language": {
+    "file": "SKILL.md",
+    "language": "en",
+    "basis": "English-language teaching sources and the requested English four-stage workflow."
   }
 }

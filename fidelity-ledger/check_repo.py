@@ -16,6 +16,23 @@ def estimated_tokens(text):
     return int(dense / 1.5 + (len(text) - dense) / 4.0)
 
 
+def prose_body(text):
+    return '\n'.join(line.strip() for line in text.splitlines()
+                     if line.strip() and not line.lstrip().startswith(('#', '**Source**', '**Format**')))
+
+
+def has_expected_script(text, language):
+    # A coarse regression check for this English/Chinese library. Bilingual examples are expected.
+    han = len(re.findall(r'[\u3400-\u4dbf\u4e00-\u9fff]', text))
+    words = len(re.findall(r"[A-Za-z]+(?:['’][A-Za-z]+)?", text))
+    return (language == 'en' and words > han) or (language == 'zh-Hant-TW' and han > words)
+
+
+def section_key(title):
+    match = re.search(r'<!--\s*([^<>]+?)\s*-->$', title)
+    return match.group(1) if match else title
+
+
 def check(root):
     errors=[]; checked=0
     text=(root/'SKILL.md').read_text(); m=re.match(r'---\nname: ([a-z0-9-]+)\ndescription: .+\n---\n',text)
@@ -25,36 +42,65 @@ def check(root):
         if len(aliases)!=1 or aliases[0].name!=m.group(1) or not aliases[0].is_symlink() or aliases[0].resolve()!=root.resolve(): errors.append('Discovery must be one canonical symlink matching skill name')
     refs=sorted((root/'references').glob('reference-*.md'))
     manifest = json.loads((root / 'fidelity-ledger/source-manifest.json').read_text())
+    if not has_expected_script(text, manifest['skill_language']['language']):
+        errors.append('SKILL.md: prose does not match its declared writing language')
+    sources = {source['reference']: source for source in manifest['sources']}
     declared = [source['reference'] for source in manifest['sources']]
     present = {ref.relative_to(root).as_posix() for ref in refs}
     if (manifest['distinct_sources'] != len(declared) or len(set(declared)) != len(declared)
             or set(declared) != present):
         errors.append('Each declared source needs exactly one canonical reference')
-    minimum_by_ref = {source['reference']: source.get('minimum_estimated_tokens')
-                      for source in manifest['sources']}
     sizes = {}
-    stages = ['翻譯初稿', '雙語校訂', '依母語標準審讀', '定稿覆核']
+    stages = [
+        'Draft the translation',
+        'Check the draft against the source',
+        'Edit the translation on its own',
+        'Verify the final translation',
+    ]
     expected_stages = [f'{i}. {label}' for i, label in enumerate(stages, 1)]
     if re.findall(r'^### (\d+\. .+)$', text, re.MULTILINE) != expected_stages:
         errors.append('The four editorial stages must appear in order')
+    stage_text = dict(re.findall(
+        r'^### ([1-4])\. [^\n]+\n(.*?)(?=^#{1,3} |\Z)', text, re.MULTILINE | re.DOTALL
+    ))
+    chinese_guides = {'3': 'reference-zhu-yikang-voice.md', '4': 'reference-yu-chinese.md'}
+    router = text.partition('## Loading depth')[2]
+    route_rows = [line.split('|')[1:-1] for line in router.splitlines()
+                  if re.match(r'^\| [1-4] · ', line)]
+    for stage, filename in chinese_guides.items():
+        link = f'(references/{filename})'
+        if [number for number, body in stage_text.items() if link in body] != [stage]:
+            errors.append(f'{filename} must be assigned to stage {stage} in the workflow')
+        routes = [(row[0].strip()[0], row[1].strip(), row[2].strip().split('.')[0])
+                  for row in route_rows if len(row) == 4 and link in row[3]]
+        if routes != [(stage, 'English → Chinese', 'Default')]:
+            errors.append(f'{filename} must be the default English-to-Chinese route for stage {stage}')
     sections = ['Mental Model (read first)', 'Frameworks & Structure', 'Worked Example',
                 'Decision Rules & Judgment', 'Key Takeaways']
     for ref in refs:
         body = ref.read_text()
         name = ref.relative_to(root).as_posix()
-        minimum = minimum_by_ref.get(name)
+        source = sources.get(name, {})
+        minimum = source.get('minimum_estimated_tokens')
+        prose = prose_body(body)
+        prose_tokens = estimated_tokens(prose)
+        if not has_expected_script(prose, source.get('reference_language')):
+            errors.append(f'{name}: prose does not match its declared writing language')
         actual = estimated_tokens(body)
         if type(minimum) is not int or minimum <= 0:
             errors.append(f'{name}: missing a positive length allocation')
         elif actual < minimum:
             errors.append(f'{name}: {actual} estimated tokens, below the minimum of {minimum}')
-        sizes[name] = {'minimum': minimum, 'actual': actual}
-        if re.findall(r'^## (.+)$', body, re.MULTILINE) != sections:
+        elif prose_tokens < minimum:
+            errors.append(f'{name}: prose alone has {prose_tokens} estimated tokens, below {minimum}')
+        sizes[name] = {'minimum': minimum, 'actual': actual, 'prose': prose_tokens}
+        if [section_key(title) for title in re.findall(r'^## (.+)$', body, re.MULTILINE)] != sections:
             errors.append(f'{ref.name}: missing, repeated or out-of-order study sections')
         if not re.search(r'^\*\*Source\*\*: \S', body, re.MULTILINE):
             errors.append(f'{ref.name}: missing source attribution')
-        if f'({name})' not in text:
-            errors.append(f'Unrouted reference: {ref.name}')
+        if not any(len(row) == 4 and row[1].strip() and row[2].strip()
+                   and f'({name})' in row[3] for row in route_rows):
+            errors.append(f'{ref.name} needs a route with a stage, direction and scenario')
     for md in [root/'SKILL.md',root/'README.md',root/'AGENTS.md',root/'NOTICE.md',root/'CHANGELOG.md',*refs,*sorted((root/'fidelity-ledger').glob('*.md'))]:
         for target in re.findall(r'\[[^\]]*\]\(([^)]+)\)',md.read_text()):
             if target.startswith(('https:','http:','mailto:','#')):continue
@@ -67,7 +113,7 @@ def check(root):
             if p.is_file() and p.suffix.lower() in {'.pdf','.epub','.docx','.zip'}:forbidden.append(str(p.relative_to(root)))
     if forbidden:errors.append(f'Raw/packaged material in deliverable: {forbidden}')
     runtime=[root/'SKILL.md',*refs]
-    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Reference lengths and structure, links, discovery and raw-material exclusion; not translation quality.'}
+    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Whole-file and prose lengths, predominant script, stage routing, section order, links, discovery, and raw-material exclusion.'}
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('root',nargs='?',default=str(Path(__file__).resolve().parents[1]));ap.add_argument('--out');a=ap.parse_args();r=check(Path(a.root));s=json.dumps(r,ensure_ascii=False,indent=2)
     if a.out:Path(a.out).write_text(s+'\n')

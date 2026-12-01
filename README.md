@@ -23,7 +23,7 @@ flowchart TD
     E -->|通過| G["通查術語、註號與格式，交付定稿"]
 ```
 
-單讀譯文時，每一處意見都要指出哪幾個字讓讀者停下來，並提出放回段落後讀得通的改法。回查時以原意、作者聲音與文類為準。
+英譯中的第三階段依朱怡康參照單讀並改寫中文，逐段調整敘述、引語和句群節奏。第四階段依余光中參照通讀全稿，查動詞、修飾語與句間連接，再把兩階段採納的每處改動放回英文核對。中譯英在第三階段依 Williams、Bizup 審讀英文；遇到套語或空泛措辭時再參照 Orwell。各方向的文類、雙語校訂與聲畫判讀條件見 [SKILL.md 的階段對照表](SKILL.md#loading-depth-by-stage-and-scenario)。
 
 ## 適用情境
 
@@ -83,13 +83,13 @@ flowchart LR
 | [NOTICE.md](NOTICE.md)、[LICENSE](LICENSE) | 歸屬及授權範圍 |
 | [.github/workflows/validate.yml](.github/workflows/validate.yml) | 倉庫連結、發現入口與來源檔案檢查 |
 
-每份參照都有可定位的來源、判斷條件及一則原書實例。自擬試題和測試結果放在維護紀錄裡。
+核心以英文撰寫。五份英文來源各以英文重新蒸餾，朱怡康、余光中兩份參照以台灣正體中文撰寫。每份參照都有可定位的來源、判斷條件及一則原書實例。自擬試題和測試結果放在維護紀錄裡。
 
 ## 來源與分工
 
 ```mermaid
 flowchart LR
-    accTitle: 七份來源分別處理哪些問題
+    accTitle: 七份參照分別處理哪些問題
     accDescr: 三份翻譯研究支援雙語校訂，中文和英文定稿各有兩份來源。
     A["譯文遇到的問題"] --> B["對照原意、文類與媒介"]
     A --> C["台灣中文審讀"]
@@ -97,8 +97,8 @@ flowchart LR
     B --> P["Pellatt、Liu · 主事者與專業語體"]
     B --> Q["Baer、Mellinger · 文類、語域與銜接"]
     B --> R["Zhang、Feng · 聲畫與版面"]
-    C --> S["余光中 · 動詞、修飾與連接"]
-    C --> T["朱怡康譯本 · 人物、句群與限定"]
+    C --> T["第三階段 · 朱怡康 · 審讀與改寫"]
+    T --> S["第四階段 · 余光中 · 通讀最終中文文法"]
     D --> U["Williams、Bizup · 句子與段落修訂"]
     D --> V["Orwell · 套語與抽象用字"]
 ```
@@ -108,16 +108,16 @@ flowchart LR
 | Valerie Pellatt、Eric T. Liu，*Thinking Chinese Translation: A Course in Translation Method, Chinese to English*，Routledge，2010 年初版 | 以句法、標點與前文辨認動作的主事者。保住專業名稱、敘述位置、義務及條件。[參照](references/reference-pellatt-schema.md) |
 | Brian James Baer、Christopher D. Mellinger 編，*Translating Texts: An Introductory Coursebook on Translation and Text Formation*，Routledge，2020 年初版 | 依讀者、用途和同文類語料判斷搭配、句間照應與段落功能。中文章節由 Sanjun Sun 撰寫，英文部分由 Jeffrey Killman、Leonardo Giannossa 撰寫。[參照](references/reference-baer-text-formation.md) |
 | Zhang Meifang、Feng Dezheng (William) 編，*Multimodal Approaches to Chinese-English Translation and Interpreting*，Routledge，2021 年 | 看同一時刻的畫面、聲音、字幕與版面各承擔哪一層意思，逐章保留研究者署名。[參照](references/reference-zhang-multimodal.md) |
-| 余光中，〈怎樣改進英式中文？——論中文的常態與變態〉，所附有頁碼的 Markdown 文本 | 以動詞、領屬關係和修飾位置，診斷名詞串、過長前飾與生硬連接。[參照](references/reference-yu-chinese.md) |
-| 凱倫．阿姆斯壯著、朱怡康譯，《為神而辯》，八旗文化，2019 年 2 月初版 | 觀察思想史中文裡人物如何出場、引語歸誰、讓步和推測如何跨句承接。所附檔案首頁的副題作「宗教命運」，版權頁作「宗教走向」。[參照](references/reference-zhu-yikang-voice.md) |
+| 余光中，〈怎樣改進英式中文？——論中文的常態與變態〉，所附有頁碼的 Markdown 文本 | 英譯中第四階段。通讀整篇中文，以動詞、領屬關係和修飾位置檢查名詞串、過長前飾與句間連接。[參照](references/reference-yu-chinese.md) |
+| Karen Armstrong，*The Case for God*（Knopf，2009）與朱怡康譯《為神而辯》（八旗文化，2019） | 英譯中第三階段。單讀並改寫校訂後的中文，安排主句與修飾，維持句群的節奏和說話者的口吻，檢查拆句後的指涉、限定與語氣。原著和譯本提供可回查的實例。[參照](references/reference-zhu-yikang-voice.md) |
 | Joseph M. Williams、Joseph Bizup，*Style: Lessons in Clarity and Grace*，Pearson，第 12 版，©2017 | 第 3–6 課處理動作、主詞、句際銜接與重點。第 9、10 課處理精簡與句形。[參照](references/reference-williams-bizup-style.md) |
 | George Orwell，〈Politics and the English Language〉，所附英文 Markdown 文本 | 檢查弱動詞、反覆套用的意象及空泛的抽象詞。個別詞語是否要改，取決於它是否準確表達說話者的意思。[參照](references/reference-orwell-english.md) |
 
 ## 覆蓋與驗證
 
-本次以七份指定 Markdown 為準，按審稿問題選讀，逐份核對例證與適用條件。書中頁碼、章節小標與所用檔案的版本指紋均可回查。七份參照各有篇幅下限與實測值，詳見[篇幅與新增內容](fidelity-ledger/reference-lengths.md)。[覆蓋紀錄](fidelity-ledger/coverage-audit.md) · [來源清單](fidelity-ledger/source-manifest.json)
+七份參照以指定的八份 Markdown 為據。《為神而辯》採英、中兩個版本，按審稿問題選讀對應段落。書中頁碼、章節小標與所用檔案的版本指紋均可回查。七份參照各有篇幅下限與實測值，詳見[篇幅與新增內容](fidelity-ledger/reference-lengths.md)。[覆蓋紀錄](fidelity-ledger/coverage-audit.md) · [來源清單](fidelity-ledger/source-manifest.json)
 
-四階段流程的初版已做雙向試譯，另有條件句與缺影片的字幕案例。試譯紀錄列出題目、不同設定下的譯文，以及逐題判讀。參照擴寫後另用博物館說明與會議紀錄各做一次抽查，委託、實際答覆和回查結果收在評估紀錄中。[定稿試譯](fidelity-ledger/final-copy-trials.md) · [評估範圍](fidelity-ledger/evaluation.md)
+四階段流程的初版已做雙向試譯，另有條件句與缺影片的字幕案例。試譯紀錄列出題目、不同設定下的譯文，以及逐題判讀。參照擴寫後另用博物館說明與會議紀錄各做一次抽查，五份英文參照重寫後，也以檔案管理員與訪客查閱副本兩題實測雙向路由、條件範圍及註號。各題的委託、實際答覆和回查結果收在評估紀錄中。[定稿試譯](fidelity-ledger/final-copy-trials.md) · [評估範圍](fidelity-ledger/evaluation.md)
 
 發現入口、參照連結與 Markdown 結構由套件檢查驗證，兩項內容掃描分別涵蓋核心與參照。[套件結構](fidelity-ledger/validation.json) · [本地檢查](fidelity-ledger/repository-check.json) · [核心掃描](fidelity-ledger/scan-core.json) · [參照掃描](fidelity-ledger/scan-references.json)
 
@@ -126,7 +126,7 @@ flowchart LR
 - 預設只翻譯，不自動轉為諮詢、解題、口譯教學、設計或評論。
 - 核心與參考方法不能保證零錯誤；實際譯文仍需依用途審閱。
 - 語料中的文類特徵受樣本、地區與年代限制，不是所有中文或英文文本的規律。
-- 未提供 Armstrong 英文原著，無法驗證特定英中句法轉換；單一譯本也不能代表所有台灣文體。
+- 朱怡康參照以一部面向一般讀者的論述作品為樣本。套用到合約、技術規格或個人對話時，仍須服從當前文類及作者的聲音。
 - Markdown 轉換有缺字、拆行和偽表格。未恢復的中文例句不會被當作精確雙語證據。
 - 書中法律、醫學及機構案例屬歷史語料；本技能不替原文更新事實或補充專業建議。
 
