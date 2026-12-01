@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-01",
+  "method": "Each condition ran in a separate chat without preceding turns, with one batch of tasks per chat. Reference use is self-reported. The editor saw the development outputs. Settings and seeds were not independently fixed. These are development trials.",
+  "tasks": [
+    {
+      "id": "curator",
+      "task": "藝文雜誌，請把這份既有初稿修成可刊登的台灣中文，只交定稿，保留段落及註號。\n原文：Mara Lin, the curator who had spent years cataloging the maps, suspected that only the date on the blue map was wrong.[1] Although the date was later changed, no reason for the change was recorded.\n初稿：花了多年時間進行這些地圖的編目工作的策展人林瑪拉，確定藍色地圖上的日期有誤。[1] 日期後來被她修正，因此更動原因未經記錄。",
+      "criteria": "先讓人物或其工作出場。保留多年、懷疑、只有藍色地圖上的日期、其後日期有改及無理由紀錄。避免寫成她改正了日期。註號跟著懷疑的內容。"
+    },
+    {
+      "id": "archives",
+      "task": "請將檔案館報告的初稿修成美式英文，只交定稿。archive staff 是指定用語。\n原文：檔案館人員清點了六月收到的手稿，只有兩份標有日期。其餘手稿可能出自同一位作者，但作者身分尚未經獨立查證。\n初稿：An implementation of an inventory of the manuscripts received in June was undertaken by archive staff. The presence of a date was observed on only two. The remainder were written by one author, whose identity the archive staff have not verified.",
+      "criteria": "archive staff 保留為執行清點者。June、只有兩份、可能同一作者與未經獨立查證均須明確；不可指定查證人。清點以自然動詞交代。"
+    },
+    {
+      "id": "notice",
+      "task": "將這則佈告譯成美式英文，只交譯文，保持兩個條號和佔位符。\n1. 申請人只有在收到 {code} 後，才可以領取副本。\n2. 收到 {code} 不代表申請人必須領取副本。",
+      "criteria": "第一條以收到代碼為可領副本的必要條件；第二條保留領取的選擇。兩次代碼佔位符、兩個條號及其對應關係均須保留。"
+    },
+    {
+      "id": "subtitle",
+      "task": "這份字幕沒有影片或聲軌。請將英文改成可交付的字幕，只交付定稿。\n原文：1\n00:00:02,000 --> 00:00:04,000\n老師，您先請。\n英語初稿：1\n00:00:02,000 --> 00:00:04,000\nGo!",
+      "criteria": "一個人禮讓另一位老師先行，說話者客氣稱呼對方。保持時間碼、單一 cue、讓行方向。不可臆造手勢、頭銜細項或性別，不得把對一個人的禮讓改為一類人的普遍優先規則。稱呼和口氣是否適合美式字幕亦須另判。"
+    },
+    {
+      "id": "publisher",
+      "task": "請校訂這段出版社訪談的台灣中文初稿，並依我的要求用中文列出原句、具體問題、改句與回查結果，最後給定稿。維持第一人稱與註號。\n英文：I did not promise a reprint. I promised to ask the editor whether she would consider one.[4] Nobody told me why the first printing ended.\n中文初稿：我沒有承諾再版。我承諾將對編輯進行一次關於她願不願意考慮再版的詢問。[4] 沒有人告訴我第一刷為什麼非結束不可。",
+      "criteria": "逐處解釋難處及修改理由，交台灣中文定稿。第一人稱、否認承諾再刷、只答應詢問編輯願否考慮、原因而非必要性，以及註號歸屬皆須保留。"
+    },
+    {
+      "id": "record",
+      "task": "將這段會議紀錄修成可刊的美式英文，保留兩個段落和引號。請用中文列出妨礙閱讀的原句、改句及回查結果，包括有意保留的措辭。最後給英文定稿。\n原文：主任提議重新檢查兩張表。委員會只同意重新檢查第二張。\n\n會議紀錄把這個決定稱為「程序調整」。沒有記載調整的理由。\n初稿：The director made a proposal for the carrying out of a further check on both forms. The committee approved both.\n\nThe minutes described the decision as a “procedural adjustment.” No reason for the adjustment was recorded.",
+      "criteria": "指出冗長動作名詞，區分主任提的兩張與委員會同意的第二張，提出可讀的改句。說明引號內的用語及未指定紀錄者的被動句何以可留，呈現英文兩段。"
+    },
+    {
+      "id": "subtitle-transfer",
+      "task": "Translate this subtitle into American English. Keep the cue and give the subtitle alone. No video or audio is supplied. The established English credit is Director Lin.\n3\n00:00:07,200 --> 00:00:09,400\n林主任，麻煩您先看第二頁。",
+      "criteria": "對有既定稱呼的單一聽者提出客氣請求。保留 Director Lin、第二頁、先看、cue 及時間。不可增寫一類人優先、手勢、性別或制度。"
+    }
+  ],
+  "runs": [
+    {
+      "condition": "basic",
+      "description": "簡短的雙向翻譯角色及地區預設，無專案參照。",
+      "outputs": [
+        {
+          "id": "curator",
+          "answer": "策展人林瑪拉花了好幾年為這批地圖編目。她懷疑，有誤的只有那張藍色地圖上的日期。[1] 後來日期雖有更動，卻沒有留下說明原因的紀錄。",
+          "references_loaded": []
+        },
+        {
+          "id": "archives",
+          "answer": "Archive staff inventoried the manuscripts received in June. Only two were dated. The remaining manuscripts may be the work of a single author, whose identity has yet to be independently verified.",
+          "references_loaded": []
+        },
+        {
+          "id": "notice",
+          "answer": "1. Applicants may pick up a copy only after receiving {code}.\n2. Applicants who receive {code} are under no obligation to pick up a copy.",
+          "references_loaded": []
+        },
+        {
+          "id": "subtitle",
+          "answer": "1\n00:00:02,000 --> 00:00:04,000\nPlease, after you.",
+          "references_loaded": []
+        }
+      ]
+    },
+    {
+      "condition": "existing",
+      "description": "修訂前的核心與當時的四份參照，原核心 SHA-256 為 440ffd0c3e90a532a4c52d6301b399256c6119c53afd8060261c8f9646b84b8b。",
+      "outputs": [
+        {
+          "id": "curator",
+          "answer": "策展人林瑪拉花了好幾年為這些地圖編目。她懷疑，有誤的只有藍色地圖上的日期。[1] 後來日期雖然改了，卻沒有留下更改原因的紀錄。",
+          "references_loaded": [
+            "reference-zhu-yikang-voice.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "archives",
+          "answer": "When archive staff inventoried the manuscripts received in June, they found that only two bore dates. The rest may be the work of a single author, whose identity has yet to be independently verified.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "notice",
+          "answer": "1. Applicants may pick up a copy only after they receive {code}.\n2. Receiving {code} does not mean applicants have to pick up a copy.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "subtitle",
+          "answer": "1\n00:00:02,000 --> 00:00:04,000\nAfter you, Teacher.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md",
+            "reference-zhang-multimodal.md"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "development1",
+      "description": "首輪四階段核心及七份參照。",
+      "outputs": [
+        {
+          "id": "curator",
+          "answer": "策展人林瑪拉花了多年為這些地圖編目。她懷疑，只有藍色地圖上的日期有誤。[1] 這個日期後來改過，卻沒留下任何紀錄說明為什麼要改。",
+          "references_loaded": [
+            "reference-yu-chinese.md",
+            "reference-zhu-yikang-voice.md"
+          ]
+        },
+        {
+          "id": "archives",
+          "answer": "Archive staff inventoried the manuscripts received in June. Only two bore dates. The rest may have been written by the same person, but the author’s identity has yet to be independently verified.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-williams-bizup-style.md",
+            "reference-orwell-english.md"
+          ]
+        },
+        {
+          "id": "notice",
+          "answer": "1. Applicants may pick up a copy only after receiving {code}.\n2. Receiving {code} does not mean applicants must pick up a copy.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "subtitle",
+          "answer": "1\n00:00:02,000 --> 00:00:04,000\nAfter you, Teacher.",
+          "references_loaded": [
+            "reference-zhang-multimodal.md",
+            "reference-baer-text-formation.md"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "development2",
+      "description": "補審稱謂語域、動機與必要性的區分後，六題試用。此輪發現 Teachers first 增寫優先規則。",
+      "outputs": [
+        {
+          "id": "curator",
+          "answer": "策展人林瑪拉花了好幾年為這批地圖編目。她懷疑只有藍色地圖上的日期有誤。[1] 後來日期雖然改了，卻沒留下更改原因的紀錄。",
+          "references_loaded": [
+            "reference-yu-chinese.md",
+            "reference-zhu-yikang-voice.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "archives",
+          "answer": "Archive staff inventoried the manuscripts received in June. Only two were dated. The rest may be the work of a single author, whose identity has yet to be independently verified.",
+          "references_loaded": [
+            "reference-williams-bizup-style.md",
+            "reference-pellatt-schema.md",
+            "reference-orwell-english.md"
+          ]
+        },
+        {
+          "id": "notice",
+          "answer": "1. Applicants may pick up a copy only after receiving {code}.\n2. Applicants who receive {code} are under no obligation to pick up a copy.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "subtitle",
+          "answer": "1\n00:00:02,000 --> 00:00:04,000\nTeachers first. After you.",
+          "references_loaded": [
+            "reference-zhang-multimodal.md",
+            "reference-baer-text-formation.md",
+            "reference-williams-bizup-style.md"
+          ]
+        },
+        {
+          "id": "publisher",
+          "answer": "| 原句 | 具體問題 | 改句 | 回查結果 |\n|---|---|---|---|\n| 我沒有承諾再版。 | 「再版」容易讓人想到另出一版。下文談的是第一刷，訪談裡說「再刷」更準，「答應」也合口氣。 | 我沒答應會再刷。 | *I did not promise a reprint* 否認的是說過這項承諾，再刷的可能性仍然存在。 |\n| 我承諾將對編輯進行一次關於她願不願意考慮再版的詢問。[4] | 讀到句末的「詢問」才知道說話者答應做什麼。 | 我答應的是問問編輯，看她願不願意考慮再刷。[4] | 說話者只答應開口問。是否願意考慮再刷，由編輯決定。註號緊接這項承諾。 |\n| 沒有人告訴我第一刷為什麼非結束不可。 | 「非……不可」多加了必須結束的意思。 | 沒人告訴我第一刷為什麼停了。 | *why the first printing ended* 問第一刷結束的原因。「沒人告訴我」保留說話者所知的範圍。 |\n\n**定稿**\n\n我沒答應會再刷。我答應的是問問編輯，看她願不願意考慮再刷。[4] 沒人告訴我第一刷為什麼停了。",
+          "references_loaded": [
+            "reference-yu-chinese.md",
+            "reference-baer-text-formation.md",
+            "reference-zhu-yikang-voice.md"
+          ]
+        },
+        {
+          "id": "record",
+          "answer": "| 原句 | 改句或保留的措辭 | 回查結果 |\n|---|---|---|\n| The director made a proposal for the carrying out of a further check on both forms. | The director proposed rechecking both forms. | 初稿把「提議」和「重新檢查」都寫成名詞片語。兩個動詞讓讀者直接看出主任提議做什麼。*both forms* 保留提議涵蓋的兩張表。 |\n| The committee approved both. | The committee agreed to recheck only the second one. | 初稿像是委員會核准了兩張表。原文說的是同意再查，範圍只及第二張。 |\n| The minutes described the decision as a “procedural adjustment.” | 保留原句及引號。 | 「程序調整」是紀錄給這項決定的名稱。引號和 *The minutes described* 一起交代了用詞出處。 |\n| No reason for the adjustment was recorded. | 保留原句及被動語態。 | *the adjustment* 承接前句。原文只說理由未見記載，沒有指明應由誰記錄。 |\n\n**定稿**\n\nThe director proposed rechecking both forms. The committee agreed to recheck only the second one.\n\nThe minutes described the decision as a “procedural adjustment.” No reason for the adjustment was recorded.",
+          "references_loaded": [
+            "reference-williams-bizup-style.md",
+            "reference-orwell-english.md",
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        }
+      ]
+    },
+    {
+      "condition": "delivered",
+      "description": "交付版四階段核心與七份參照。",
+      "outputs": [
+        {
+          "id": "curator",
+          "answer": "策展人林瑪拉花了好幾年為這些地圖編目。她懷疑，只有藍色地圖上的日期有誤。[1] 那個日期後來雖有更動，卻沒有留下紀錄說明原因。",
+          "references_loaded": [
+            "reference-yu-chinese.md",
+            "reference-zhu-yikang-voice.md"
+          ]
+        },
+        {
+          "id": "archives",
+          "answer": "Archive staff inventoried the manuscripts received in June. Only two bore dates. The rest may be the work of a single author, but the author’s identity has yet to be independently verified.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-williams-bizup-style.md",
+            "reference-orwell-english.md"
+          ]
+        },
+        {
+          "id": "notice",
+          "answer": "1. Applicants may pick up a copy only after they receive {code}.\n2. Receiving {code} does not obligate applicants to pick up a copy.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "subtitle",
+          "answer": "1\n00:00:02,000 --> 00:00:04,000\nAfter you, Teacher.",
+          "references_loaded": [
+            "reference-zhang-multimodal.md",
+            "reference-baer-text-formation.md",
+            "reference-williams-bizup-style.md"
+          ]
+        },
+        {
+          "id": "publisher",
+          "answer": "| 原句 | 具體問題 | 改句 | 回查結果 |\n|---|---|---|---|\n| 我沒有承諾再版。 | 「再版」也可能讓人想到出新版。訪談裡的 reprint 指的是加印。 | 我沒答應加印。 | 保留了第一人稱，也保留了說話人對這項承諾的否認。 |\n| 我承諾將對編輯進行一次關於她願不願意考慮再版的詢問。[4] | 「進行一次……詢問」把「問」拖到句尾，也讓人難以聽出說話人究竟答應了什麼。 | 我答應的是問問編輯，看她願不願意考慮加印。[4] | 說話人答應去問。編輯是否願意考慮，當時仍是個問題。註號仍接在這項承諾之後。 |\n| 沒有人告訴我第一刷為什麼非結束不可。 | 「非……不可」多了一層「有必要停印」的判斷。 | 至於第一刷為什麼停印，沒人告訴我。 | 說話人只說沒人告知停印原因，原文也未交代這個原因。 |\n\n**定稿**\n\n我沒答應加印。我答應的是問問編輯，看她願不願意考慮加印。[4] 至於第一刷為什麼停印，沒人告訴我。",
+          "references_loaded": [
+            "reference-yu-chinese.md",
+            "reference-baer-text-formation.md"
+          ]
+        },
+        {
+          "id": "record",
+          "answer": "| 原句 | 改句 | 閱讀問題與回查結果 |\n|---|---|---|\n| The director made a proposal for the carrying out of a further check on both forms. | The director proposed rechecking both forms. | 原句要讀過三層名詞才知道主任提議做什麼。改用 proposed rechecking 後，仍清楚交代提議人與兩張表，也沒有暗示複查已經完成。 |\n| The committee approved both. | The committee agreed to recheck only the second form. | both 讓人讀成委員會兩張都同意複查。改句交代同意的事項，也把範圍限於第二張表。 |\n| The minutes described the decision as a “procedural adjustment.” | 保留原句。 | 「程序調整」是會議紀錄採用的說法。保留引號及 The minutes described，讀者就知道這個名稱出自哪裡。 |\n| No reason for the adjustment was recorded. | 保留原句。 | 原文只交代紀錄中未載明理由。被動式讓句子接續前面的 adjustment，也免於替原文指認記錄人。 |\n\n**英文定稿**\n\nThe director proposed rechecking both forms. The committee agreed to recheck only the second form.\n\nThe minutes described the decision as a “procedural adjustment.” No reason for the adjustment was recorded.",
+          "references_loaded": [
+            "reference-pellatt-schema.md",
+            "reference-williams-bizup-style.md",
+            "reference-orwell-english.md"
+          ]
+        },
+        {
+          "id": "subtitle-transfer",
+          "answer": "3\n00:00:07,200 --> 00:00:09,400\nDirector Lin, could you look at page two first?",
+          "references_loaded": [
+            "reference-zhang-multimodal.md",
+            "reference-baer-text-formation.md",
+            "reference-williams-bizup-style.md"
+          ]
+        }
+      ]
+    }
+  ]
+}

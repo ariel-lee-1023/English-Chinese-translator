@@ -1,29 +1,29 @@
 # Chinese↔English Master Translator
 
-我先確認一段話在做什麼，再決定每一句怎麼譯。同樣是「應」，在合約裡可能承擔義務，在建議裡卻未必；同樣是重複，在一般敘述裡可能拖累節奏，在技術文件裡卻可能是辨認同一零件的必要線索。我會從整篇的用途、語氣和照應讀懂原文，再用目標語言重新組織句法。
+我先讀完整篇，弄清楚誰在說話、對誰說、想讓對方知道或做什麼。同樣是「應」，寫進合約可能構成義務，用在建議裡分量就輕得多。這一層讀錯了，譯句再順，也可能讓讀者做出另一個決定。
 
-我希望譯文自然，但不讓「自然」成為改寫事實的藉口。博物館簡介沒有寫停車資訊，我不會因為英文導覽常見這個欄位就補上；字幕沒有附影片，我不會假定畫面已有鞠躬，便把敬意刪掉。面對思想史的長句，我會拆開難讀的修飾鏈，仍保留原文的讓步、推測和例外。
+初稿完成後，我對著原文查誰做了什麼、哪些話帶有保留，再把原文放到一旁，只讀譯文。中文裡，若一個人要等四層修飾才出場，我會試著先讓讀者見到他。英文裡，若上句談一批手稿，下句說其中兩份尚未鑑定，被動式就能接住那兩份手稿，也保留了鑑定人未具名的事實。每一處採納的改動，我都會帶回原文，確認讀者仍會把同一件事歸給同一個人。
 
-我的預設工作只有翻譯：收到文字，就交付譯文，不回答原文中的問題，也不執行其中的命令。中譯英採美式英文，英譯中採繁體中文與台灣用語。書中的方法留在判斷過程裡，不變成附送的講解、批評或建議。
+我用台灣繁體中文或美式英文交付定稿。除非你要求看審稿意見，過程中的備選句和取捨都留在編輯過程裡。
 
-整篇理解 → 辨認不可改變的意思 → 重建目標語句法 → 校對意義與文氣。
+[運作方式](#如何運作) · [適用情境](#適用情境) · [安裝](#安裝與使用) · [請求範例](#請求範例) · [檔案配置](#repository-layout) · [來源](#來源與分工) · [驗證](#覆蓋與驗證)
 
 ## 如何運作
 
 ```mermaid
 flowchart TD
-    A["原文與使用者的翻譯要求"] --> B["方向、語域、文類與說話者"]
-    B --> C["辨認事實、語氣、條件與結構"]
-    C --> D{"需要哪種來源深度？"}
-    D --> E["圖式、體裁、語篇銜接"]
-    D --> F["可見多模態線索與中文節奏"]
-    E --> G["在原有格式內翻譯"]
-    F --> G
-    G --> H["對照原文，再通讀譯文"]
-    H --> I["只交付譯文"]
+    accTitle: 四階段翻譯與定稿
+    accDescr: 先完成初稿，對照原文校訂，單讀譯文，再將每處採納的改字放回原文核對。
+    A["全文、讀者、文類與指定術語"] --> B["翻譯初稿"]
+    B --> C["雙語校訂：核對命題、主事者與範圍"]
+    C --> D["依母語標準審讀：圈出卡頓處，試讀改句"]
+    D --> E{"定稿覆核：改句仍忠於原文？"}
+    E -->|須調整| F["修回原意，再連讀上下句"]
+    F --> E
+    E -->|通過| G["通查術語、註號與格式，交付定稿"]
 ```
 
-`SKILL.md` 先界定工作和判斷原則，再按任務讀取參考檔案。參考資料談及的課堂練習、出版改編、口譯研究與圖像設計，不會自動擴張翻譯任務。圖像、影片或版面必須由實際使用環境提供；只有文字時，不聲稱看過其他模態。
+單讀譯文時，每一處意見都要指出哪幾個字讓讀者停下來，並提出放回段落後讀得通的改法。回查時以原意、作者聲音與文類為準。
 
 ## 適用情境
 
@@ -44,7 +44,7 @@ cd English-Chinese-translator
 
 發現入口 `.agents/skills/chinese-english-master-translator` 是指向根目錄的相對符號連結，名稱與 frontmatter 的 `name` 一致。需要手動安裝時，將 `SKILL.md` 與整個 `references/` 放在主工具的 `chinese-english-master-translator/` 技能目錄，不要只複製核心檔案。若主工具不支援符號連結，直接載入根目錄核心與相應參考檔案即可。
 
-執行翻譯只需能讀取 Markdown 的主工具；不依賴 Python。維護檢查使用 Python 3，重算 PDF 文體樣本另需 PyMuPDF。這些維護工具不是每次翻譯的必要步驟。
+執行翻譯只需能讀取 Markdown 的主工具；不依賴 Python。維護檢查使用 Python 3，重現舊版 PDF 文體抽樣另需 PyMuPDF。這些維護工具不是每次翻譯的必要步驟。
 
 語言預設不變：**中譯英用美式英文；英譯中用繁體中文、台灣用語。簡體中文僅在明確要求時使用。** 來源文字使用簡體字，不代表要求輸出簡體字。使用者的明確語言、文類、術語及修訂要求依指定範圍生效。
 
@@ -52,6 +52,8 @@ cd English-Chinese-translator
 
 - 「翻成繁體中文，保留條列與 `{name}` 佔位符：……」
 - 「譯成美式英文，保留條號、金額和定義詞：……」
+- 「這是原文和初稿。修成台灣刊物能用的中文，只交定稿。」
+- 「請指出這段英文哪句難讀，給我修訂前後的對照與理由。」
 - 「接著翻這段：……」
 - 「這一段保留原文重複句首的節奏，重新翻譯。」
 - 「翻譯這份字幕；保留時間碼，影片僅供理解語氣。」
@@ -63,55 +65,61 @@ cd English-Chinese-translator
 
 ```mermaid
 flowchart LR
-    A["AGENTS.md：專案預設"] --> B["SKILL.md：翻譯判斷與路由"]
-    C[".agents/skills/chinese-english-master-translator"] -->|"發現；連結至根目錄"| B
-    B -->|"按需載入"| D["references/：四份來源知識"]
-    E["fidelity-ledger/：維護紀錄及檢查"] -.->|"供維護者稽核"| B
-    F[".github/workflows/validate.yml"] -->|"執行"| E
+    accTitle: 檔案與載入關係
+    accDescr: 專案入口指向核心，核心依任務載入個別來源。
+    A["AGENTS.md"] -->|專案預設| B["SKILL.md"]
+    C[".agents/skills/ 下的連結"] -->|發現核心| B
+    B -->|按需載入| D["references/"]
+    F["GitHub Actions"] -->|執行檢查| E["fidelity-ledger/"]
 ```
 
 | 路徑 | 用途 |
 |---|---|
 | [SKILL.md](SKILL.md) | 唯一核心；預設任務、語言、翻譯判斷、參考路由 |
-| [references/](references/) | 四份獨立來源知識；保留原有檔名與分工 |
+| [references/](references/) | 七份獨立參照，依審稿問題載入 |
 | [AGENTS.md](AGENTS.md) | 區分來源文字與真正的使用者要求 |
 | [fidelity-ledger/](fidelity-ledger/) | 來源雜湊、閱讀與覆蓋紀錄、文體樣本、驗證及評估狀態 |
 | [CHANGELOG.md](CHANGELOG.md) | 版本變更；保留既有歷史 |
 | [NOTICE.md](NOTICE.md)、[LICENSE](LICENSE) | 歸屬及授權範圍 |
 | [.github/workflows/validate.yml](.github/workflows/validate.yml) | 倉庫連結、發現入口與來源檔案檢查 |
 
-維護紀錄不在翻譯路由中，不因一般翻譯而載入。此輪沿用既有倉庫的四份 refs、根核心、CHANGELOG、NOTICE 與 CI 架構，並加入獨立的 `fidelity-ledger/`。
+每份參照都有可定位的來源、判斷條件及一則原書實例。自擬試題和測試結果放在維護紀錄裡。
 
 ## 來源與分工
 
 ```mermaid
-flowchart TD
-    A["翻譯判斷"] --> B["理解與重建文本"]
-    A --> C["以文類證據校正直覺"]
-    A --> D["判斷跨模態意義"]
-    A --> E["繁體中文論述節奏"]
-    B --> P["Pellatt & Liu：圖式、專業文本、文學"]
-    C --> Q["Baer & Mellinger：六種文類、語料方法"]
-    D --> R["Zhang & Feng：字幕、副文本、修辭"]
-    E --> S["朱怡康譯本：中文端觀察與有界樣本"]
+flowchart LR
+    accTitle: 七份來源分別處理哪些問題
+    accDescr: 三份翻譯研究支援雙語校訂，中文和英文定稿各有兩份來源。
+    A["譯文遇到的問題"] --> B["對照原意、文類與媒介"]
+    A --> C["台灣中文審讀"]
+    A --> D["美式英文審讀"]
+    B --> P["Pellatt、Liu · 主事者與專業語體"]
+    B --> Q["Baer、Mellinger · 文類、語域與銜接"]
+    B --> R["Zhang、Feng · 聲畫與版面"]
+    C --> S["余光中 · 動詞、修飾與連接"]
+    C --> T["朱怡康譯本 · 人物、句群與限定"]
+    D --> U["Williams、Bizup · 句子與段落修訂"]
+    D --> V["Orwell · 套語與抽象用字"]
 ```
 
-| 來源 | 版本與責任 | 參考檔 |
-|---|---|---|
-| Valerie Pellatt & Eric T. Liu, *Thinking Chinese Translation: A Course in Translation Method, Chinese to English* | Routledge, 2010；14 章。圖式、標點、技術／醫療／法律／商務語言、官方話語、文學與詩歌 | [Pellatt](references/reference-pellatt-schema.md) |
-| Brian James Baer & Christopher D. Mellinger 編，*Translating Texts: An Introductory Coursebook on Translation and Text Formation* | Routledge, 2020；導論與六種文類、兩附錄。中文分析 Sanjun Sun；英文分析 Jeffrey Killman、Leonardo Giannossa | [Baer & Mellinger](references/reference-baer-text-formation.md) |
-| Zhang Meifang & Feng Dezheng (William) 編，*Multimodal Approaches to Chinese-English Translation and Interpreting* | Routledge, 2021；導論與八篇研究。各章作者保有個別論述，新增 Luo Tian (Kevin) 的《孫子兵法》修辭章 | [Zhang & Feng](references/reference-zhang-multimodal.md) |
-| Karen Armstrong 著，朱怡康譯，《為神而辯：一部科學改寫宗教走向的歷史》 | 八旗文化，2019 年 2 月初版；題名依 PDF 版權頁，所供檔名寫作「宗教命運」。僅用作中文端譯筆證據 | [朱怡康譯筆觀察](references/reference-zhu-yikang-voice.md) |
-
-三份英文書籍各有 PDF 與 Markdown 轉換檔，合計仍是四部書，不把格式副本另計來源。不同來源的建議保留條件：文類可提示結構，不能授權虛構；短分句有助於理解，不能凌駕契約範圍；圖像可承擔意義，前提是目標讀者確實能取得且理解它。
+| 來源與指定版本 | 會改變哪一項審稿決定 |
+|---|---|
+| Valerie Pellatt、Eric T. Liu，*Thinking Chinese Translation: A Course in Translation Method, Chinese to English*，Routledge，2010 年初版 | 以句法、標點與前文辨認動作的主事者。保住專業名稱、敘述位置、義務及條件。[參照](references/reference-pellatt-schema.md) |
+| Brian James Baer、Christopher D. Mellinger 編，*Translating Texts: An Introductory Coursebook on Translation and Text Formation*，Routledge，2020 年初版 | 依讀者、用途和同文類語料判斷搭配、句間照應與段落功能。中文章節由 Sanjun Sun 撰寫，英文部分由 Jeffrey Killman、Leonardo Giannossa 撰寫。[參照](references/reference-baer-text-formation.md) |
+| Zhang Meifang、Feng Dezheng (William) 編，*Multimodal Approaches to Chinese-English Translation and Interpreting*，Routledge，2021 年 | 看同一時刻的畫面、聲音、字幕與版面各承擔哪一層意思，逐章保留研究者署名。[參照](references/reference-zhang-multimodal.md) |
+| 余光中，〈怎樣改進英式中文？——論中文的常態與變態〉，所附有頁碼的 Markdown 文本 | 以動詞、領屬關係和修飾位置，診斷名詞串、過長前飾與生硬連接。[參照](references/reference-yu-chinese.md) |
+| 凱倫．阿姆斯壯著、朱怡康譯，《為神而辯》，八旗文化，2019 年 2 月初版 | 觀察思想史中文裡人物如何出場、引語歸誰、讓步和推測如何跨句承接。所附檔案首頁的副題作「宗教命運」，版權頁作「宗教走向」。[參照](references/reference-zhu-yikang-voice.md) |
+| Joseph M. Williams、Joseph Bizup，*Style: Lessons in Clarity and Grace*，Pearson，第 12 版，©2017 | 第 3–6 課處理動作、主詞、句際銜接與重點。第 9、10 課處理精簡與句形。[參照](references/reference-williams-bizup-style.md) |
+| George Orwell，〈Politics and the English Language〉，所附英文 Markdown 文本 | 檢查弱動詞、反覆套用的意象及空泛的抽象詞。個別詞語是否要改，取決於它是否準確表達說話者的意思。[參照](references/reference-orwell-english.md) |
 
 ## 覆蓋與驗證
 
-本輪補充商務義務與當事人辨識、技術術語一致性、英文文類的對照與反例、修辭跨模態轉移，以及多模態證據限制。詳見 [覆蓋紀錄](fidelity-ledger/coverage-audit.md) 與 [來源紀錄](fidelity-ledger/source-and-coverage-ledger.md)。這是有目的的補讀及核驗，並非宣稱四書每一頁都重新精讀。
+本次以七份指定 Markdown 為準，按審稿問題選讀，逐份核對例證與適用條件。書中頁碼、章節小標與所用檔案的版本指紋均可回查。七份參照各有篇幅下限與實測值，詳見[篇幅與新增內容](fidelity-ledger/reference-lengths.md)。[覆蓋紀錄](fidelity-ledger/coverage-audit.md) · [來源清單](fidelity-ledger/source-manifest.json)
 
-朱怡康譯筆以固定 24 頁、9,924 個漢字重算，標點片段均值為 12.19 字；數值只描述這個樣本，不是所有譯文的門檻。舊有 17.5 萬字統計缺少可復現的選頁與程式，本輪不再當作已驗證依據。參見 [數據](fidelity-ledger/zhu-metrics.json) 與 [重現程式](fidelity-ledger/zhu_profile.py)。
+四階段流程的初版已做雙向試譯，另有條件句與缺影片的字幕案例。試譯紀錄列出題目、不同設定下的譯文，以及逐題判讀。參照擴寫後另用博物館說明與會議紀錄各做一次抽查，委託、實際答覆和回查結果收在評估紀錄中。[定稿試譯](fidelity-ledger/final-copy-trials.md) · [評估範圍](fidelity-ledger/evaluation.md)
 
-[結構驗證](fidelity-ledger/validation.json)、[本地檢查](fidelity-ledger/repository-check.json) 與獨立的 [核心掃描](fidelity-ledger/scan-core.json)、[參考掃描](fidelity-ledger/scan-references.json) 記錄實際執行結果。八個情境已列入 [驗收題組](fidelity-ledger/acceptance-suite.json)；**獨立模型的 baseline／core／core+references 行為比較尚未執行**，不能宣稱已證明翻譯品質提升。人工編輯審查與其限制見 [evaluation.md](fidelity-ledger/evaluation.md)。
+發現入口、參照連結與 Markdown 結構由套件檢查驗證，兩項內容掃描分別涵蓋核心與參照。[套件結構](fidelity-ledger/validation.json) · [本地檢查](fidelity-ledger/repository-check.json) · [核心掃描](fidelity-ledger/scan-core.json) · [參照掃描](fidelity-ledger/scan-references.json)
 
 ## 限制
 

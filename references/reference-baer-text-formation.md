@@ -1,159 +1,135 @@
-# Translating Texts: An Introductory Coursebook on Translation and Text Formation — ed. Brian James Baer & Christopher D. Mellinger (Routledge, 2020); Chinese sections by Sanjun Sun
+# Translating Texts: An Introductory Coursebook on Translation and Text Formation — Brian James Baer、Christopher D. Mellinger 編
 
-**Format**: md | **Sections**: 7 chapters (introduction + 6 text types), plus 2 appendices | **Depth**: study | **Direction**: bidirectional, corpus-based
+**Format**: md | **Sections**: 7（另有兩個附錄） | **Depth**: study | **Direction**: 中英雙向
+
+**Source**: Routledge，2020 年初版。據指定的英文 Markdown。六種文類的英文可比語料由 Jeffrey Killman 與 Leonardo Giannossa 分析，中文可比語料由 Sanjun Sun 分析。以下頁碼是所附檔的 PDF 頁面錨點。
 
 ## Mental Model (read first)
 
-The novice translates small units and produces translationese; the professional processes top-down, where "the top" is **the text as a whole**. The cure is not more vocabulary but *textual competence* — knowing how texts are made, and how they are made **differently** across languages. Every genre has conventions that can be verified empirically from a corpus rather than guessed at, and those conventions inform the target reader's expectations. A corpus description is evidence about a sample and context, not authority to alter the supplied content or layout. Translation is entering the protocols of a specific text, not applying the general laws of a language.
+一篇文章把句子放在一起，是為了讓特定讀者在特定場合掌握消息、形成感受、完成作業或作出回應。句子逐一讀都通順，讀者仍可能看不出某個代名詞指誰，把勸告聽成命令，或把一封致謝函讀成催辦函。先看整篇如何達成交際目的，再看哪個句式、搭配、稱呼或段落安排有助於讀者做到同一件事。（第 1 章，PDF 頁 17–23）
 
----
+兩種語言的同文類文本可以獨立寫成，也可以有類似的對象、用途與使用場合。將這些材料相比，能看出目的語讀者熟悉的寫法及其變化。各組樣本並非逐句對譯，一組裡常見的段落也未必是另一語言所有文本都必須具備的內容。要判斷譯文某處是否需要修改，須指出手上這一篇的哪項功能受了影響。（第 1 章；附錄 B，PDF 頁 14–15、20–23、274–277）
 
 ## Frameworks & Structure
 
-### Introduction — the diagnosis
+### 第 1 章　由文本功能、語域與篇章銜接判斷用字
 
-- **Text**: a unit of language larger than a single sentence, comprising several sentences or utterances grouped in a **non-random** sequence, brought together deliberately by a producer to carry out a definable communicative function; coherent and interconnected, as distinct from unorganised strings of sentences.
-- **The implicit theory that must be broken**: students hold mechanistic views of translation as exchange, resting on an unstated belief that natural languages are **more or less equivalent codes** reflecting the "same" reality — so that with enough searching and a big enough bilingual dictionary, a close equivalent can always be found. This is the root error.
-- **Documented novice behaviours** (each a diagnostic to check your own draft against):
-  1. translating small units — words, phrases — to the detriment of textual cohesion;
-  2. failing to check dictionary meanings against the context;
-  3. lacking a strategic orientation to problem-solving;
-  4. overusing bilingual dictionaries while ignoring parallel texts, background reading, and targeted research.
-- **Translationese defined causally**: the effect of bottom-up processing — words "strung together" without the conceptual and linguistic glue that makes them a text. Novices are **reluctant to alter source-text patterning** because they are unsure what should guide their decisions. Give them the text, and the reluctance dissolves.
-- **Speech genres** (Bakhtin): relatively stable thematic, compositional and stylistic types of utterance arising from a particular function and particular conditions of communication. We do not take words from the neutral dictionary form of the language system — **we take them from other utterances, mainly ones kindred to ours in genre**, choosing words according to their generic specifications. Words strung together directly from the code is what bad foreign-language instruction produces; the novice translator's dictionary dependence produces the same effect.
-- **Protocols of a text** (Spivak, after Derrida): grasping the writer's presuppositions as they inform a use of language and develop into a kind of singular code — **not the general laws of the language, but the laws specific to this text**. Translation is on this account the most intimate act of reading.
-- **The aha moment**: realising that words acquire a specific valence *within* a text. Once it lands, translators become dissatisfied with bilingual dictionaries and move to thesauri, corpora, concordances and **parallel texts** — texts written by target-language speakers for target-language speakers.
-- **Textual competence** combines linguistic and cultural competence into an indissoluble whole — arguably the mother of all translation competences.
+**有些問題須從篇章上游找原因。** 譯者可以從原文字句細讀，逐步形成對整體的理解。反過來，已知的讀者、目的和文類也會改變下個詞該怎麼讀。一個在字典裡看似忠實的詞，若放在這種文類的特定位置會傳達另一種關係，問題就不在字典釋義，而在句子如何和上下文組成一個整體。先判定內容在文中的作用，再去找同功能的目的語文本，看看在那裡工作的詞彙與結構。如果參照物只是題材相同，卻由不同身分的人寫給另一群讀者，表面上更地道的搭配未必適用。（*What is a text?*、*How texts are made*，PDF 頁 17–20）
 
-### The analytical vocabulary — three questions
+**區分整體目的和局部動作。** 告知型文本主要傳遞內容和事實，表達型文本使讀者注意說話者的感受、藝術效果或訊息本身，訴求型文本則希望讀者採取行動或改變看法。這些功能可能同時存在。一份整體以提供知識為主的文件，可以有一段直接要求讀者依序操作；一封交代帳戶狀況的信，也可能以親切的寒暄維繫雙方聯繫。定稿時可先說出每段對讀者做了什麼，再回到全篇，看是否因為某一個明顯的語氣就把全篇都寫成命令、推銷或陳述。（*What texts do*，PDF 頁 20–21）
 
-**1. What texts *do* (communicative function)**
+局部語言也有不同用途。要求對方做某事，可以靠祈使或呼語。致意與維持接觸，未必提出一項所謂「新資訊」，卻會影響雙方關係。詩性用語把注意力引向表達本身，說明一個詞在此處如何理解則是語言用來解說語言。若精簡時只問這句是否新增事實，就可能刪掉作者與讀者建立關係的一步。相反地，一句話只有交代程序時，主動添上熱情招呼，也可能把原有的距離拉近。要先辨認這段話本來有沒有在作這件事。（*What texts do*，PDF 頁 20–21）
 
-- Jakobson's functions used here: **conative** (aims to persuade the reader to do or act — typically imperative or vocative constructions); **phatic** (establishes or continues contact by creating a psychological connection); **poetic** (creative use of language focusing on the message itself); **metalinguistic** (language talking about the text — clarifying or disambiguating a term).
-- Reiss's text purposes: **informative** (focused on content, relaying information or fact), **expressive** (evoking feeling or emotion, shifting focus to the author, emphasising aesthetic quality), **operative** (persuasive; influencing readers or users, compelling them to act).
-- **Expected correlation**: high referential language in informative texts; high emotive or poetic language in expressive texts; high conative and phatic language in operative texts.
-- **Anti-pattern — clean categorisation**: texts do not fall neatly into these and often pursue multiple purposes. The categories are for awareness and metalanguage, not filing.
+**把「語氣奇怪」分成三個可檢查的問題。** 語場（*field*）涉及所談的活動、事物及其專業領域。可先看有哪些專門名稱、常用動詞和分類，這些字組合起來在描述什麼事情。語式（*mode*）涉及文字如何在情境裡使用，例如供人邊做邊讀、查找某一項資料，或按順序閱讀來掌握事件。語旨（*tenor*）涉及作者和讀者的身分、知識差距、權力與距離。專家之間使用的縮稱不一定適合剛接觸設備的人，同樣是專家寫給一般人，病人與醫療機構的關係也不同於消費者與製造商。資料精確但稱呼、指示或說明詳略不合情境，仍是語域出了問題。（*What texts are*，PDF 頁 21–22）
 
-**2. What texts *are* (register + structure)**
+**段落功能可以比標題穩定。** 修辭步驟（*rhetorical move*）是文本中完成某項任務的部分。不同標題可以承擔同一任務，同一段裡也可能兼有兩種任務。可先從讀者角度替段落說明用途，譬如辨識設備、說明安裝、告知風險、提供聯繫方式。接著查看同文類樣本，哪些內容常出現、哪些依次文類或情境改變。文本裡已有某項資訊，卻放在正文而非獨立欄位，和根本沒有該資訊是兩回事。若只比標題清單，常會把不同的外觀誤認為漏譯，或以為多加一個樣板欄位就能提高完整性。（*What texts are*；第 2–7 章各節 *Macro-textual features*）
 
-- **Register** (Halliday & Hasan) = **field** (content, the domain of discourse a text belongs to) + **mode** (how language is used — e.g. written-to-be-read, or written to document events) + **tenor** (relationship between author and audience — expert-to-nonexpert, or a difference in power or social standing).
-- **Rhetorical move** (Swales, Bhatia): a conventional structural part of a text. Moves differ across text types and genres and may be **mandatory or optional** in a given type. A greeting is a mandatory move in a business letter.
-- **Application boundary:** the book discusses adding, omitting and reordering moves in purpose-led translation. In this skill's default task, use that knowledge to interpret and phrase existing moves; preserve supplied content and structure. New facts or whole-document adaptation require an explicit remit and verified material. “Mandatory” describes a genre model or observed corpus, not a universal property of the language.
+**指涉、替代和省略各自要求不同的讀法。** 看到 *this*、*they*、指示地點的詞或人稱代名詞，要能從上下文認出所指。替代是在原有位置另用一個詞承接前面說過的名詞、動作或命題；省略是在特定位置不再說出讀者有條件補出的成分。後兩者都節省字數，卻不等於任何重複都可以省。若文字裡同時有兩個可能的設備、兩家有往來的公司或幾個連續步驟，省掉後要能指出讀者憑什麼還找得到正確對象。目標語若需要重提名稱才能維持同一條線，重提可使行文更加緊密。（*What texts are made of*，PDF 頁 21–23）
 
-**3. What texts are *made of* (lexis + cohesion)**
+**詞彙也會建立照應。** 上位詞涵蓋較廣，下位詞指其中某一種，部分詞指出整體的某一部分。以關係密切的一項借代另一項，又是不同的修辭用法。文章在事物的名稱、較廣的類別、某個部位或其代稱之間移動，讀者可能仍知道它們談的是哪一組對象。目標語讀者若不熟悉某個文化中的借代，以字面照搬可能讓人以為引進了全新的實體。反過來，原來刻意從整體轉到部件時，為求一致而處處替換成同一名詞，也會遮掉層級差異。詞彙網絡的作用不在於名稱越多越好，而在於讀者能跟上名稱之間的意義關係。（*What texts are made of*，PDF 頁 21–23）
 
-- **Lexical webs** — the relationships among high-frequency nouns, verbs and phrases — are key to textual **coherence**, and the frequency list points to a text's major themes and hence to its field, mode and tenor.
-- **Word-relation terms**: *synonym*, *antonym*; **hypernym** (superordinate, general term — *game*) vs **hyponym** (more specific — *poker*, *rummy*); **meronym** (a part of a whole — *cornea* of an eye, *bark* of a tree); **metonym** (a poetic/rhetorical device where a part substitutes for the whole — *the White House* for the President, *the hearth* for the home). All parts of a whole are meronyms; **only some meronyms can function as metonyms** — every room in the White House is a meronym, only the Oval Office is a workable metonym.
-- **Translation consequences**: where the target lacks a specific item, a **hypernym plus an adjective** may serve. Languages differ in tolerance for repetition — French tolerates it less than English and so cycles synonyms, metaphors and metonyms (France, the Republic, the Hexagon), and *the Hexagon* will not survive into English. **Repetition and substitution are therefore the two cohesive devices most worth examining first when crossing languages.**
-- **Cohesive devices** (Halliday & Hasan): **reference** (demonstrative — *this, that, those, these, here, there*; or personal — pronouns); **substitution** (replacing a word or phrase with another to avoid repetition); **ellipsis** (substitution by nothing — marked Ø in the book's analyses); **conjunction** (additive, adversative, causal, temporal).
-- **Collocation / collocate**: the likelihood that a word will occur near another word. Domain-specific collocations matter especially, since words behave differently by context — English collocations may surface as compound nouns in another language.
+**連接詞和搭配要回到各自的上下文。** 並列是加入另一項，轉折是改變預期，時間和條件則規定事件何時發生或在何種情況下成立。列點和編號已排出步驟時，每一步未必需要再用「接著」串起；限定某一步完成時點的 *until* 卻不能僅因順序清楚就省略。搭配（*collocation*）是詞在特定語料中傾向彼此鄰近的現象。查看前後文可辨明是動詞搭受詞、名稱搭單位、情態動詞搭動作，還是某個詞剛好和另一個詞同處一段。這使查語料能回答「在這種文本的這個位置，兩個詞如何一起使用」這類具體問題。（*What texts are made of*，PDF 頁 21–23；第 2 章英、中文 *Micro-textual features*）
 
-### The corpus method (Appendix B) — the book's real methodological gift
+### 第 2 章　食譜 Recipes（英文 PDF 頁 31–39，中文頁 39–44）
 
-A corpus is a large collection of **authentic** texts gathered electronically according to a specific set of criteria and **representative** of the variety under investigation. Four defining factors: selection criteria, **authenticity**, size, and storage.
+**先分辨讀者在找材料，還是在照步驟做。** 英文組 25 篇，來自 11 處來源；中文組 40 篇，來自 12 處來源。兩組都有菜名、食材和做法。這三處各管一件事：菜名辨認成品，材料列出做菜前要備妥的東西，做法則把材料變成一道菜。材料表裡的名詞片語、分量、單位和烹調步驟裡的動詞各有道理。若把整份食譜統一改成流暢的說明段落，直接效果可能是讀者作菜時不易找到下一個動作，或不易辨認某種調味料究竟要預備多少。
 
-- **Authenticity**: use naturally occurring language. **Steer away from ad hoc documents designed with a pedagogical purpose** — their language has been tweaked and simplified to teach a concept and is therefore artificial.
-- **Size is purpose-relative**: for specialised (LSP) corpora, ~10,000 words can yield more relevant results than a 100-million-word general corpus. Relevant data can come from a few texts; **the cited guideline treats two or three lexical occurrences as useful support for a hypothesis**. This is a working heuristic for a narrowly selected corpus, not statistical proof of a universal convention.
-- **Working guidelines used throughout the book**: ~10,000 words; **full texts, not excerpts** (excerpts may omit features definitive of the text type); ~10 texts by a **wide range of authors** so the corpus represents the discourse community rather than a few individuals; a defined medium (here, written-to-be-read); one subject area and one text type per corpus; **authorship by acknowledged members of the subject field**, avoiding anonymous sources.
-- **Language, locale and date:** Appendix B specifies original target-language texts rather than translations, matching region/country, and recent publication (ideally the past year, expanding to three–five years when needed). Mainland Chinese samples cannot establish Taiwanese vocabulary by conversion to Traditional characters alone.
-- **CARS checklist:** Credibility, Accuracy, Reasonableness and Support assess source trustworthiness, currency/completeness, balance and evidential support. Retain the selection criteria alongside conclusions; avoid silently treating many copies of one template as independent support.
-- **Storage electronic**, so frequency lists and concordances can make patterns stand out that manual reading will not.
+**常見的欄位有不同程度的穩定性。** 英文食譜可用不同欄名引出做法，樣本裡沒有足以壓倒其他寫法的唯一名稱。份量欄在 25 篇裡有 24 篇出現，有的用成品數說明，有的寫可供幾人食用；這些字不能只看成同義標籤，讀者要知道數字量的是什麼。備料時間、實作時間、總時間、難易度、營養資料、日期與作者則不是每篇都有，有些時間資訊就在步驟內。中文組材料常分主料、副料或調味料，做法的標題也有變體。其餘介紹、烹飪時間、技巧、器具等欄目依篇而異。在其中一組常見，只能幫助辨認某項現有資訊的功能，不能從欄位名稱反推每道菜的份量或作業時間。
 
-### Text type 1 — Recipes (Chinese corpus: 40 recipes, ~255 characters average)
+**命令句可以是告知的一部分。** 食譜要傳遞的是做出某道菜所需的知識，讀者閱讀之際往往正依次操作，因此兩組材料做法裡都常用祈使句。這種動詞開頭的句子不必讀成不客氣，也不代表作者正在向讀者推銷一道菜。中文場景裡，操作人通常就是眼前讀者，各步驟的人稱代名詞很少。英文祈使也可以直接從動作開始。遇到原文其實在說明某項作法可能帶來的結果，要辨明它是提醒後果，還是下一個必須執行的動作。都位於做法欄，不等於全都該改用同一語氣。
 
-- **Mandatory moves**: 菜名 (title) → 材料／用料／食材明細 (ingredients; 材料 clearly preferred) → 做法／步驟 (directions; 做法 preferred). Move 2 typically has sub-moves 主料 / 輔料 / 調料.
-- **Optional moves**: 菜譜簡介 (features, before ingredients), 烹飪難度, 烹飪時間, 小訣竅／小竅門／烹飪技巧 (tips, usually at the end), 使用的廚具.
-- **Chinese–English delta**: Chinese recipes typically **lack** servings, author's name, date, and nutritional information. Their absence in this sample does not authorize deletion from an E→C source or invention in C→E.
-- **Register**: field = cooking, evidenced by frequency (適量, 放入, 分鐘, 少許, 洗淨, 翻炒, 生抽, 備用). Mode = written-to-be-read, consulted during the activity, no dialogue, none of the fillers and pauses of speech. Tenor = both equal and unequal; expert authorship but an audience that may or may not be expert, which shows in the deliberately **non-technical** cooking vocabulary. Function = informative with a degree of conative language.
-- **Micro-features**: imperative mood almost throughout the directions; 我 and 你 rare. **Reference rare**; among demonstratives only a handful genuinely function referentially (這, 這一步, 第一步, 這道菜) and *that / those / these / there* equivalents do not appear at all. **Substitution rare** (a few 其他). **Ellipsis is the workhorse** — subjects and objects are optional where context implies them, and simple sentences beginning with a verb are the norm. Conjunctions are less frequent than in English (然後, 接著, 並, 如果, 所以…), partly because a numbered step list removes the need for them. **Lexical repetition is arguably the most common form of cohesion in Chinese**, appearing repeatedly in compound sentences here.
-- **Noun domains**: ingredients (辣椒, 料酒, 生抽), quantities (適量, 少許), time (分鐘, 小時). Verbs cluster tightly: 放入, 加入, 倒入, 洗淨, 翻炒, 攪拌.
+**查看材料如何從清單進入做法。** 英文做法可藉定冠詞喚回先前提到的材料。同樣一個 *the* 有時只是文法上需要的冠詞，不一定在指前句提過的東西。中文做法常靠重現食材或器具名稱、步驟次序及可辨認的省略推進。判讀時可沿著一項材料追到使用它的步驟，看是否清楚指同一份材料或新加入的一份。兩種語言的量詞和數量表達各有習慣，中文語料常見「適量」「少許」，並不提供可據以補出數字的依據。遇到明確數值，也不能因另一組常見概略量就淡化它。
 
-### Text type 2 — Instruction manuals (Chinese corpus: 11 manuals, huge length variance)
+**讀清楚每個時間詞管哪個動作。** 操作常由並列和先後安排連起來。英語語料除了接續，還有表示持續到某個狀態、在某時以前、做完某事之後等關係的連接詞。中文逐項列出連續步驟，可以減少另加連接詞的需要，但清單只說明做事的先後，未必已說明何時算完成。先把每一步中的動作、對象與完成條件配好，再決定能由編排承擔哪些順序、哪些仍須保留在字面。即使不用顯眼的轉接詞，讀者也要能辨認兩個動作是同做、分先後做，還是必須等某個狀態出現後才做。
 
-- **Move inventory**: 產品名稱 / 機構名稱 / 發布日期 / 文件版本 / 目錄 / 前言 / 警告・注意事項・溫馨提示 / 安裝說明 / 使用說明・操作說明 / 維護保養事項 / 常見故障及處理方法 / 附錄 / 聯繫我們 / 索引.
-- **Mandatory in the Chinese corpus**: product name and how-to-use. Most also carry institution name, release date, and table of contents. Care/maintenance and troubleshooting appeared only in the hardware manuals (a personal computer, a car).
-- **Lexis**: heavily noun-and-operation weighted — 項目, 系統, 選擇, 操作, 圖, 信息, 申請, 按鈕, 點擊, 數據, 編輯, 顯示, 登記, 用戶, 使用, 輸入, 文件.
-- **Practical consequence**: manuals are the clearest case where **move order and move inventory are product-type-dependent**, not language-dependent alone. Check what kind of manual it is before assuming a template.
+### 第 3 章　操作手冊 Instruction manuals（英文 PDF 頁 75–81，中文頁 81–87）
 
-### Text type 3 — Museum guides (Chinese corpus: 52 guides, ~278 characters average)
+**操作手冊常供查閱，不要求從頭讀到尾。** 使用者可能正在設定裝置、尋找特定功能，也可能只想知道出了問題應該看哪一節。英文組十本手冊都含警告、注意事項或安全提示，九本有目錄。少數沒有目錄的手冊可由設備的圖片和部位帶讀者找到相關文字。故障排除、產品支援、宣傳與權利聲明則各有不同分布。因此某一段即使同樣指向產品，其任務也可能分別是警告、操作、安撫買受人或交代權利。用廣告口吻重寫警告，或把產品介紹誤列成下一個操作步驟，都會改變手冊怎麼用。
 
-- **Mandatory moves**: 博物館名稱 / 開放時間 / 門票情況 / 預約參觀・聯繫電話 (預約參觀 strongly preferred) / 地址.
-- **Optional moves**: 所屬分類, 路線, 博物館介紹, 注 (tips, usually last), 入館要求.
-- **Chinese–English delta**: Chinese museum guides typically **omit** services, parking, and security/accessibility information — moves that English-language guides commonly treat as necessary. This is the sharpest add-on-translation case in the book: **an explicitly commissioned adaptation may need client-supplied facts. Ordinary translation retains the actual source and adds no invented facilities.**
-- **Lexis**: 博物館, 開放, 參觀, 時間, 預約, 免費, 地址, 閉館, 門票, 展覽, 歷史, 文化, 開館, 位於 — visiting information, institutional introduction, and solicited action.
+**英文對讀者說話，中文也能直接下指示。** 英文常以 *you*、*your* 建立與使用者的關係，具體的祈使動詞把讀者帶入操作。查見某個動詞非常常見，也要進一步看它實際用為祈使、名詞、搭配助動詞的動詞，還是其他形式。中文作法往往直接道出動作，有時用「請」或對讀者的敬稱表現使用者也是客戶。審讀時先找出誰按、誰選，以及文字描述的是機器自行處理還是使用者應做的事。兩種語言各有辦法禮貌地指示，無須以人稱詞出現次數判斷兩個版本的禮貌程度或是否漏了行動者。
 
-### Text type 4 — Patient education materials (Chinese corpus: 9 texts)
+**使用前提、目的和後果要分開。** 英文作業說明可用不定詞表達「為了完成某件事」，用條件子句表示只有在某情況下才需要某項設定。這些結構有時較長，卻是精確的操作資訊。將兩個部分拆成兩個獨立祈使句，讀者可能以為每次都得照做。再看規定語氣：手冊可能說設備能做什麼、使用者被允許做什麼、必須做什麼，或某項處理會引起什麼結果。讀者拿到成品時，應能分別指出要執行的動作、適用的狀況以及想達到的結果，這比讓所有句子等長更能體現可讀性。
 
-- **Moves**: title + body, the body carrying sub-moves — description of the disease or ailment / causes / 表現・症狀 / 治療方法 / 預防措施 / 注意事項.
-- **Frequency of sub-moves**: prevention tips is the most frequent, appearing in seven of nine texts; disease description in five; causes, symptoms and precautions in four each; treatment in only three. **Wording of headings is inconsistent, and some headings are phrased as questions rather than noun phrases.**
-- **Register**: field evidenced by 食物, 預防, 吃, 喝, 出血, 牙齦, 脂肪, 治療, 症狀, 注意, 患者, 飲食, 傳播, 人體, 病毒, 口腔, 孩子, 健康, 咀嚼, 疾病. Mode written-to-be-read, occasionally containing dialogue (one corpus text is a doctor interview). **Tenor is expert-to-nonexpert**, evidenced by the deliberate non-technicality of the terms. Function informative, encouraging action through imperatives.
-- **Micro**: declarative/indicative mood dominates; interrogative mood is a live option and one corpus text uses questions extensively. Reference is rare; personal pronouns appear only a handful of times across the whole corpus.
+**中文組的結構和樣本產品有關。** 十一本手冊裡有線上系統和軟體，也有個人電腦、汽車及行動電話服務。產品名稱與使用方式貫穿各本，機構、發布日期、目錄較常見。不是每本都談安裝、附錄、維護或故障排除，維護及故障排除只見於其中電腦和汽車的手冊。應先分辨手上的文件屬於哪一種產品、服務和作業。有的系統要說明登入、按鈕與介面位置，有的物品則涉及實體部件與保養。把一組語料的共通欄位視為任何產品都需要的新內容，無法反映這個樣本內部的差異。
 
-### Text type 5 — News reports (Chinese corpus: 13 reports, ~1,158 characters average)
+**對照步驟時要把版面上的參照一起讀。** 許多手冊的名詞和指示詞只有和相鄰畫面、編號、選單標籤或圖示一起讀才知道所指。重提按鈕名稱與重複整段操作不同，名稱出現在幾個地方可以幫助讀者找到同一物件。英文組的例外也提醒，讀者有時靠圖示而非目錄找到入口。若檢視的是純文字摘錄，能主張漏掉的是已見文字所指的關係，不能從圖示或圖說標記自行推算介面細節。當正文能獨立使用時，可讓步驟短而直接；需配圖時，則要讓譯文保有可辨認的指向。（本章英、中文 *Macro-textual features*、*Micro-textual features* 及手冊樣本分析）
 
-- **Moves**: 標題 / 署名 / 引入段 (lead) / 解釋說明段 (explanatory) / 附加信息. Headline, lead and explanatory paragraph appear in **all** texts; byline and additional information in almost all. Optional: 副標題 (deck) in seven, 結論 in ten.
-- **Register**: field varies widely by story (tourism, economy, agriculture, finance). Mode = written for readers wanting to learn quickly about recent events, so reports describe events **logically and concisely**; formal written style without the pauses and fillers of speech.
-- **Tenor — the critical observation**: the author is among a small number with first-hand information and the audience must rely on them. The audience may see only the tip of the iceberg, or the "truth" as the author presents it; **the audience's access to information is more limited than the author's.** Function is informative, but news reports also carry conative features, relying on emotion and selected facts to move the audience.
-- **Micro**: indicative mood preferred. The **pretence of objectivity** shows in the near-absence of 我 and 你 — six occurrences across five of thirteen reports. Reference is rare.
+### 第 4 章　博物館指南 Museum guides（英文 PDF 頁 119–126，中文頁 126–130）
 
-### Text type 6 — Business letters (Chinese corpus: 33 letters, ~320 characters average)
+**先辨認是供人計畫出門，還是供人到了館內查閱。** 同為博物館指南，讀者可能正考慮要不要前往，可能想查何時開門、怎麼抵達，也可能已在展間，要知道沿哪條路線參觀。英文組十二份指南均有參觀資訊，十份突出標示館名，另兩份只在行文中提到館名，因為使用者已經站在館內。這項差異會改變指示語的解讀：站在現場的人熟悉的「這裡」，在異地閱讀同一段文字的人未必能辨認。先看場館、展件和讀者的相對位置，才能決定哪裡可以承接現場，哪裡需要明確名稱。
 
-- **Mandatory moves**: 稱呼語 (opening salutation) / 正文 (body) / 結束語 (complimentary close) / 署名 (name) / 日期.
-- **Note on 署名**: the letter may be sent in the name of an individual *or* the company, so this move may carry a personal name or a company name, sometimes with the sender's position. Three realisations: signature, company seal, or both.
-- **Optional moves**: 信頭 (heading, with sender's name, postcode, phone, fax — rare, one letter), 事由 (subject heading, immediately after the salutation — six letters), 附件 (enclosures, at the end — three letters).
-- **The key cross-language finding**: **move *content* is generally the same as in English business letters, but move *order* often differs.** Also, "typist initials" — a move used in some English business letters — is rarely seen in Chinese.
-- **Lexis**: 公司, 合作, 項目, 雙方, 貴司, 進行, 我司, 有限公司, 工作, 人才, 我方, 希望, 市場, 服務, 合同, 貴方, 提供. Note the **honorific/humble pair 貴司／我司 and 貴方／我方** — a tenor-marking system with no direct English counterpart; it is normally absorbed into ordinary English politeness rather than reproduced.
-- **Register**: mode formal, concise, terminology-heavy, with emotional expression and colloquial style generally avoided. Tenor may be equal or unequal — both parties are commercial actors and may both be experts, though Party A / Party B asymmetries occur. Function primarily informative with occasional conative and phatic use.
+**說明展品、規定行為與邀請參與各有作用。** 英文組有的詳細介紹展覽和館藏，有的只列名稱或提供實用資訊。參觀規定可能涉及攝影、隨身物品、飲食或特定行動，讀者需要清楚知道規定管的是什麼。有些段落邀人參加活動、成為會員或到商店購物，使用第一、第二人稱拉近讀者與館方的距離。也有些只描寫展品值得一看，語氣雖有吸引力，並未直接請讀者做什麼。單讀譯文時，把介紹、規定和邀請分開看，較能察覺一條禁止事項何時被弱化成客氣建議，或一項客觀介紹何時被改得像廣告。
 
----
+**中文組的五項共通資訊，適合用來檢查查閱動線。** 五十二份指南都有館名、開閉館時間、票務、團體預約或聯絡方式，以及地址。預約與聯絡的標籤有別，但同樣可以是讀者要找的實用入口。至於館別、行車路線、場館介紹、參觀提醒或入館要求，有些樣本才具備。與英文組常見的設施、停車與無障礙資訊相比，這組材料較少以這些項目構成指南。讀者能否找到地址、開放時間、例外時段與預約聯絡方式，要由現有資料判斷。某項服務在別的指南中常見，不能證明眼前場館也提供該服務。
 
-### English-side comparison: check both corpora, not just the Chinese inventory
+**清單和敘述段的銜接不同。** 中文組常把門票、交通、地址等編成短項目，讀者憑標籤即可知道接下來讀到的是地點、時間還是電話號碼，連接詞和人稱代詞都可能很少。英文組在說明展覽、館藏和處所關係時，地點、時間及所屬關係的介系詞都相當重要。展覽名稱、作品、時代、流派和館名也可能緊鄰出現。若一個介系詞把原來的館藏機構變成展出地點，文字再平順也改了事實；若把展品和作者名誤認為並列兩件展品，則改變了名單的結構。所以要逐項辨認哪個名稱是人、哪個是作品或展覽活動，以及它們用什麼語法或編排連起來。
 
-**Locator:** the ENGLISH subsections of Chapters 2–7; Chinese analyses by Sanjun Sun. English analyses are credited in the volume to Jeffrey Killman and Leonardo Giannossa. The six genres are samples of particular domains and publication settings, not timeless national templates.
+**把讀者關係放回段中。** 一份指南裡的「我們」可以指館方，「您」則可以指參觀者。句子改成無人稱後，客觀說明仍可能成立，但邀請和歡迎的意味會減弱。相反地，地圖標籤或開館時間若每行都補上對讀者的直接稱呼，就妨礙快速查閱。可讀連續幾個項目的開頭，看看原本是館方在說話、表格在列資料，還是現場指示在引路。改詞時應保持這個差別。英文組直接宣傳與未直接宣傳的指南同時存在，正好說明同一個文類名稱不能替每個段落決定語氣。（本章英、中文 *Macro-textual features*、*Micro-textual features*）
 
-| Genre | English evidence | Translation decision and exception |
-|---|---|---|
-| Recipes, Ch. 2, pp. 18–19 | 25 recipes; title, servings, ingredients and preparation are described as core moves; the prose reports servings in 24/25 despite the initial mandatory label. Author, date and nutrition are optional. | Preserve quantities, sequence and yield when supplied. Do not infer portions from ingredient amounts or delete nutrition because the Chinese sample often lacks it. |
-| Manuals, Ch. 3, pp. 60–63 | Installation for experts, operating leaflets for mixed audiences, user manuals for lay readers; warnings in 10/10 English manuals, contents in 9/10. One image-organized manual supplies access through labeled images. | Match product, user and task, preserve warning force and steps. A long manual is often consulted nonlinearly; each instruction must keep its referent clear. A table of contents is not an unconditional requirement. |
-| Museum guides, Ch. 4, pp. 106–107 | 12 guides; visiting information in all, mission explicit in five; some guides assume the reader is already onsite. Parking appears in certain cases. | Distinguish an onsite guide from a pre-visit webpage. No generic expectation establishes the actual institution's hours, access, services or parking. |
-| Patient education, Ch. 5, pp. 141–144 | 12 brochures; informative title in all, symptoms/consequences and treatment/remedies in 11, causes/risk factors in six. | Preserve the actual advice and uncertainty. Plain wording must remain actionable and understandable; do not supplement missing treatment sections with medical advice. |
-| News, Ch. 6, pp. 183–186 | 10 articles; the lead foregrounds essential information, with decreasing importance afterward; a quote can perform explanatory work. Headline omission of articles/auxiliaries is common. | Preserve attribution, allegation versus established claim, and the relation between caption and article. Do not export headline grammar into the body or rearrange supplied paragraphs without adaptation instructions. |
-| Business letters, Ch. 7, pp. 220–221 | 33 letters; sender/receiver addresses, greeting, purpose, elaboration, soliciting action, closing and signature form the stated pattern. Three thank-you letters omit soliciting action. | Identify the speech act before the template. A thank-you letter need not become a request; a source without addresses does not authorize inventing them. |
+### 第 5 章　病人衛教資料 Patient education materials（英文 PDF 頁 156–164，中文頁 164–168）
 
-**Understandability versus actionability (Chapter 5 introduction):** the book discusses PEMAT as attention to comprehension (organization, layout, vocabulary and visuals) and ability to act (manageable steps, tools and concrete directions). Use this distinction internally to avoid a fluent but unusable instruction. It is not a claimed current clinical standard or a reason to expand this skill into patient counseling.
+**區分讀者要理解的事、可採取的措施，以及確實被要求做的事。** 衛教單張可以解釋情況、說明成因和症狀、提醒風險、鼓勵某種行為。英文組十二份資料都有具資訊性的標題，其中有些同時呼籲讀者採取行動。正文裡，描述疾病、列出風險因子、辨認症狀、提出處理或預防辦法，各有不同任務。若把整份資料當成一連串醫囑，容易把本來只是介紹的一種可能情況譯成對讀者的指示。若全改成客觀陳述，又可能使原來劃清界線的警告失去效力。同一個文類裡兩種方向都會出錯，須分段判斷。
 
-### Appendix A — assessment, kept subordinate to fidelity
+**機率用語不只是禮貌。** 英文面向一般讀者，*you* 和 *your* 常讓讀者看出這項資訊與自身的關係。搭配的 *can*、*may*、*should*、*must*，有時說明能做什麼，有時交代可能的情況，有時表達建議或必要性。尤其要辨別哪個詞限定的是風險本身，哪個限定讀者的行為。把「可能有風險」寫成「有這種疾病」，把「能夠降低風險」寫成「能夠預防」，即使語氣更直接，也已改變了原句承諾的程度。比較 *at risk*、*risk factors* 及表達增減風險的搭配，可先釐清誰面臨風險、何物使風險改變，再選目的語說法，而不必逐一照搬英文介系詞。
 
-The volume includes a sample grading rubric. Its classroom scoring is not this skill's output format. An internal review can distinguish genre/function, register, cohesion and local accuracy; no quality score or explanatory report is appended to a translation. The full rubric is not reproduced or presented as an independently validated benchmark.
+**短句可以清楚，完整的條件也可以很長。** 英文小冊子多半希望一般讀者一讀就懂，樣本卻也有許多帶 *if* 的句子。有些以「即使沒有某種徵象」引出「仍可能面臨某種風險」的判斷。刪去讓步，讀者便可能把「沒有徵象」誤解為足以排除風險。把從屬成分另起一句時，應能在新句上看出讓步還管著哪一件事；若拆不清，保留完整的句子更容易跟讀。一項對一般讀者友善的寫法，要保住他判斷「何時這句話和我有關」所需的條件。把字數訂為上限不能回答這個問題。
 
-## Worked Example (study depth)
+**中文組的預防事項和正文說明不必採同一句形。** 九份衛教材料都有標題和正文，正文可分多種小段，七份含預防建議，其餘疾病說明、成因、症狀、治療與警告分布各異。段落名可能是問題，也可能只是標籤。一份材料採訪醫師，問答構成它說明事情的方式，因此不能從「多數句子是直述句」推論問句都應改平。預防段落常把各項動作分列，以動詞起句。敘述病情或關係時，簡單句、並列和複句均有。辨認讀者此刻在找做法還是在理解原因，才看得出相鄰句子用相同節奏是否合適。
 
-**Source-grounded reconstruction: the English business-letter corpus, Chapter 7, pp. 220–221.** Start from the apparent rule that a business letter solicits action. The actual analysis includes three thank-you letters without that move. First identify the letter's act (thanking rather than requesting); then recognize that the absence serves its purpose. Translate the gratitude and closing naturally, preserving the supplied structure, without inserting a request merely to complete a template.
+**連續指涉要讓讀者認得出對象。** 面向一般讀者，關鍵術語若在第一處有說明，後面重提時既可幫助銜接，也比每次改用近義詞更能維持所指。中文有時可依語境省去主、受詞，用清單和重複的語詞清楚串起預防步驟。若另一句已換成不同對象或不同的適用人群，繼續省略可能使讀者把前句的限制套過來。遇到 *because*、*if* 和時間順序，也須看前後到底是成因、條件、提醒還是先後。語料可以說明怎樣使衛教資訊容易閱讀，所引舊單張中的個別指示只具有文本例證的地位。（本章英、中文 *Micro-textual features*）
 
-This example changes the decision: genre analysis must be corrected by the particular text and the corpus's exceptions. It is a reconstruction of the book's reported comparison, not a new client corpus collected for this repository.
+### 第 6 章　新聞報導 News reports（英文 PDF 頁 198–205，中文頁 205–209）
 
----
+**先分開標題、導言與文章末段。** 英文組為五家美國報紙的十篇報導。十篇都有標題，多數標題為節省篇幅而省去可推知的冠詞、助動詞或其他文法成分。導言的責任卻是讓讀者掌握事件要點。九篇導言以一個較長、資訊密集的完整句子摘要報導，再由後文補入解釋與細節。遇到長導言，可看誰、何事、何時、何地以及必要的歸屬是否一讀可辨，查相鄰短句能否完整交代相同要聞。把標題的電報式語法搬進導言，或把導言拆到讀者只看開頭便不知道發生什麼事，都改變了這個位置的任務。
+
+**同一位置可能是圖說，也可能是事件摘要。** 英文樣本都配有圖片或影片，配文並非全在描述觀者眼前看見的事。有些用一兩句話摘要要聞，有些才專門指出畫面中是誰、在做什麼。也有圖像本身帶文字、沒有另加配文的例子。閱讀時先分清它使讀者認識的是照片內容，還是與該照片相關的新聞事件。翻譯若把所有配文都改成「圖中可見」，原本的消息歸屬、日期或事件關係可能被誤當作圖像直接證實的事。這個差異也決定連續內容看似重複時，何處仍承擔獨立任務。
+
+**保留消息出處和發言層次。** 引語可以補充導言尚未解說的細節，也可能在結尾製造出乎意料或耐人尋味的收束。英文新聞常用過去式報導已發生之事，*said* 等引述詞會出現在不同句法位置。審讀時要追清楚整個從屬內容是消息來源的說法，還是哪一部分是記者敘述的背景。同一個 *that* 可能引介所說內容、引導關係子句，或作指示用；僅因譯文中出現好幾層「說」就把歸屬刪去，容易把報導中的主張變成新聞機構直接確認的事。反過來，若數句確實來自同一人，目的語能以明確的方式延續歸屬，也無須逐字複製原文的詞序。
+
+**背景和收尾各有比重。** 英文組多把最重要的資訊放前面，之後補入質問與解釋，有時由引言直接代替一般說明段。其他背景即使可以由報刊編輯因版面縮減，對正在翻譯既有報導的人仍是供讀者理解脈絡的原有內容。末段有的總結，有的用引語或令人意外的細節收束，不能一律改寫為社論式結論。可比較讀者讀完後最後聽到的是當事人的聲音、記者的概括，還是記事留下的反差。只以「收尾更有力」為理由改變說話者，會從語氣風格一路改到新聞責任。
+
+**中文樣本的媒體與地區必須一併辨認。** 中文組為十三家中國大陸國有全國性報紙各一篇。標題、導言和解釋段見於所有樣本，署名及補充資訊見於幾乎全部，副標和結語則有變化。整體以陳述事件為主，第一、第二人稱較少。新聞又能引述直接說話的人，不能拿報導者較少自稱的觀察去抹掉引文中的「我」。同樣，這組材料能幫助辨認報導的文類位置，卻不足以替所有華語地區的報章訂用詞，也無法代表所有社論、特寫或訪談。在以台灣讀者為對象的譯文裡，借用這組樣本所揭示的篇章分工，和據此選定特定地區的新聞套語，是證據要求不同的兩個決定。（本章英、中文 *Macro-textual features*、*Micro-textual features*）
+
+### 第 7 章　商務信函 Business letters（英文 PDF 頁 233–239，中文頁 239–244）
+
+**看到信件先辨別來意。** 來信可能告知商品或帳戶狀況、促銷、請求資訊、回答詢問、致謝，或延續既有的商務往來。這些目的不完全相同，卻都可用正式稱呼、正文、結語和署名。單憑格式不能判斷讀者是否被要求採取下一步。若將語氣籠統改成最禮貌的英文或最隆重的中文，可能使一項實際須處理的要求變得像可有可無，也可能把單純的通知變成催促。看完全文後，讀者應能說出這封信是誰寫給誰、在告知或回應哪件事，以及是否要求回覆或行動。
+
+**比較兩組結構時保留發信者身分。** 英文組有三十三封，常見寄件與收件資料、開頭稱呼、寫信目的、主題詳述、請對方採取行動、結語及簽署。主旨行、補充細節、末段結論及附件資訊有例可見，並非每封都有。中文組也是三十三封，五個共通部分是稱呼、正文、結束語、署名和日期。有的以個人名義，有的以機構名義，署名也可能用簽署、公司印章或兩者合一。相似的「署名」標籤，實質上可以代表不同的發言者。保留這一差異，比把兩語的下一欄排成同樣格式更關乎原意。
+
+**辨明「我們」指向哪一方。** 英文常用第一人稱複數指寫信的機構，用第二人稱指收信者，中文商函則可見「我方」「貴方」「我司」及對個人的敬稱。譯詞要隨信內雙方身分而定。由公司人員代表公司致函另一機構，和個人向公司陳述自己的事，即使都用第一人稱，指涉層次也有差別。若上段是雙方討論的共同行動，下一段才分清兩方各自的責任，就不能一概把所有字譯成含糊的「我們」。如果引入附件、帳戶或兩個產品，同一指示詞也可能承接不同項目，應把先行詞連回實際所指。
+
+**正式程度來自關係和任務。** 書信在向客戶說明權益或向合作對象索取資料時，可以讓收件人感到作者直接對自己說話。這份親近仍能與正式、簡潔的業務說明並存。中文組正文多用直述，提出請求時可用不同的招呼和禮貌形式。英語複句中 *and*、*or*、*if* 也分別可能接合事項、列出選項或說明條件。要從哪件事已經發生、哪件事預期將發生以及是否要收信人選擇去審讀，不能單把每個帶 *will* 的句子都提成承諾，或把每個帶請求的句子都壓成命令。某一方、某一帳戶或特定服務名稱在商函中重現，有助於排除誤會；為求變化改用較廣的統稱之前，先問讀者能否判定它是不是同一項。
+
+**取樣對象不同會影響可比性。** 英文組相當多信件由公司向客戶說明帳戶、保險、方案或續約等事；中文組以機構間往來居多，也含政府機構及大學往來。兩組有些差異可能和公司對消費者、公司對公司等不同關係有關。因此比較稱謂或語氣時，除了比語言，還要比寫信者和收件人的位置。給客戶推介新服務的英語用法，可以說明這種商函如何招攬回應，卻不足以證明同樣的措辭適合機構間單純致謝的信。特別要檢查禮貌語之後是否接一項事實、請求或選擇，因為讀者將據此判斷自己應該做什麼。（本章英、中文 *Macro-textual features*、*Micro-textual features*）
+
+### 附錄　如何取得足以支持修訂的同文類證據
+
+**把比較問題寫具體，再決定取哪些文本。** 專門語料能回答的問題由選材規則決定。若要判斷美國某類公共資訊的常用寫法，語言相同還不夠，專業領域、文類、對象、地區、年代和使用方式也要相近。若問題在於段落功能或先後次序，就應比較完整文件；只擷取幾個漂亮的片語，看不出它們是否專屬標題、引言或結語。若問題只是某個動詞和名詞是否自然搭配，則可從同領域的語境索引開始，回到原篇確認它們一起出現的具體功能。否則以公司名稱相同、字面主題相同為理由，一樣可能把行銷文案當成操作指示的範本。（附錄 B，*Specialized corpus selection criteria*，PDF 頁 274–276）
+
+**原生、完整、多來源各自處理一種偏差。** 若要辨認目的語原有的寫法，優先選原本即以該語寫成、曾在實際場合使用的文本。教學者為凸顯某個語法而特製的材料，可能刻意增加或簡化某種形式。只選同一人的多篇文章，則會把作者偏好誤作整個專業社群的慣例。書中以規模適中的專門語料作分析，附錄列出可管理的取樣目標，各章的實際篇數和篇幅仍因文類而異。判斷一組材料能說明什麼，要看抽樣是否與待解問題相符；大型一般語料的總量並不能補回用途和讀者的不相似。（附錄 B，PDF 頁 274–276）
+
+**看分布，也看索引行裡的句法。** 一個詞出現很多次，可能集中在少數長篇樣本，也可能幾乎每篇都用。前者或許反映一種產品或一家機構偏好的說法，後者較能作為這組文類的候選特徵。取出前後文還可以區分同形詞的不同功能：手冊裡同一英文字有時是動作，有時是名詞；新聞裡引述內容的詞與修飾某個名詞的關係詞，不能因拼法相同算成同一種句式。單純看頻次，最多能指出哪裡值得細讀，不能證明眼前的低頻寫法有錯。（第 3 章英文 *Micro-textual features*；第 6 章英文 *Micro-textual features*；附錄 B，PDF 頁 75–77、198–200、274–277）
+
+**看出材料的可靠程度，也看出能回答的範圍。** 可由具名作者、機構、專業背景、日期、資料依據和是否能交叉核實，判斷它是否值得納入。專家用來對同行行文的語氣可以非常可信，但若當前讀者是初次接觸設備的人，仍不足以作為選詞唯一標準。反過來，能可靠反映某種地區用法的資料，未必能用來證實另一地區的機構現況。對目標語版本作定稿判斷時，應能說明取用的是它在此情境的語言表現、文類功能還是題材資訊，並確知選來的資料有資格回答這個問題。（附錄 A *Sample grading rubric*；附錄 B *How to find reliable sources on the web*，PDF 頁 274–277）
+
+以食譜為例，附錄 B 示範如何找英國當地的寫法。只限定搜尋語言為英文，仍會收到多個地區的食譜；另選地區，才把比較對象縮到英國。這組材料能佐證英式食譜中的稱呼或搭配。定稿若面向美國讀者，遇到地區有別的原料名或器具名，還要核對美國食譜實際使用的詞。（附錄 B，PDF 頁 278–279）
+
+## Worked Example
+
+英文商務信函的三十三個樣本展示了結構慣例與寫信目的如何相互制約。先按讀者的閱讀次序分出雙方地址、開頭稱呼、來意、主題詳述、請求行動、結語與簽署。這個順序能讓收件人認出誰在說話，又能將說明與下一步行動分開。如果只拿這張表逐格核對，遇到缺少請求的信，很容易以為正文還沒有做完它的工作。
+
+回到原來的樣本，可見三封信都沒有徵求行動，原因正是它們用來感謝對方。這不是缺少西式結尾，也不是寫信人忘了交代下一個步驟。讀者已從稱呼、來意、正文和結語得到這封信要傳遞的訊息，也完成了維繫商務關係的接觸。若在感謝之後再加一句等候確認、請求回覆或安排後續事項，就會憑空賦予收件人一項新的任務。因此保留致謝語氣並正常結束，反而更能符合這三封信的文類功能。另一封確實請對方採取行動的信，則要保留那個請求及其所指，不宜因兩者都有相同的稱呼、禮貌語與落款，就把結尾譯成同一種套句。（第 7 章英文 *Macro-textual features*，PDF 頁 233–234。）
 
 ## Decision Rules & Judgment
 
-- **Use authentic comparable texts to test a genre hypothesis when research is needed.** They guide wording and structure within the requested remit; their move inventory cannot override source fidelity.
-- **Move content matching does not imply move order matching.** Check the order separately.
-- **Never invent facts to fill a move.** In ordinary translation, preserve the supplied content without unsolicited gap commentary; seek client facts only within an explicit adaptation task.
-- **About ten full texts and 10,000 words** are the book's manageable starting guidelines, not a universal adequacy threshold. Match locale, purpose, time period and authorship; inspect exceptions before generalizing.
-- **Never build a corpus from pedagogical or simplified material** — its language is artificial by construction.
-- **Use full texts, not excerpts**, or you will miss the features that define the type.
-- **Check every dictionary sense against the context before using it.** Failure to do so is a documented novice marker.
-- **Diagnose repetition and substitution first when crossing languages** — they are where tolerance differs most and where translationese shows first.
-- **Where the target lacks a specific term, try hypernym + adjective** before resorting to a gloss.
-- **Check referents before replacing repetition or restoring ellipsis.** The book's Chinese samples often use repetition and zero elements; English frequently uses reference chains. Neither tendency overrides clear party names, technical terms or literary repetition.
-- **Identify the dominant function, then check that the expected language type is actually present** — referential density for informative, emotive/poetic for expressive, conative/phatic for operative. A mismatch means you have translated the content and lost the purpose.
-- **Distinguish unnecessary calquing from purposeful source structure.** A repeated clause may be anaphora, a stable term may identify a component, and a long legal sentence may preserve scope.
+- 若某句「過於直接」，先問它在材料中是指示、邀請、警告或要求回覆。食譜和手冊裡直接起於動作，可能最適合讀者的使用方式。商函或指南中同樣直接的句子，則可能改變原有禮貌距離或增加行動要求。應以可辨認的文類位置和收發雙方關係決定。（第 1–4、7 章）
+- 若譯文有多個短句，先看是否由編號、欄名、相同對象或下一句的動詞承接。移除重複前，確定讀者仍能知道其所指；添加連接詞前，確定它所宣告的因果、讓步或條件確實存在。清單的可讀性與段落論證的可讀性有不同的憑據。（第 1–5 章）
+- 若句子中同時出現術語、情態和行動者，分別檢查讀者理解概念所需的程度、命題有多確定、以及誰應採取何種行動。確有其詞而對象不明，或搭配流暢而把「可能」改成「應當」，都不能算完成了原有交際任務。（第 1、3、5、7 章）
+- 若對照資料與手上的欄位或段落不一樣，先檢查文本種類、樣本組成、讀者所在地和該區塊的具體用途。單一反例足以提醒某項格式並非無例外，一組高頻用法則只說明相應樣本的分布。要改眼前譯文，還須能指出它和這個樣本究竟在哪項條件可比。（第 2–7 章；附錄 B）
 
 ## Key Takeaways
 
-1. The text — not the word, phrase or sentence — is the unit of translation, and translationese is the measurable signature of forgetting it.
-2. The equivalent-code assumption is the root error: no dictionary is large enough to make translation an exchange.
-3. Genre conventions are **empirical**. A carefully selected corpus tests intuitions; its size, locality and counterexamples limit the conclusion.
-4. Register = field + mode + tenor; rhetorical moves = the genre's structural slots, mandatory or optional, and reorderable across languages.
-5. Chinese cohesion runs on ellipsis and lexical repetition; English runs on reference chains, articles and substitution. Re-weave, never transplant.
-6. Enter the protocols of *this* text — the laws specific to it — rather than applying the general laws of the language.
+1. 先辨認段落的交際任務，才判斷一個稱呼、問句、祈使句或重複的詞是否合宜。（第 1–7 章）
+2. 單句各自通順，仍可能把參與者、從屬關係或訊息出處接錯。沿著關鍵詞與指涉查回它先前出現的位置。（第 1、3、6、7 章）
+3. 清單、畫面、位置與段落順序都可能協助讀者理解。使用者在現場閱讀或從外地預讀，手上能利用的線索也不同。（第 2–4、6 章）
+4. 可比語料用來揭示多種可行的寫法及其條件。某個步驟很常見、某個標題常有固定形式，都要再問它是否符合手上這一篇的用途和實際內容。（第 2–7 章；附錄 B）

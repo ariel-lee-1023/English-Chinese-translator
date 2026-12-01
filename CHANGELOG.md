@@ -17,6 +17,12 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Changed — 2026-12-01
+
+- Made drafting, bilingual revision, target-only editing and source-checked sign-off explicit for both directions. Added local diagnostics, revision choices and delivery checks.
+- Reworked the four existing references against the supplied Markdown versions. Added references for 余光中, Williams and Bizup (12th edition, Lessons 3–6 and 9–10), and Orwell.
+- Added source-located examples and counterexamples, a seven-file source manifest and comparative editing trials.
+
 ### Added — 2026-10-30
 - Expanded Pellatt & Liu coverage of technical consistency, legal clause scope, and the previously omitted business chapter: obligations, party identity, deadlines and forensic revision.
 - Added English-side genre comparisons and exceptions to the Baer & Mellinger reference, including thank-you letters without an action request and image-organized manuals.

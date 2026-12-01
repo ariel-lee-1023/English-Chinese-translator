@@ -1,179 +1,164 @@
-# Thinking Chinese Translation: A Course in Translation Method, Chinese to English — Valerie Pellatt & Eric T. Liu (Routledge, 2010)
+# Thinking Chinese Translation: A Course in Translation Method, Chinese to English — Valerie Pellatt、Eric T. Liu
 
-**Format**: md | **Sections**: 14 (plus introduction/postscript/glossary/appendix) | **Depth**: study | **Direction**: C→E
+**Format**: md | **Sections**: 14 | **Depth**: study | **Direction**: 中譯英
+
+**Source**: Routledge，2010 年初版。下列頁碼對應本次所附 Markdown 內的 PDF 頁碼。實例有不同來歷，包括教材示範譯、機關譯本、已出版的文學譯本和練習中的回譯，分別在用到時標明。
 
 ## Mental Model (read first)
 
-Translation begins before reading, in the knowledge you bring. Reading is not linear decoding but an interactive, back-and-forth construction of meaning in which the marks on the page (bottom-up) and your accumulated memory and world knowledge (top-down) continuously correct each other. The whole method reduces to one move: decode the source's **formal schema** down to its minutest particles, use it to trigger a **content schema**, then re-house that content inside a **new formal schema** native to the target language. Everything else in the book is that move applied to harder and harder genres.
+遇到一句中文沒有寫出主詞，先問這個空缺對讀者有什麼作用。它可能只是前一句說過，不必再說，也可能使兩種讀法一直並存。原文的標點、段落、標題、句法和版面構成形式基模（formal schema），讀者用它們調動背景知識，形成對人、事和語氣的理解，也就是內容基模（content schema）。兩者要來回核對。憑經驗讀得順的意思，仍可能和那個不起眼的頓號相牴觸。（第 1 章，PDF 頁 25–32。）
 
----
+英譯須讓另一群讀者在另一種句法裡認出原來的行動、先後和觀點。限制取決於文章要讀者做什麼。讀規格的人需要辨認同一零件，讀規定的人需要知道誰有權行動，讀小說的人有時應該和角色一樣晚一點才知道事情的真相。這三種情形會導向不同的主詞、不同程度的明說，也容許不同的重複。（第 1、4、7、12 章，PDF 頁 30–31、79–81、116–122、197–203。）
 
 ## Frameworks & Structure
 
-### Ch. 1 — Translation as a process
+### 1　理解原文時，哪些推論可以寫進譯文
 
-- **Core idea**: Reading begins, and *only* begins, with decoding words. Meaning is built by working backwards and forwards, confirming and correcting.
-- **Schema** (after Bartlett 1932): all formal and informal learning — factual, abstract, emotional, including physical sensation — that we bring to reading. Reduplicative and reproductive, but different every time we invoke it.
-- **Formal schema**: the physical print framework — syntactic, semantic, lexical and orthographic clues plus layout and structure.
-- **Content schema**: understanding of the *informational and implicational* content triggered by decoding the formal schema.
-- **The bilingual difference**: the reader-translator's schema is bi-cultural and bilingual, making the same process more complex than monolingual reading.
-- **Anti-pattern — schema override**: schemata that let a reader comprehend an author's purpose can equally make them read the text in a way the author never intended. Speed pressure (translation memory, commercial deadlines) worsens this. Verify comprehension *before* translating.
-- **Fidelity gradient**: at the scientific/technical end the translator cannot deviate from the information conveyed; at the literary end there is great scope for creative writing. Locate the text on this continuum first.
+文本呈現的資訊有多有少。兩個句子之間有時少了一步，但已說出的內容足以確定那一步，這叫橋接推論（bridging inference）。另一類推論來自讀者對可能情況的推想（elaborative inference）。推想可以幫人讀小說、猜下一步，卻未必是說話者已經說出口的事。校對時，尤其要看譯文新出現的原因、意圖或對人的評價，是靠哪一種推論才成立。若尚有另一個合乎上下文的解釋，寫得過於肯定就改變了原作留給讀者的工作。（第 1 章〈Implication and inference〉，PDF 頁 30–32。）
 
-### Ch. 2 — Formal schema: titles, sentences, punctuation, paragraphs
+時間也要從全篇取得。中文可以用完成、持續或曾經發生等標記，也可以只交代一個日期，由後面的敘述沿用。英文動詞一選時式，就會表明狀態是現在成立、過去成立，還是從過去一直延續到現在。單看一個「了」不足以在這些讀法之間作決定。先找說話的一刻、所談事件的時間以及是否另有較早的背景事件。英文若把原文只是回顧的狀態寫成仍然成立，或把一直持續的狀態寫成早已結束，句子雖然合乎文法，時間關係已經改了。（第 1 章，PDF 頁 31；第 8、9、12 章，PDF 頁 140、160–162、197–198。）
 
-- **Core idea**: The "minutest particles" carry crucial information. Mine punctuation for sense *before* restructuring.
-- **Titles**: the title tells you what the text is "about" — optimistically. In literature and journalism the title may only become legible after the whole work. **The colon means "what I am actually going to write about is…"** Even an opaque title is a clue to the writer's attitude.
-- **The zero-pronoun trap** (the book's foundational worked example): a Chinese sentence about being attacked reports hitting and stabbing with no overt object. Read the intervening comma as a *list* comma and the reader gets a victim; read it as a clause-linking comma and the second zero object attaches to the gang, producing a retaliation. Same sentence, opposite testimony. This is why bottom-up reading of the smallest parts must interact with top-down common sense.
-- **Punctuation inventory (each with a distinct English consequence):**
-  - **逗號 dou hao (clause comma)** — looks like its English counterpart, behaves differently. Marks off 短句 that may act as English clauses *or* full sentences; links coordinate or cause-and-effect units. Often means "new idea coming next" → frequently a **full stop** in English.
-  - **頓號 dun hao (sequence comma)** — uniquely Chinese, counts off items in a list or sequence, including a sequence of two, whether noun phrases or verb phrases. English may render the same list as verb phrases *or* noun phrases; choose one and keep it parallel.
-  - **冒號 mao hao (colon)** — signals a large pause and an incoming explanation or expansion, but carries less connective weight than an English colon and does not imply cause or result. Often not rendered at all, being fully absorbed into the verb *to be*.
-  - **間隔號 jiange hao (separation dot)** — separates a number from its point, foreign personal names, date components. Keep it, but on the line in English rather than raised.
-- **Sentence structures**: English convention is subject + predicate carrying grammatical structure, with theme (old, given) and rheme (new) carrying information structure. Chinese sentences often lack subjects; the common pattern is **topic-comment**, and crucially the verb in the comment need not relate to the topic. Syntactic and discoursal patterning overlap far more in Chinese than in English.
-- **Micro-level word order**: connectives sit differently — 「……的時候」closes the clause it governs where English *when* opens it. These very small words force restructuring at clause and sentence level.
-- **End-weight**: English saves the new, exciting or shocking for the end of the sentence — the daily equivalent of dramatic suspense. But in narration Chinese writers often unfold with end-weight too, so **no restructuring is needed**. Check before you move anything.
-- **Parataxis vs hypotaxis**: the metaphors in the literature — towering trees, bamboo sticks, bunches of grapes, building blocks, chains. **It is *not* simply true that long English sentences must become short Chinese ones or vice versa.** Thoughts that followed the same pathway in both brains should follow the same syntactic pathway on the page.
-- **Paragraphs and space**: ask what the writer intended by the division, what the line-spaces signal, whether Chinese boxes and bubbles are English boxes and bubbles. Spacing in advertising, poetry and title pages carries visual effect that may transpose directly or may need modifying to make sense.
-- **Text structure conventions**: languages may progress general→specific or specific→general, roundabout or direct. Sometimes a Chinese sentence or paragraph must be **re-sited** in the English — though whether that reflects the language or the individual writer is a moot point.
+字面也會留下關於敘述距離的線索。同一段裡，敘述者可能反覆省去中心人物，卻用完整名詞重新引入較不突出的對象。不能數一數人名出現幾次，就決定哪一位是主角。讀者熟悉哪種地域用語、政治用語或社會經驗，都可能左右選詞；書中討論的中文也來自不同地區。詞典列出數個可用義項時，須回到說話者、聽者和場合，看該詞在這一群人之間是正式、親密、粗俗還是中性。把幾位讀者各自的判讀放回句子比較，有助找出分歧來自證據還是個人經驗。（第 1 章，PDF 頁 28–34。）
 
-### Ch. 3 — Growing the schema from small beginnings
+### 2　標題、標點與話題怎樣支配英語句形
 
-- **Core idea**: The shortest texts are not the easiest. A birth, marriage or graduation certificate has status and impact in law; there is little to read between the lines, but the formal schema demands a **formal and solemn** translation.
-- **Anti-pattern — solemnity as verbosity**: inexperienced translators equate formality with long words and complex sentences. What is actually required is **concision and precision**.
-- Formulaic texts, texts without sentences (menus, accounts, lists) are handled by convention, not by construction. Knowing conventions is a core part of the translator's education.
+**標題先定閱讀方式。** 新聞標題可用極少文字交代地點、事件與醒目後果，後面的報導會補上參與者、時間和背景。若只照標題的字面翻，很容易誤選那個最吸引目光、卻不代表報導重點的詞。另一類標題借問句形式宣告下文要解釋的問題；有無問號，可能顯示它是開放的提問，還是給一篇評論定題。文學標題又可以靠短、空白和兩個詞之間未說出的關係引起期待。張愛玲〈色，戒〉的英題保有兩個簡短而並置的詞，沒有替讀者解釋該「戒」什麼。若加上一個受詞或寫成完整命題，標題所許諾的閱讀經驗就不同了。（第 2 章〈Headings and titles〉，PDF 頁 37–41。）
 
-### Ch. 4 — Technical and scientific translation: comprehend the process
+**話題與主詞分開辨。** 中文可先提出談論對象，再說一件與它相關的事；後半動詞不一定由前面的話題執行。英文若逐字把話題放進主詞位置，可能讓抽象的文化、時節或事物親自去做一件它不能做的事。茶文化的段落從飲茶發展為精神活動，接著談道教理想和傳統的形成。改寫成英文時可以拆句，也可以保留原來的大致順序，但新句開頭的 *it* 得能接回正確對象。若為了保住中文的句尾才補上好幾層連接，回頭看看是哪個動作或過程應該成為英文主詞。（第 2 章例 2.4，PDF 頁 42–43。）
 
-**Locator:** Chapter 4, especially “Formal schema in technical and scientific translation” and “Content schema: understanding the processes,” pp. 52–59.
+**說同一件事，也可能拉開不同的距離。** 冬季食補的文句談的是生活習慣。把它寫成隆重、正式而名詞化的英文，會讓面向一般讀者的養生建議聽起來像介紹儀式。若英文不定冠詞已讓人讀出「習慣中的一種」，不必再逐字加上 *one of*。但當作者真的在幾種選項中點出一種，省掉選擇關係就會少了資訊。判斷最後該強調「吃得好」、「保持健康」，或把「很重要」留在句末，要讀上下文怎麼鋪陳。英語常有句末焦點，中文敘事也可以先鋪背景、最後揭題；兩邊重點已落在同一處時，原來的進展就能沿用。（第 2 章例 2.5–2.8，PDF 頁 43–45。）
 
-- **Skopos** means the purpose and use of the translation, including its audience. It directs the research needed to build a content schema; it does not supply missing technical facts.
-- **Teague's research sequence**, discussed by the authors: orient to the topic → begin a draft → collect specialist sources → refine those sources and terminology → pause for focused research → evaluate the translation → consolidate the references and terms. This is iterative comprehension, not dictionary substitution. Notes and research remain internal in this skill's translation-only task.
-- **Process model before labels:** understand positioning, shape, relative size, operations and causal sequence well enough to detect nonsense. Grammatical polish cannot repair a misunderstood process.
-- **Consistency exception to stylistic variation:** once the correct technical term is established, repeat it. The chapter explicitly rejects variety that causes component or process confusion. Patents/specifications use both active and passive constructions; instructions rely on imperative and modal force.
-- **Numbers are semantic content:** check the Chinese four-place grouping against English three-place grouping, dimensions, units and prefixes. American-English style changes presentation, not a measurement's value. Do not silently convert currency, tolerances or precision.
+**頓號、逗號、冒號各自連接什麼。** 頓號可連名詞，也可列舉同一主體的幾個動作；兩項也能列舉。英譯可以選並列的動詞片語，或選一系列名詞片語，兩種寫法對主詞和重點各有安排。茶的例子中，以茶為主詞可連說它有什麼作用，以人為主詞則可說人怎麼看茶。並列關係若沒有保住，讀者會把其中一項當成解釋前一項的附帶評語。逗號可能切開完整的意思，也可能只是把話接下去；英語句點、從屬連接或繼續並列都有可能。冒號能引出列舉、說明或展開，卻不能單憑它斷定前後有因果。有時英文動詞已把兩半句連好，再放冒號反而破壞句法。（第 2 章〈Punctuation〉例 2.10–2.12，PDF 頁 46–49。）
 
-### Chs. 5–6 — Medical reporting versus public persuasion; TCM concepts
+**引號、句點與段落也會帶立場。** 引號可以標示直接引語、大家熟悉的說法，或作者刻意保持距離的用詞。在英文中，特意把一個常用表達加上引號，有時會讓人聽出懷疑甚至反諷。先辨原句是在轉引、提醒讀者留意詞本身，還是在質疑。句點也不總是把關係切斷，後句有時正是前句的釋義。文學中的刻意不分段、網頁上的短段、廣告留白，作用各異；英文理順語句時，還要看留白是否原本就代表停頓、分項或視覺區隔。句子的獨立與否和印在紙上的位置都可能是意義的一部分。（第 1、2 章，PDF 頁 27–29、48–51；第 9 章，PDF 頁 165–166。）
 
-**Locator:** Chapter 5, pp. 63–71; Chapter 6, pp. 72–77.
+### 3　資料短少時，欄位關係和受文者比單字更重要
 
-- Public-health information addresses nonexperts and may aim to change behavior; patient notes transfer clinical information between professionals. A suitable note form, abbreviations, table structure and reference values may be more faithful than polished narrative sentences.
-- The exercises distinguish examination notes, blood tests, graphical analysis and handwritten reports. An unreadable value is not a license to guess; recognize genuine illegibility. Preserve confidentiality when choosing a means of clarification.
-- **TCM:** translating between traditions requires understanding their conceptual systems; a familiar Western medical label is not automatically a counterpart for a TCM concept. Retain conceptual identity, distinguish literal organ names from theoretical usage, and use consistent context-appropriate terminology.
-- These are translation distinctions, not current diagnostic or treatment guidance. Do not add recommendations to the translated document.
+證明文件的字少、背景也少，日期、姓名、身分類別往往得靠它在表上哪一格才能認清。出生、結婚、學歷證明各有固定搭配，其正式性來自用字精確、欄位與身分對應清楚，並不需要冗長句法。文件同時關係到當事人如何被看待，以及承辦人需要確認什麼。把一個不熟悉的資格寫成讀者所在地貌似相近的資格，可能改變證件所證明的事；只留下原名又可能讓人分不清是學歷、機構或行政區。要先從文件辨認實際功能，再選擇能讓受理方理解的正式表達。印章遮住日期或簽名難以辨認時，套用常見格式不能供給那筆遺失的資料。（第 1、3 章，PDF 頁 29、55–63。）
 
-### Ch. 7 — Legal language: action, scope and authority
+表格、價目表、帳目和名冊都可能沒有完整句子，橫向與縱向的排列就負責表達句法原本能表達的關係。讀一項簡短標示時，要連同行名、欄名和相鄰項目讀。分派工作的人與被分派的人、已發生的事情與下一步打算做的事，可以靠欄位區分。若把欄位抽出來單獨查字典，再各自補成完整句子，看似清楚，實際上可能把暫定安排寫成既成事實。英譯是否保留名詞片語、欄名或簡寫，取決於表格如何使用。整張表能辨認的身分，不必在每格重說一遍。（第 3 章〈Texts without sentences〉，PDF 頁 63–66。）
 
-**Locator:** Chapter 7, pp. 78–97, especially “Legal texts as speech acts” and “Sentence structures.”
+菜單和帳目都列出名目，校訂時看的卻不是同一件事。菜名可能含地名、烹調方法、材料，也可能以典故引人聯想，讀者下單時需要知道自己會得到什麼。菜名的故事性若有用途，轉述菜名就不能只列食材；反過來，保留漂亮典故卻無法辨認菜色，也未盡到菜單的功能。帳目靠相同會計科目和一一對應的數字讓人比較，改用近義詞會讓同一科目看起來像兩類。帳面上出現疑似不合之處，譯者即使看出疑點，也沒有依據代原表重算或更換數字。這兩種短文本都要專業詞彙，但前者還要顧到讀者食用時的想像，後者需要準確轉移項目、名稱和數值。（第 3 章，PDF 頁 64–73；附錄第 3 章，PDF 頁 257–262。）
 
-- **Speech acts:** legal language describes and prescribes; it confers rights, assigns obligations and constrains conduct. Translate its force, not only its topic.
-- Parse each provision into **what must/may be done, by whom, under which conditions, within which time, with which exceptions**. Long clauses can encode a logical hierarchy. Split only if that scope remains unambiguous and the supplied numbering and cross-references survive.
-- Definitions, recitals, liability, termination and language clauses have different functions. Follow document definitions before ordinary dictionary senses, and keep distinct concepts distinct across legal systems.
-- **Agency exception:** the chapter's public-regulation example uses an English passive because the Chinese supplies no actor. It contrasts a person being sentenced with an act being punished. Grammatical completion must not create a new actor or change the object of a sanction.
-- **Institutional register exception:** the discussion of UN drafting explains why an institutional variety may sound unlike everyday native prose. Its long structures, abstractions and terminology cannot simply be replaced by a translator's preferred personal style.
-- Historical legal examples and descriptions of 2009 institutional practice are evidence about translation problems, not a statement of present law or current institutional procedure.
+### 4　技術文字先辨認物件、動作與數量
 
-### Ch. 8 — Translating the business world: trust and obligation
+技術名詞的判讀從理解過程開始。先弄清各部件的位置、相對大小、會不會動、與什麼接觸，以及前一步怎麼影響後一步。同一個日常詞進入不同專業，可能變成全然不同的術語。教材用 *plug* 和「電」展示單字與另一個語言的詞未必一對一。找到一個詞典上漂亮的對應，無法保證讀者會把正確的東西裝到正確的位置。先掌握裝置或工作如何進行，再回讀譯詞能否讓人重建相同過程。遇到多義的詞，觀察它和哪些零件、位置、動詞同時出現，比只看詞面可靠。（第 4 章〈Content schema: understanding the processes〉，PDF 頁 80–82。）
 
-**Locator:** Chapter 8, pp. 98–107; “MOU, MOA and contract,” “Tenses,” “Idiomatic usage,” “Complex sentences,” “Distinguishing the parties.”
+文本用途會改變可用的句式。專利與規格需要不含糊地描寫物件，可以用簡單的主動或被動。標準能約束製造者並形成使用者的期待，措辭也帶規範力量。操作手冊要讓人知道該做什麼，祈使或情態動詞都有明確用處。把說明狀態的句子全改成指令，讀者就會以為某個本來會自動發生的動作需要手動執行。把明確指令都改成描述，則可能讓人只讀出產品特性。審句形時先確定它在這一處是描述、要求還是交代如何操作，句式才能對準預期的反應。（第 4 章〈Formal schema in technical and scientific translation〉，PDF 頁 78–80。）
 
-- **Reciprocity and precision:** negotiations establish who contributes, who pays and who has which rights. Politeness must not disguise an unequal obligation or make a commitment sound optional.
-- **MOU/MOA/contract:** preserve the document's own title, definitions and degree of commitment. The chapter's general descriptions of legal status are contextual discussion, not universal rules about enforceability. Do not upgrade an intention into an obligation because a document is called an agreement.
-- **Tenses and modality:** infer the time frame from the contractual event and conditions, rather than mapping each Chinese aspect marker mechanically. The chapter uses *shall* in some performative obligations; this is not an instruction to replace every 應 with *shall*. Distinguish a binding duty from advice, permission, prediction and intention; follow an established drafting convention where supplied.
-- **Party identity:** in a two-party agreement, *the other Party* identifies the counterpart; *another Party* can imply a third participant. Repeat the defined party name when a pronoun could point to the wrong actor. Breaching and non-breaching parties cannot be merged for smoother prose.
-- **Logical operators and deadlines:** preserve *and/or*, additive versus alternative conditions, negation, trigger dates, periods and exceptions. The book's deadline idiom example shows why direction and context matter; do not use it as permission to silently reverse a genuinely contradictory source deadline.
-- **Structural invariants:** numbered articles exist for reference and must not be renumbered. Definitions and references bind across the document; a fluent local sentence is wrong if it breaks that linkage.
-- **Proofreading and forensics:** the MOA exercise compares original, translation and back-translation. Back-translation can reveal a suspected discrepancy; lexical identity is not a test of equivalence. Check the disputed proposition against both texts rather than rewriting to make the back-translation resemble the original.
+同物同名是讀者識別零件的方法。技術稿中，怕重複而讓一個元件在連續幾步換幾個名字，可能暗示設備上另有其他零件。另一方面，普通外形相近的東西不一定具備相同功能；把兩個技術名詞統一成較流暢的上位詞，也可能使讀者失去原來區別。檢核名稱之前，先了解它們所指是否真的同一物件。教材引述的技術翻譯研究次序包括先掌握題目、試譯、收集並篩選專業資料、研究卡住之處，再評估譯文與整理確定的用語。研究目的在澄清理解，不是用專業材料額外供給來源沒有的規格。（第 4 章，PDF 頁 74–82。）
 
-### Ch. 9 — Translating the nation (official discourse)
+中文以萬為常用分組單位，英文的數字分節常以千為單位。校對時讀清楚數值所在的量，才知道是長度、面積、體積，還是乘在單位前面的數量級；只核對印出的數字字形仍可能錯置一個量級。數目有時又進入詞內成為約定名稱，不能把每個字都當成一個獨立的量。例題特意把數值本身和「數字是名稱一部分」分開處理。發票裡品名、維修動作、數目和計價欄位有不同作用；全表若被改成連續行文，英語或許流暢，原來可逐項查核的關係卻可能消失。（第 4 章，PDF 頁 79–80、83–88；附錄第 4 章，PDF 頁 264–271。）
 
-- **Core idea**: Narrative is how a group tells the story of events unfolding. Retelling past narratives normalises them until they seem self-evident, benign and uncontestable — and is thereby a means of control. Chinese official discourse draws continuously on claimed millennia of unbroken history to justify the present.
-- **Translator positionality:** the chapter examines how commissioning and ideological viewpoint affect translations. For this skill, recognize that possibility to avoid unrequested shifts: retain the source speaker's position and attribution rather than inserting endorsement, skepticism or criticism.
-- **House style of official translation**: punctiliously correct grammar, formal, over-elegant, long, and — to a British ear — flowery. The vehement propaganda of the post-1949 years is gone; the patriotic idealism and sunny self-confidence remain.
-- **Deixis** — literally "pointing"; more than pronouns, it fixes the utterance's time, place, speaker, addressee, and objects. **The most delicate area of judgement in this genre.**
-  - 我國 → *our country* / *China* / *the PRC* / *we* / sometimes *they* / sometimes nothing at all if the discourse already gives it. Once you choose a deictic focus, **every succeeding reference must sustain it** — formality, terms of reference, and sense of belonging must stay consistent.
-  - Complexity rises sharply when Taiwan is involved.
-  - **Anti-pattern — deictic disruption**: 農民工 is *migrant workers*. *Immigrant workers* or *emigrant workers* carry opposite directional connotations and mislead the reader about where these people came from and are going.
-  - **Temporal deixis**: Chinese verb forms won't help. Time adverbials and demonstratives do the work. 那時／幾年前／那些 → simple past. 現在／至今／這些 → present or perfect.
-- **Lexis and ideology**: some words cannot be changed but their meanings diverge for domestic and foreign audiences. 民主 has been in Chinese political vocabulary since Sun Yat-sen's Three Principles, but carries connotations of the greater good of the broad masses rather than individual freedoms. 民生 resonates for Chinese readers in ways it will not for others.
-- **Buzzword handling**: 和諧社會 bundles democracy and rule of law, fairness and justice, integrity and fraternity, vitality, stability and order, and harmony between people and nature — evoking noble ideals and a glorious future. English *harmonious society* admits none of it. 退耕還林 was officially rendered *grain for green project*; *returning farmland to forest* is more transparent. 素質教育 is officially *all-round education*, but the term encodes national anxiety about a generation obsessed with exams. New words demand renderings that are **vivid yet succinct**.
-- **Register mismatch**: Chinese political register is formal, courteous, elegant, aided by the concision and wealth of 成語. Anglophone political style tends to **tone down** rather than up (Obama's "Yes we can"). This mismatch is the source of the quaintness and awkwardness of official translations.
-- **The tautology problem (worked)**: 情同手足-type strings dictionary out as "bound by ties of fraternal friendship as bosom friends, good companions and amicable brothers" — a double tautology of friends/companions and fraternal/brothers. Redundancy grates on the English ear. "The people of Africa and China are friends and brothers" carries the same emotion. **Often the simplest expression sounds the most sincere.**
-- **Numbers**: part of the formal schema, not decoration — used as metaphor, idiom, mnemonic, and as symbol with historical resonance (八榮八恥 as a numbered list). 萬 signifies the immeasurable, and in idiom usually just means *many*. Decide whether to translate the number at all (will it bore or alienate?) and whether it becomes a word, an Arabic numeral, a Roman numeral, or a letter.
-- **Protocol**: ceremonial speech acts require formal flourishes. The audience is addressed in order of precedence and the translator must preserve that order.
-- **Inclusiveness and positivity**: 兩國／雙方／合作／共同 recur to the point that English renders them repetitively. Official translations tolerate this; a native-speaker freelancer varies with synonyms or pro-forms. Dynamism comes through verbs of movement (推進, 推動), adverbs of continuity, nouns of impact and size. 源遠流長 is not *distant source and long stream* — it is *a steady friendship*, or *our friendship goes back a long way*.
-- **Distinct relationships get distinct registers**: language toward Vietnam and Cuba harks back to militant revolutionary lexis (共同理想與奮鬥); even 戰略夥伴 carries an element of war in Chinese that may need toning down. Address to India appeals to peer status — ancient civilisation, comparable scale.
+### 5–6　衛教、病歷與中醫術語的讀者不同
 
-### Chs. 10–11 — Collaboration and paratextual re-adjustment
+向公眾說明健康問題的短文一方面傳遞知識，一方面希望讀者改變行為。口氣要讓一般人願意讀下去，動作與理由也要讓人看得懂。原文是勸說時，過分莊嚴的英文可能像在頒命令；原文要求讀者採取某項行動時，改成泛泛介紹則會失去作用。一個關於食補的句子改為抽象概念堆疊，就容易失去原來親近讀者的口吻。這種調整關乎相對人的距離，不能只靠把所有專業字換成日常用語達成。判斷詞義的範圍、作者表達的把握及勸說的強度，都要和原文本身相稱。（第 2 章，PDF 頁 43–45；第 5 章〈Public health information leaflets〉，PDF 頁 90–94。）
 
-- **Core idea**: Translation and editorial teams may create a new formal schema for a publication. These are analyzed editorial interventions, not default permission to retitle, reorganize or politicize a supplied passage. Preserve the user's format and remit.
-- **Worked case — Zhao Ziyang's memoirs**: 《改革歷程》(*The Course of Reform*) became *Prisoner of the State*. The Chinese title is unprovocative; the English is eye-catching and arguably sensational — Zhao was under house arrest, not imprisoned, and *prisoner* recalls a whole genre of prison narratives. *State* puns on the man who embodied it. Chapter titles were re-created: a neutral date-reference became "The Tiananmen Massacre"; a factual description of illegal house arrest became "Zhao's Lonely Struggle". Motives are twofold: brevity and readability, and the introduction of drama plus the translators' political perspective.
-- **Dust jackets are part of the translation**: sepia photograph, magnolia, left-aligned type, subdued and near-bereavement in Chinese; red, PRC flag, the tank-man image, centred white and yellow type in English. Two designs, two audiences, two political effects.
-- **Footnote compensation strategy**: copious Chinese footnotes were largely dispensed with and compensated — brief parentheticals inline (a hall name followed by its gloss and the location's function), a potted biography, and a list of protagonists at the back. Chapter-opening synopses prime the reader, which is arguably interference but helps readers without background.
-- **Paragraph re-organisation**: paragraphs split at different points, joined, or divided when a Chinese paragraph opens by summarising the previous two and pivoting to a new idea.
-- **Repetition compensation (Zhang Xianliang's memoirs)**: where the source repeats a full phrase then abbreviates it, the translation may reduce earlier than the original does — one word can summon the whole concept once established. Alliteration can compensate for lost form.
+病歷的用途是讓另一位專業人員接手，閱讀者已懂得各項指標和記錄慣例。簡短、直接、專門的表達可以保留，不必把每個欄名都解釋成面對病人的衛教句。讀檢驗單先把項目、檢驗值、單位和參照範圍各歸其位，再考慮英語欄名。實際檢驗值若被移到參照值的位置，文字即使全都翻到了，內容仍然錯。教材分別用檢查筆記、血液檢驗與分析圖、排泄物檢驗和超音波報告出題，強調這些文件的讀法隨記錄形式而變。手寫不清時，熟悉的筆記格式能幫忙查找、比對，不能讓不可辨認的內容變成已知。（第 5 章〈Translating medical reports〉、練習 5.2，PDF 頁 94–100；附錄，PDF 頁 274–279。）
 
-### Ch. 12 — Translating fiction, and chengyu
+中醫資料還多了一層體系之間的概念差異。兩個名詞可能都指向讀者熟悉的身體部位，在理論中承擔的功能卻不同；同一套分類又可能把數種西方讀者習慣分開的現象聯在一起。先判斷原文是在說一件可指認的器物或位置、一組理論關係，還是在指導讀者實際完成某步驟。若是技術程序，物件與位置關係及動作先後必須使人讀得懂。若是體系內概念，選一個看似能安撫讀者陌生感的西醫名詞，卻讓他帶入不同分類，反而失去原意。這項辨別處理的是譯名和句法，不會使教材的歷史材料自動成為新的臨床判斷。（第 6 章〈The underlying principles of traditional Chinese medicine〉、〈The language of traditional Chinese medicine〉，PDF 頁 103–108。）
 
-- **Core idea**: The tipping point into fiction is the author's act of imagination. Only by sparking that vision beyond reality can the translator find the author's voice. Re-telling the story compels the translator to become a **story-teller**.
-- **Decision aids for literary work**: formal features (tense, voice, case, punctuation, paragraphing) + register + lexis, working in combination with the dominant components: **narration, dialogue, description/depiction, introspection/reflection**.
-- **Narration risk**: if the author runs swiftly and chronologically through events, style suffers. Avoid the "and then, and then, and then" register. English gives you the chance to craft sentence structure so that essential information and plot excitement both survive.
-- **Chengyu method**:
-  - Chengyu are **highly implicit**; on first meeting one, its meaning is often unfathomable without its derivation. Many are literary or historical allusions (千鈞一髮 traces to Han Yu and describes a critical situation).
-  - Chengyu are recognisable by their **shape** — their own formal schema. English idioms are not uniform; they blend into the background. C→E therefore demands a special alertness: the *mot juste* may be masquerading as a very ordinary word. *Taken aback* was once a contrary wind stopping a ship: simple in construction, historical and professional in derivation, loaded with meaning, and now meaning something else — behaving exactly like a chengyu.
-  - **Preferred method**: render with an **English chengyu** — *fight tooth and nail*, *every weapon in their armoury*, *waste not want not*, *look before you leap* — to preserve the concision and stimulus of the original. Avoid literal translation.
-  - **When no equivalent lands (worked: 拋磚引玉)**: literal is "throw a brick to pull a jade"; the dictionary gloss ("offer a few commonplace remarks by way of introduction so that others may come up with valuable opinions") is far too lengthy to reflect the pithiness. *Throw a sprat to catch a mackerel* implies size rather than quality; *make a provocative remark* is not necessarily positive. **The best solution may be not to translate it directly at all, but to manipulate the text so the meaning is there in the context.**
-  - **Asymmetric competence warning**: Chinese-speaking translators know chengyu well but not how to transfer them idiomatically; English-speaking translators can look them up and get a literal rendering, a historical note, or a dry explanation. Both must feel their way into the meaning.
+中醫教材篇幅短的說明常省人稱、數和時態。英譯須決定是給學習者的一般性描述，還是對操作者的直接指令，並讓英文動詞和名詞數量相合。書中的程序練習把正式與常用動詞、祈使句與無人稱被動並列為考量，未規定哪一種語態是唯一答案。位置詞組也不能只按中文順序搬運，因為「裡面」與「表面」可能分別限制不同動作。校對這類句子，重點在於同一位讀者照英文理解時，能否辨出誰在做、動作落在什麼位置、哪些只是結果。技術上簡單的動作不必為顯得專業而用繁複文氣。（第 6 章，PDF 頁 105–108。）
 
-### Chs. 13–14 — Poetry
+### 7　法律文字的角色、效力與邏輯範圍
 
-- **Core idea**: The poet designs or selects a metre to cradle the content; the verbal fireworks are timed to go off inside that framework. The translator's dilemma is a **trade-off** among content meaning, musicality of form, and images and sonority. Exact correspondence across all dimensions may be unavailable; that does not excuse factual or semantic carelessness. Elegance, balance, musicality and message must be found in linguistic *difference*, not in a vain search for similarity.
-- Chinese is uninflected: word order specifies, rhymes are less decorative, almost every syllable can carry content and paint its own image. The absence of inflectional endings creates greater room for the poet's implication and the reader's inference.
-- English can veer between elegant polysyllabic cascades and bouncing monosyllables; it can reach either the succinctness or the rhythm of the Chinese.
-- **Rhyme risk**: emphasis on rhyme risks doggerel. Both Pound and Waley minimise rhyme and emphasise rhythm. Rhyming translation requires much longer lines and heavy grammatical and lexical reorganisation.
-- **Two contrasting solutions to the same problem**: Pound mimics neither metre nor rhyme, translates directly and simply, uses irregular alliteration and internal rather than line-end rhyme, and lets deliberate surprises jump out at the reader; his departures from the Chinese carry the implicit meaning through repetition. Waley frequently **avoids a main verb**, producing an impressionistic brevity that gives a better feel for the original, always using natural English rhythms with few archaisms or inversions and no rhymes.
-- Also handle: allusion and culture-specific items across time, punctuation and space in poems, and the undecidable singular/plural and masculine/feminine of Chinese.
+一條規定可以描述事實，也可以因為在這裡說出這句話而創設權利、課予義務或禁止行為。先辨認規定是在執行何種言語行為（speech act），再選英語動詞。*May* 有時讓某人有權採取行動，有時只表示某人可能遭受制裁。把兩者都讀成「獲准」會使受處分者看起來有選擇權。相似地，*should*、*must*、*have to* 的語氣不能因主詞相同就互換。看得出要求有多強，還得知道是誰向誰提出、誰有資格說這句話，以及哪個行為受拘束。引用證人的話、說明法規內容、在條文本身直接發號施令，各有自己的發話位置。（第 7 章〈Legal texts as speech acts〉、〈Verb forms〉，PDF 頁 115–119、132–135。）
 
----
+**還原條件階層。** 條文常一口氣交代做什麼、由誰做、什麼情況下才可做、應在何時完成、又有哪些例外。某個條件限制的可能是主事者可選的處理方式，而非整項規定何時生效。教材分析的香港基本法條文中，先有行政長官在特定判斷和期限內可將法案退回，再有立法會依特定多數重新通過時，行政長官須在另一個期限內採取的處理。把兩段都改成命令或把兩個時間限制掛在同一動作上，任何一句即使單獨正確也不足以挽回。拆句要讓每個動詞仍接得回自己的條件、行為人和期限。例中的法律內容供分析原句之用。（第 7 章例 7.1，PDF 頁 117–118。）
 
-## Worked Example (study depth)
+**把否定和連接詞當成條文的一部分。** 規定列出數種行為時，全數具備才成立和任一項成立就足夠是兩種規則。英文中 *and* 和 *or* 雖短，換字會改變受規範的人。定義也可能正面圈出所含類別，或透過排除某類來限定外延。面對多重否定，可以調整分句使人看清，但把否定句直接改成自以為等義的肯定句，可能把原來未表態的其他情況也一併判定。法律文字還常將需要注意的要求提早說，讓讀者一開始就知道自己負何種責任。敘事文可以留待句尾揭曉的資訊，在規定裡未必適合延後。（第 7 章〈Logical relations〉，PDF 頁 121–122。）
 
-**Problem**: a leader's speech opens by invoking classical travel-and-learning sayings — the idea of appreciating landscape through sightseeing, and the pairing of travelling ten thousand *li* with reading ten thousand books.
+**受罰的是誰。** 台灣機場檢疫文宣的「禁止」沒有列出一位特定執行者。英文可以用無人稱結構或被動說明禁止事項，無須另造一個發令的機關。下一句轉到違規者的後果，英文若選用 *sentence*，可被判刑的是人；若把違規行為當主詞，須配能說明該行為可受處罰的謂語。法條還分出刑期上限和是否得併科罰金。即使原文緊湊，英譯也得讓讀者辨清是必然或可能、可否並行、上限管的是哪項。這裡選主、被動首先是配合未指名的主事者和制裁的承受者，其次才是句子是否順口。（第 7 章例 7.3，PDF 頁 124–126。）
 
-**Official version** stays close to the source in structure and punctuation, is longer, quotes the sayings in inverted commas, and states the mental-and-physical enrichment overtly.
+**雙詞和制度用語。** 看似重複的法律用語有時是傳統套語，有時各有範圍。教材用英語歷史上區分不動產和其他財物的遺贈用語說明，兩個都能被普通字典解作「遺留給某人」的詞，放進某類文書卻可能各負其責。是否可合成一個詞，要先查在該文本和法制裡，兩詞的合用涵蓋什麼。反過來，為了讓中文看起來有「法律味」而增加一對冠冕堂皇的詞，也可能擴張原意。跨制度時可比對功能是否相近，字面上像熟悉的機關或法律程序，不代表兩者的權限、效力或程序就相同。（第 7 章〈Variations in legal systems and language〉、〈Terminology〉，PDF 頁 111–115、119–121。）
 
-**Freelance native-speaker version** re-narrates: ancient Chinese philosophers spoke of the joy of travelling; for them travelling to famous mountains and great rivers, absorbing the spirit of nature, was as important as reading many books.
+**同是正式文字，也有不同讀者。** 法規全文、給旅客的入境告示和多語組織的決議服務不同的人。旅客需要立刻看清准與禁、違反可能有何後果，行文須有足夠的力度，也須使非專家看得懂。多語組織長期協調出的行文則可能反覆使用名詞、延長句子、採取一般英語少用的搭配。這些特徵有時出自同一組成員要能接受的措辭。若以私人寫作偏好重寫，就可能把各方接受的保留或歧義寫得過度明確。專業語體的判準來自文件用途和用詞的制度背景，不能拿一則機場告示的節奏代替所有法律文本。（第 7 章〈Domestic law translated for foreign visitors〉、〈International law: UN drafting〉，PDF 頁 124–129。）
 
-**Diagnosis of what changed and why**:
-1. **Inverted commas dropped.** In native English writing, quotation marks around a maxim can imply scepticism — the opposite of the intended reverence.
-2. **Overt gloss removed.** The chengyu is universally known to educated Chinese readers, who also grasp the deeper implication that travel may educate more profoundly than books. The freelance version leaves readers to infer, trusting them as the source trusts its own readers. Explicitation here *lowers* fidelity of effect.
-3. **The number 萬 is not literalised.** It signifies the uncountable; in this saying it means *many*.
-4. **Structure re-housed.** Chinese punctuation and clause order are abandoned; the content schema is rebuilt inside an English formal schema with its own balance ("as important … as").
+### 8　商務文書裡的當事人、承諾與生效時間
 
-The general lesson: fidelity to a rhetorical text is fidelity to the *relationship it creates with its reader*, not to its clause boundaries.
+談判初期的文件可能只是記下尚待敲定的合作構想，最後的契約才逐項分配權利和成本。即使一份文件用了協議、備忘錄或合約的名稱，仍要讀其目的、定義和具體用語，才知道現在是共同表達意願、同意繼續協商，還是已確定某一方必須履約。*Agree to*、*intend to* 和 *will* 所要求讀者相信的事有別。若把對未來安排的展望直接定稿為雙方一定會做什麼，會讓譯文在合作進展上走得比原文遠。相反地，把一項已由指定當事人承擔的費用寫成雙方預期將討論處理，就軟化了原有義務。（第 8 章〈MOU, MOA and contract〉、練習 8.1，PDF 頁 137–145、295–298。）
 
----
+**未發生事件的時式。** 當下立約與將來可能違約是兩個時點。條文提到「未履行」時，可以是在設定假設條件，未必是在報告已有某一方違約。若英文寫成完成式，讓人以為現在已有欠履行情事，就把條件改寫成事實。教材的違約通知例先設定一方違約或未履約，再以收到另一方書面通知為起點計算補救期限。原文的「且」也有作用，需要同時滿足的情況，不能被分配成幾個互不相關的後果。合約其他地方的現在式則可能就在表達簽署當下的同意，未必需要用表示未來的形式。（第 8 章〈Tenses〉例 8.1，PDF 頁 139–140。）
+
+**一方、另一方、違約方。** 雙方契約裡 *the other party* 指已知兩人當中的另一位，*another party* 可能使人想到第三位。「任何一方」出現在禁止條款中，英文可能適合從 *neither party* 起句；這時仍要檢查否定是否管到後面所有被排除的行為。涉及給付的段落還須分別辨認誰欠誰、誰可要求誰補足、誰仍未履行。若為簡潔接連改成代名詞，付款方向很容易在下一句顛倒。在這種文本裡重複「違約方」能減少讀者回頭找人的成本，也能讓單獨引用的條文保有較清楚的指向。（第 8 章〈Idiomatic usage〉、〈Distinguishing the parties〉，PDF 頁 140–143。）
+
+**期限修飾哪個動作。** 表示「期限內辦完」和「應提前多久通知」都會出現天數，方向卻相反。教材談到一個「至少」和「以內」並置的句子，依條款目的判為一段最長可用時間；此處英語 *within* 已能表達該義。這個解法依賴那一條的原意。另一個關於終止協議的例子要求給對方至少一定期間的預告，保留 *at least* 才能維持下限。兩處若都機械換成一種時間片語，就會使最遲辦理日或最短預告期變樣。校訂應分清觸發期限的是發現、通知、收到通知、簽署或終止哪個事件。（第 8 章，PDF 頁 140–143、295–298。）
+
+**回譯如何顯出偏差。** 練習 8.1 的附錄並排先前的英文本與依中文作出的回譯。人員交流條款原來指定由僱用人員的一方負擔費用，回譯卻成為接待的一方；兩種英文都像合乎常例的安排，要比對才知道付錢者換了人。另一處原文表明「設想」將有交流，回譯改成雙方「將」交流，使尚待具體安排的事項更確定。回譯能把問題浮現出來，但決定譯文是否要改，仍應回到原文與中文對照，辨清角色和承諾，不必為了在回譯中出現一模一樣的字就增加或刪去限定。（第 8 章練習 8.1 及附錄，PDF 頁 143–146、295–298。）
+
+### 9　公共演說的立場、指示中心和禮節
+
+「我國」在英文裡可落在第一人稱，也可以國名指認。選法不只影響那一句。若讓說話者用 *we* 站在某一群體裡發言，後面的「國內」「國外」「這裡」「那時」都要從相應位置理解。若改以外部觀察的語氣介紹，卻時而用我們、時而用他們，讀者會分不清是哪一方在說話。談話所處的時間也一樣，中文時間副詞指向過往、現在或迄今，英語的過去、現在和現在完成式得跟發言的當下配合。指示中心除了人稱，還涉及移動往哪裡、事件發生在什麼地方、誰被當成內部人。（第 9 章〈Addressing the people〉，PDF 頁 159–163。）
+
+方向有時藏在似乎普通的名詞裡。「農民工」的社會含義涉及人從農村到城市工作；在教材的語境若改作 *immigrant* 或 *emigrant*，讀者可能以為越過國界，或弄反觀察移動的方向。反過來，把中文政治詞彙翻成外形非常相似的英語名詞，也不能保證聽者會帶入同樣一組聯想。政策口號可能濃縮一連串施政目標，一個帶特殊歷史背景的詞也可能對外地聽者完全陌生。需辨明讀者首先要知道的是政策名稱、具體措施、說話人的態度還是口號的號召效果，再決定何處用固定稱謂、何處須在原有語意內寫得較明白。（第 9 章〈Choice of lexis〉，PDF 頁 160–164。）
+
+**表達敬意和堆砌稱讚要分開看。** 正式演說的開頭逐一稱呼主持者、代表和來賓，其次序可能反映外交禮節；機械刪成一句大家好，會少了身分關係。可是堆疊數個表示朋友、兄弟、親密的詞，在兩種語言裡造成的效果並不相同。若英文每一個都逐一佔一個位置，可能聽來重複甚至不真誠。重譯可以保有友情與親近兩層比喻，並調整字數和搭配。先問是身份有等差、形容詞各帶一層意思，還是數個套語共同提高強度，再決定何處可收束。原來的隆重、熱情和儀式感也可能就是講者的選擇。（第 9 章〈Formality and courtesy〉、〈Friends and brothers〉、〈Inclusiveness〉，PDF 頁 169–173。）
+
+**數字的兩種工作。** 統計數據、規章期限、數量限制都有可查的值，英譯改變表示方式時仍得保住數值。但在勸學、論旅遊的成語裡，「萬」可表極多，並沒有把讀者的行程或讀書量定在一個可計算的數。另一種政治口號以數字組織一連串可逐項辨認的項目，數字又兼具名稱和助記作用。若這裡一概改成「許多」，列表如何構成就消失了。引經據典時還要辨認引用的莊重程度、對聽眾的熟悉程度，以及原文是否讓人自行領會意涵。把所有含蓄處逐一解說，演說會從向聽眾致意變成教導聽眾如何理解自己的文化。（第 9 章〈Metaphor and epithet〉、〈Numbers in Chinese official discourse〉，PDF 頁 164–168。）
+
+### 10–11　報導、自傳和編輯文字中的聲音屬於誰
+
+採訪材料抵達譯者前，可能已經歷口語訪談、記錄、整理和作者編寫。欣然與 Nicky Harman 的訪談裡，採集和翻譯口述史所面對的問題之一，在於敘述者本人的受教育程度、時代經驗和自我表達方式各不相同。能請教作者時，提問可以釐清人物說某句話的意思、措辭是否聽來符合這個人，以及作者希望另一種語言的讀者接觸到什麼。問清故事背景和直接用譯者的解釋取代人物的話，是兩件不同的事。作品的多聲性也意味著，相同主題的幾段回憶，不必被修成一位平穩、整齊的敘述者。（第 10 章訪談，PDF 頁 178–184。）
+
+署名、職責和材料的形成次序也影響歸屬。一部作品縱使以作者第一人稱為主，序言、編者導言、補記、章名等仍可能是後來加入的層次。趙紫陽的回憶在原始錄音、編排過的中文書、為不同讀者製作的英語版本之間，有不同的篇章和出版安排。中文題名以改革歷程為焦點，英文題名將個人遭國家拘禁的遭遇放到前景，副標題又補了英語讀者可能不知道的身分。兩版的序言出自不同人，所假定的讀者對中國史也不同。題名或序言轉移了閱讀焦點，不足以證明回憶錄正文中的「我」持有序言作者的說法。（第 11 章〈Paratextual analysis〉，PDF 頁 185–190。）
+
+自傳並非每一段都回到作者寫作此刻。有些句子重現當年人物的所想和對話，有些是多年後重新衡量事情。時態、評價對象、對當事人名譽的指涉，都要和說話層次配合。教材區分近於同時記錄的日記和事後經過編排的自傳，也提醒自傳作者會談論他人，並非所有評語都以自己為對象。姓名、代名詞甚至一句誰說的話若挪錯，讀者的同情或非議可能落到另一個人身上。正文旁邊的標題或導讀雖可幫讀者了解脈絡，不能反過來把後來的解讀寫進當時角色的心裡。（第 11 章，PDF 頁 185–192。）
+
+張賢亮把過去配給制度下必須精算各種票證的生活，和後來依賴電子設備的生活，都放在「數字化生存」這個說法下。英語若第一次就用通常表示電子數位化的詞，會把配給時代寫得像已經採用後來的技術；若前後完全不讓字詞遙相呼應，又會失去這篇回憶以一個名稱比較兩個時代的設計。文中的重量、布票、配額和計算不是碰巧出現的細節，連續數算才讓後面的雙關成立。讀者還要聽見聲音從一項項盤算轉為反問，才能理解個人生活的窘迫如何引到對公共事務的議論。（第 11 章〈Translating the culture of the past〉，PDF 頁 190–194。）
+
+### 12　小說的時序、人物關係與語域變化
+
+**敘述者知道的事，角色未必知道。** 張愛玲寫徐太太撮合婚事，幾句帶出范柳原的家世、父親從前的產業，以及別人對這門親事的反應。原文讓讀者從礦業和海外產業推想財富，沒有直說這個年輕人現在有錢。若為便利英語讀者而把家產直接歸給他，就不只是精簡背景，也替後文尚待發展的事情下了定論。用過去完成式交代父親從前的身分，可讓讀者和徐太太談論婚事的時間區分開來。敘事中的現在、故事中的回憶和談話中的傳聞，正是選擇時態和肯定程度的依據。（第 12 章〈Narration〉例 12.1，PDF 頁 196–199。）
+
+**在名字、代名詞和省略之間換手。** 這一段既有說媒的人，也有被談論的年輕人，還有提供事業背景消息的人。中文的省略建立在讀者已辨明此時誰正處於談論中心。英文換用姓、全名、名字、稱謂、名詞短語或代名詞，能讓各人以不同程度出現在前景。若在前後都有男子的句子只留下兩個 *he*，誤讀通常不是因為讀者不懂代名詞，而是敘事焦點從一人轉往另一人時沒有線索。若反過來每句都用全名，好像每次都在介紹新人物，敘述也會變僵。要追的是人物在這幾句中的位置和視角。（第 1 章，PDF 頁 28–29；第 12 章，PDF 頁 197–198。）
+
+**成語可以由整段表現。** 四字成語外形顯眼，英語中相當自然的慣用說法卻未必一眼看得出是成語。選英文時可先弄清它表現的是動作、評價、語氣還是歷史聯想，再看候選譯法是否暗加其他意思。描寫幾位母親爭相說親的一串成語，合起來寫出競爭、算計和場面的熱鬧，無須強求每四字配一條固定英諺。另一例「拋磚引玉」牽涉先獻出不夠好的意見、期待有人提出更好的意見；近似英諺若把好壞差異換成大小之別，或把誠意變成刻意挑釁，意思就偏了。在周圍語句中表達互動目的，有時比獨立擺入一句英諺更切合。（第 12 章〈Translating Chengyu〉，PDF 頁 198–200。）
+
+**對話的自然度要按人物判。** 小說人物的說話方式來自年紀、職業、教育、時尚、個人習慣及與對面那個人的關係。角色可以用談論別人的話暴露自己，也可能口說同情、實際帶刺。王朔筆下牌桌上那段話，在抒發態度與低頭看牌、接著喊出牌局結果之間切換。若補上旁白解釋她「真正」如何看待別人，會抹去讀者自行判斷的餘地。另一段父親對孩子的內心話以反覆的否定顯示激動和決絕；英譯可用自然口語的重複承受這股力道，無須把每次重複消成一個抽象的「堅決」。（第 12 章〈Dialogue〉及例 12.2–12.3，PDF 頁 200–203。）
+
+**描述、互動與文類嵌套。** 多人對話有時靠稱呼、接話方式、辱罵的強弱來區分關係。用某個英語地區才有的俚語，可能給角色平添地方和社會背景；過度正式又會使同輩口角變成一場書面辯論。描寫場景時，聲音可以先於視覺抵達人物，遠近、聽不聽得清、看不看得見，也影響形容詞可有多確定。教材的山谷歌聲例中，人物尚未看見唱歌的人，她拿自己熟悉的音樂作比較，卻不能據此判定美醜。若先替她寫出判決或先揭示看不見的場景，便改變了讀者進入描寫的次序。（第 12 章，PDF 頁 201–209。）
+
+小說裡還可能嵌進一張告示。尋找玩具熊的啟事先以尋物常見的短語交代外觀、時間和隨身物，後面因主人心急而變成個人懇求。同一個「兩週前」再次出現，可以看作資訊重複，也可聽成寫告示的人已亂了方寸。若以一般公告的清晰標準一律刪重複、刪感嘆、統一語氣，就使這段文字失去塑造人物的作用。若從頭都寫得抒情，又會失去前面模仿公告格式所造成的落差。審稿時須把這張告示當作小說的一部分，同時辨認它是在什麼時候開始偏離尋物告示的文氣。（第 12 章〈Genre within genre〉例 12.8，PDF 頁 209–210。）
+
+### 13　古詩的歧義、節奏、意象與文化用物
+
+古詩的行長、節奏、對稱和留白都會約束詞意的出場時機。很多形式原與歌唱有關，詞牌或曲調名稱未必點明這一首寫什麼；按題目字面替正文預設主題，可能從一開始就讀偏。逐行核對時，除了看事件與意象是否齊全，還要聽原來哪個地方喘一口氣、哪個地方忽然亮出一個字。英文為了標明時態、人稱、冠詞而加入的音節會擠壓行長。照字序排列不代表自然保住了節奏；為湊到一個固定音步而換掉意象，也可能讓整首詩的觀察方式改變。（第 13 章〈Formal schema in Chinese poetry〉、〈Trade-off in language structure〉，PDF 頁 216–221。）
+
+不同譯本顯示這些取捨的實際代價。龐德處理李白〈長干行〉時，未照搬原來的格律和句尾韻，而用不規則頭韻、內韻、重複與短句支撐節奏。有一處稱呼的次序出乎一般英語預期，卻讓妻子對丈夫的語氣格外貼近。許淵沖的譯本較倚重行末韻，需要調整語法、移動詞語，也用較長的詩行。韋利譯陶潛時有些行少用主要動詞，讓遠村、煙、犬吠、雞鳴依次浮現。這三種方法分別保存不同面向，不能因某譯文少了句末韻就認定缺少音樂性，也不能因一行沒有完整句法就直接把它補寫成散文。（第 13 章例 13.1–13.2，PDF 頁 219–221。）
+
+詩裡的典故可能只留一個地名、器物或故事片段，原來的讀者能聯想，另一種語言的讀者卻未必有相同背景。直譯可以保留聯想入口，音譯可以在上下文足以辨認事物時保有文化位置，近義詞或解釋則各帶代價。「鼎」若只寫成廣義容器，形制和重要性會淡掉，選英語近物又可能讓人想起完全不同的文化聯想。琵琶與西方某些樂器在外形或功能上近似，換名不見得更準；如果詩中本已讓人知道它是樂器，原名仍可讀懂。是否在正文裡解釋、以註補充或由意象自行生效，受詩行空間及讀者需要限制。（第 13 章〈Translating the past〉，PDF 頁 221–223。）
+
+原詩沒有標出標點，並不表示每一種斷法都能同樣成立。英文的逗點、句點、停行和空白會把某些意象連在一起，也可能將原可兩讀的句法固定下來。古漢語未明示的單複數、性別和人稱，到了英譯尤其容易變成一個具體人物。李白〈玉階怨〉的不同譯本各有用「我」、「我們」或第三人稱的讀法。可先辨兩種可能各倚靠哪些物件或情境，再問英文句法能否在讀得通的前提下少指定一些。若選擇一種讀法，它就是一項詮釋，不能反過來拿英文代名詞當作中文已經指明性別或敘述者的證據。（第 13 章〈Punctuation and space in poems〉、〈Singular or plural, masculine or feminine?〉，PDF 頁 224–225。）
+
+### 14　現代詩的反覆、驚異與有意不交代
+
+郭沫若〈天狗〉一次又一次讓「我」出現在句首，身體的動作、發光的天體、奔跑和喊叫接連擴展。若逐句問英語聽來是否重複，很容易每到一行就想換個句型；合起來念，主詞一再衝出的速度和自我宣示卻構成整首詩的表演。英文可藉常用的短詞、連續的動詞和相應音節推進來傳達。某行為了「寫得像詩」而換上陳熟的華麗措辭，反而會減慢原來的衝擊。詩中的感嘆號和重複也不必只按數量機械複製，該比較的是相繼朗讀時，身體的急促和聲音的擴張能不能聽出來。（第 14 章〈Personal pronouns and repetition〉，PDF 頁 234–240。）
+
+西方典故出現在中文新詩裡，有時對中文初讀者相當陌生，對英語讀者卻很熟悉；也有詩人自己附註，明確要讀者理解歷史聯繫。判斷是否保留、翻譯既有的註，先區分它是原來作品的一部分，還是讀者可能需要的外加說明。詩末一個自我宣稱，對部分讀者或會喚起宗教經文，但那只是可能的互文。譯文若把讀者的聯想寫成詩人明說的引經據典，就會讓作品的文化歸屬比原來確定。本章比較不同英譯對反覆問候和第二人稱的處理，也可看出把措辭修得莊重有時留住景物，卻減弱喊話時的熱力。（第 14 章，PDF 頁 235–240。）
+
+楊煉的技術難點正好相反。文句本身可很簡單，連接很少，意象的相配卻出人意表。一隻耳朵彷彿可以思考，聽見的聲音會被賦予觸覺或空間關係。若為求合理而補明哪個人才是真正的思考者，或把看似不可能的動作改成一項心理說明，超現實的具體程度便消失。〈作曲家塔〉讓年幼的聆聽者、牆、審問和父親的聲音出現在同一作品中，讀者是透過反覆出現的感官線索慢慢拼湊情境。作者的生平有助辨認背景，不能代替詩句選定每一處因果和指涉。看似不合平常事理的搭配，應先與全詩意象相對，找出哪些確是理解錯、哪些是詩讓人不安的方式。（第 14 章〈Translating the surrealism of Yang Lian〉、〈The Composer’s Tower〉，PDF 頁 241–248。）
+
+## Worked Example
+
+一段口述測驗材料裡，說話者回憶自己遭一群人攻擊。兩個動作前後相接，先提用棍子打，再提用刀子刺。中文在兩個動作間用了列舉的頓號，後面的受詞沒有說出來。英譯必須決定兩個動作是同一群人所為，還是第二個動作已經換人。教材列出的兩個實際譯法，都能組成語法通順、情節可信的英文。（第 1 章〈Formal schema: decoding the marks on the page〉例 1，PDF 頁 27–28。）
+
+第一種讀法把兩種工具與兩個動作配成一列，受害者和攻擊者都沿用前文。第二種把中間的停頓讀成新分句，讓說話者成為用刀的人，前面那群人改作受詞。若只根據自己熟悉的衝突情節，可以想像有人遭打之後反擊，英文主詞也很容易補得理直氣壯。但中文在這裡沒給出足以支持角色對調的線索，頓號反而支持列舉。校訂應保住同一組人施行兩項動作的讀法。真正需要校的地方既不是某一個名詞譯錯，也不是英文句子難讀，而是新增的英文主詞使整段對事件的敘述變了。（第 1 章例 1、〈Implication and inference〉，PDF 頁 27–32。）
 
 ## Decision Rules & Judgment
 
-**Application guard:** genre adaptation and editorial examples remain bounded by the core's supplied-text, formatting and translation-only contract.
-
-- **Read punctuation before you restructure.** A comma that lists and a comma that links are different instructions.
-- **Restructure because meaning requires it, never reflexively.** Same pathway in both brains → same pathway on the page.
-- **Formal ≠ long.** Certificates, laws and ceremonial texts want concision and precision.
-- **Distinguish padding from intended emphasis in official discourse.** Remove only semantically redundant wording; retain stance, attribution and rhetorical force rather than making the speaker more restrained than the source.
-- **Choose your deictic focus once, then sustain it** through every subsequent reference, or the reader loses their footing.
-- **When a chengyu has no landing equivalent, stop trying to translate the unit** and let the surrounding context carry the meaning.
-- **In poetry, identify the likely trade-off before revising.** When content, metre and sonority compete, preserve the specified priority and the author's meaningful structure.
-- **Explicitate only where the target reader's schema genuinely fails.** Explaining what the source left implicit destroys the effect the source was creating.
-- **Numbers**: translate the *function* (many / immeasurable / mnemonic), not always the figure.
-- **In literary work, cast the voice before writing**; in technical work, understand the process before naming its parts.
+| 校訂遇到的訊號 | 回到原文比較什麼 | 怎樣據此取捨 |
+|---|---|---|
+| 新句必須補 *he*、*they* 或明確名詞 | 前一個動作的主事者、此處的受事者、標點與話題是否延續 | 有據才補具體身分。規定可保留無主施事，詩則須衡量人稱不明本身的作用。（第 1、7、13 章，PDF 頁 27–29、119、125、225。） |
+| 長句讀起來吃力 | 先標出時間、列舉、附帶說明、條件或例外分別屬於哪個動作 | 中文逗號在英文可拆開；若拆後例外只剩最近一項適用，就改分法。敘事若本已逐步引向句尾，無須打亂。（第 2、7 章，PDF 頁 42–49、117–122。） |
+| 技術文字出現連續相同名詞 | 每次所指的部件或過程是否相同，有沒有另個須區分的對象 | 同物同名利於使用者按步驟辨認。改近義詞要有實物或概念的區別作依據。（第 4 章，PDF 頁 79–82。） |
+| 資料的數字沒有變，譯文還是對不上 | 核對數量級、單位、正負與上限，再看數字對的是哪個欄位、哪個起算事件 | 帳目按原項目轉移；法規與合約還須區分最晚期限、最低提前量和單純敘述期間。（第 3、4、7、8 章，PDF 頁 71–73、79–80、117–118、140–143、296。） |
+| 法律或商務文字看來太正式、太重複 | 兩個詞是否分擔不同範圍，當事人的角色是否在前後交換 | 可以收掉同義贅詞；若第一次是負擔義務者、第二次是可要求履行者，則須把各自稱謂與動詞對清楚。（第 7、8 章，PDF 頁 119–122、141–143。） |
+| 致辭、小說和詩都反覆用某一稱呼 | 辨明稱呼是在維持禮節、接續敘事中心、表現人物激動或製造整首詩的節奏 | 稱呼有順序就保留順序；近義修飾可依英語整理；屬於角色聲音或一再回來的首語，應讓它在英譯中仍然可辨。（第 9、12、14 章，PDF 頁 169–173、197–203、236–240。） |
+| 補一句解釋後，譯文顯得更容易懂 | 看它解開的是讀者缺少的文化背景、原文已可推得的必要關係，還是角色與讀者都尚未知道的事 | 需要背景時要顧篇幅和文類；不把傳聞寫成財富事實，不把可能的詩歌互文寫成作者明確主張。（第 1、12–14 章，PDF 頁 30–32、197–198、222–225、235–239。） |
 
 ## Key Takeaways
 
-1. Decode the formal schema → build the content schema → re-house it in a **new** target formal schema. That is the whole method.
-2. The minutest particles — a comma, a zero pronoun, a colon — can invert the meaning of an entire testimony.
-3. Official discourse carries narrative and positioning; preserve whose position it is without importing the translator's own politics.
-4. Chengyu are recognisable by shape; English idioms hide in plain sight. C→E means hunting the ordinary-looking *mot juste*.
-5. Paratext — titles, jackets, notes, prefaces, chapter headings — is where translations most visibly re-aim a book at a new audience.
-6. Locate every text on the technical↔literary continuum first; it sets how much latitude you have.
+1. 先建立可由原文支持的事件關係，再選英語主詞、時態和標點。最小的補字也可能換掉誰做了什麼。
+2. 文類決定哪些東西可以說得更短。帳目的數值、契約的當事人和例外、演說的稱呼次序，以及詩中的反覆，各有必要保留的理由。
+3. 同樣的「讀得懂」對不同讀者有不同要求。手冊使用者要能照步驟操作，收件人要能辨認自己的權利與義務，小說和詩的讀者有時要能感受作者尚未明說的部分。
+4. 調整英語形式後，回看新句是否仍把讀者帶回同一事件、同一發話位置和同一語氣。某個譯法能在一個例子裡成立，還不足以把它當作每篇必用的對應。

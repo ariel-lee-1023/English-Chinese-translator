@@ -1,42 +1,104 @@
 {
-  "date": "2026-10-30",
+  "date": "2026-12-01",
+  "distinct_sources": 7,
   "sources": [
     {
-      "file": "Multimodal Approaches to Chinese-English Translation and Interpreting (Meifang Zhang, Dezheng Feng).pdf",
-      "sha256": "7ebb0ff1b17fa12fc2562eb9cd339a431d7c05853932410a7e1ab02f84b1675f",
-      "bytes": 8203277
+      "file": "translation/Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).md",
+      "reference": "references/reference-pellatt-schema.md",
+      "bytes": 633079,
+      "sha256": "55046e858434a227c536d8d193b7c68798a9b027ce556bee5edc97727a069602",
+      "lines": 7562,
+      "minimum_estimated_tokens": 8912
     },
     {
-      "file": "Multimodal-Approaches-to-Chinese-English-Translation-and-Interpreting-Meifang-Zh.md",
-      "sha256": "a21ac36e0ce691b536d021a9098ac870b55378134cc599952d799326f9d75b8c",
-      "bytes": 653333
+      "file": "translation/Translating Texts An Introductory Coursebook on Translation and Text Formation First Edition (Brian James Baer  Christopher D. Mellinger) .md",
+      "reference": "references/reference-baer-text-formation.md",
+      "bytes": 831607,
+      "sha256": "88767a76b928397c1aeac8cb941c2d957aa22e870be81d8b95a0aa975f125d83",
+      "lines": 8569,
+      "minimum_estimated_tokens": 7269
     },
     {
-      "file": "Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).pdf",
-      "sha256": "718ad016dc2c73ad9c56d0d2b814159f81fd1460d03211ec80e6d0ca191d6b21",
-      "bytes": 6061113
+      "file": "translation/Multimodal Approaches to Chinese-English Translation and Interpreting (Meifang Zhang, Dezheng Feng).md",
+      "reference": "references/reference-zhang-multimodal.md",
+      "bytes": 643803,
+      "sha256": "461c436d6e2dc6e3f0351cc7e29ab83764a586917f3c558f9d6615962709e4fe",
+      "lines": 7457,
+      "minimum_estimated_tokens": 7800
     },
     {
-      "file": "Thinking-Chinese-Translation-A-Course-in-Translation-Method-Chinese-to-English-V.md",
-      "sha256": "b7d099385bad709fe36de4c151e747ea5bc902a2b9099d63ff0a2cf3891e1093",
-      "bytes": 510777
+      "file": "translation/為神而辯：一部科學改寫宗教命運的歷史 = The Case for God What Religion Really Means (凱倫 · 阿姆斯壯 (Karen Armstrong) 著；朱怡康 譯) (Z-Library).md",
+      "reference": "references/reference-zhu-yikang-voice.md",
+      "bytes": 1070969,
+      "sha256": "b14b9cc993946cfe23e6ae86f29b5fef7cf4b509aca86aeecaa09f18dcd126eb",
+      "lines": 7136,
+      "minimum_estimated_tokens": 8496
     },
     {
-      "file": "Translating Texts An Introductory Coursebook on Translation and Text Formation First Edition (Brian James Baer  Christopher D. Mellinger) .pdf",
-      "sha256": "e461e548a719cd257209866468d600f7a53e51c21b630cda6556bac6f0840a80",
-      "bytes": 8978190
+      "file": "余光中《怎样改进英式中文——论中文的常态与变态》.md",
+      "reference": "references/reference-yu-chinese.md",
+      "bytes": 35919,
+      "sha256": "2bb39c11fa7727c68174d6a77ae8108f492bd79007877d4f70ac3bb4c04de3a0",
+      "lines": 351,
+      "minimum_estimated_tokens": 4800
     },
     {
-      "file": "Translating-Texts-An-Introductory-Coursebook-on-Translation-and-Text-Formation-F.md",
-      "sha256": "a18222e798ae7e99ca539a30f5e24b6b03a2bc738cbe1dea8136ff19df06953d",
-      "bytes": 1070286
+      "file": "Style Lessons in Clarity and Grace (Joseph Williams, Joseph Bizup).md",
+      "reference": "references/reference-williams-bizup-style.md",
+      "bytes": 572135,
+      "sha256": "af679828d4b75d518007f90cf4f94a5c896c76136e690648e44418a1ddc2bd9c",
+      "lines": 9105,
+      "minimum_estimated_tokens": 6974
     },
     {
-      "file": "為神而辯：一部科學改寫宗教命運的歷史 = The Case for God What Religion Really Means (凱倫 · 阿姆斯壯 (Karen Armstrong) 著；朱怡康 譯).pdf",
-      "sha256": "3d4a3d713a94543f4779163247d0fec4fbe54d5eeac67299dea5b423a9f1870d",
-      "bytes": 6382936
+      "file": "Politics and the English Language (George Orwell).md",
+      "reference": "references/reference-orwell-english.md",
+      "bytes": 32197,
+      "sha256": "440541c9fc06513a55821430b6480276609c43259cf11c1aa66788d48b929676",
+      "lines": 139,
+      "minimum_estimated_tokens": 4800
     }
   ],
-  "distinct_books": 4,
-  "note": "Three Markdown companions are extraction derivatives, not additional books."
+  "previous_snapshot": {
+    "date": "2026-10-30",
+    "sources": [
+      {
+        "file": "Multimodal Approaches to Chinese-English Translation and Interpreting (Meifang Zhang, Dezheng Feng).pdf",
+        "sha256": "7ebb0ff1b17fa12fc2562eb9cd339a431d7c05853932410a7e1ab02f84b1675f",
+        "bytes": 8203277
+      },
+      {
+        "file": "Multimodal-Approaches-to-Chinese-English-Translation-and-Interpreting-Meifang-Zh.md",
+        "sha256": "a21ac36e0ce691b536d021a9098ac870b55378134cc599952d799326f9d75b8c",
+        "bytes": 653333
+      },
+      {
+        "file": "Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).pdf",
+        "sha256": "718ad016dc2c73ad9c56d0d2b814159f81fd1460d03211ec80e6d0ca191d6b21",
+        "bytes": 6061113
+      },
+      {
+        "file": "Thinking-Chinese-Translation-A-Course-in-Translation-Method-Chinese-to-English-V.md",
+        "sha256": "b7d099385bad709fe36de4c151e747ea5bc902a2b9099d63ff0a2cf3891e1093",
+        "bytes": 510777
+      },
+      {
+        "file": "Translating Texts An Introductory Coursebook on Translation and Text Formation First Edition (Brian James Baer  Christopher D. Mellinger) .pdf",
+        "sha256": "e461e548a719cd257209866468d600f7a53e51c21b630cda6556bac6f0840a80",
+        "bytes": 8978190
+      },
+      {
+        "file": "Translating-Texts-An-Introductory-Coursebook-on-Translation-and-Text-Formation-F.md",
+        "sha256": "a18222e798ae7e99ca539a30f5e24b6b03a2bc738cbe1dea8136ff19df06953d",
+        "bytes": 1070286
+      },
+      {
+        "file": "為神而辯：一部科學改寫宗教命運的歷史 = The Case for God What Religion Really Means (凱倫 · 阿姆斯壯 (Karen Armstrong) 著；朱怡康 譯).pdf",
+        "sha256": "3d4a3d713a94543f4779163247d0fec4fbe54d5eeac67299dea5b423a9f1870d",
+        "bytes": 6382936
+      }
+    ],
+    "distinct_books": 4,
+    "note": "Three Markdown companions are extraction derivatives, not additional books."
+  }
 }

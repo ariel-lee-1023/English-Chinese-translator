@@ -1,169 +1,156 @@
-# Multimodal Approaches to Chinese-English Translation and Interpreting — ed. Zhang Meifang & Feng Dezheng (William) (Routledge, 2021)
+# Multimodal Approaches to Chinese-English Translation and Interpreting — Zhang Meifang、Feng Dezheng (William) 編
 
-**Format**: md | **Sections**: 9 (introduction + 8 case-study chapters) | **Depth**: study | **Direction**: C↔E, mostly C→E outbound
+**Format**: md | **Sections**: 9（導論及八章研究） | **Depth**: study | **Direction**: 中英雙向，依交付媒介選讀
+
+**Source**: Routledge，2021 年。章名下列的是各章執筆者。以下 PDF 頁碼對應所附 Markdown 的頁面錨點，圖像的說明以章內轉錄表、圖說及分析文字為據。
 
 ## Mental Model (read first)
 
-A text rarely travels alone. Meaning is orchestrated across modes — language, image, typography, gesture, sound, layout — and translation therefore involves shifts not only *within* language but *between* modes. Two consequences follow. First, translation may move meaning across the mode boundary, provided the target mode actually carries the relevant function and the commission permits the change. A described editorial or subtitling intervention is not automatic permission to omit source wording or create an image. Second, paratext — covers, titles, blurbs, illustrations, design — frames reception **before** the body text is read, and is often where a translation does its most consequential work.
+一句台詞有時只在說「好」，可是說給誰聽、情願還是勉強，可能要聽音量、看站位，再把前後的應答連起來才明白。譯文若刪去一個稱謂，要看那一幕究竟還有什麼讓觀眾讀出身分關係。同一幕裡，看得出誰站著、誰坐著，卻未必聽得出另一種語言裡的挖苦。資訊可能由不同媒介分擔，也可能有一層只靠某個詞才成立。（導論，PDF 頁 17–21，第 1 章，PDF 頁 33–37、40–45、51–54。）
 
----
+比較時，把原句、對應譯句、聲畫或排版放回它們出現的地方。先認出材料呈現的行動，再看人物和讀者被放在什麼關係裡，最後看這些元素如何排成一個整體。一幅圖可以和文字談同一件事，卻採用不同焦點或態度。一群反覆出現的人物也可能承接原作跨章的修辭。可證明的是這個版本在這個位置做了什麼。若缺了相關畫格、原聲、封面或後續頁面，就不能用對該文類的想像代替材料。（導論，PDF 頁 19–23，第 2、3、5 章，PDF 頁 59–63、89–90、101–103、142–147。）
 
 ## Frameworks & Structure
 
-### Introduction — the two dominant approaches
+### 導論　怎樣讀出詞句以外的意思
 
-- **Mode** (Kress): a socially shaped and culturally given resource for making meaning. Two senses are current: (1) semiotic modes combined in a text or artefact — language, image, gesture, typography, graphics, icons, sound; (2) modes transmitted via **perceptual/sensory** channels — visual, auditory, haptic, olfactory, gustatory.
-- **Requirement on any mode**: to count as a mode, a resource must be able to represent (a) states, actions or events — **ideational**; (b) social relations among participants in a communicative act — **interpersonal**; and (c) both of these as internally and environmentally coherent texts — **textual**. These are Halliday's metafunctions extended beyond language.
-- **Multimodality**: the use of several semiotic modes in the design of a semiotic product or event; the resulting product or event is **multimodal discourse**.
-- **MDA (multimodal discourse analysis)** splits into **intrasemiotic** analysis (meaning-making within one mode) and **intersemiotic** analysis (interaction between modes). The latter is what translation studies needs.
-- **Two influential approaches**: the systemic-functional / social-semiotic approach (O'Toole; Kress & van Leeuwen) and the **conceptual metaphor** approach (Forceville). The volume draws on both.
-- **Why it matters methodologically**: describing multimodal texts on a semiotic basis replaces commonsensical terms like *evoke* with an analytic vocabulary — which is what lets a translator justify a decision about an image-dependent line rather than merely feeling it.
+Zhang Meifang、Feng Dezheng (William)，〈Multimodal approaches to Chinese-English translation and interpreting〉，PDF 頁 16–27。
 
-### Visual grammar (Kress & van Leeuwen) — the analytic core
+**先辨認可取得的材料。** 語言、手勢、圖像、字體、音樂和聲音都能在特定社會情境裡承擔意思。看或聽是取得訊息的感官途徑，同一途徑裡可以有多種不同材料。觀眾從螢幕上既看見字幕，也看見人物和畫面中的書信。隔著廣播聽見的則可能有說話、腳步和音樂。把它們全稱為「畫面暗示」或「聲音效果」，就說不出一項翻譯判斷究竟依據什麼。要辨別某處是台詞已經說明、語調使其變得特別，還是畫面給了另外一項資訊，須先能分別描述這些線索。（PDF 頁 17–20，並見第 1 章 PDF 頁 32–37。）
 
-Grammar here is not rules for correct sentences but **resources for meaning-making**, extended from language to images. Three meanings:
+**敘事畫面和概念畫面。** 有些圖像把人物、物件連成正在發生的行動，動作或視線的方向會指出誰在做、朝誰去、對什麼產生反應。另一些畫面用並排、局部與整體、具有象徵意味的物件，呈現分類、構造和性質。若把解剖圖的分組讀成事件先後，或把兩人並排理解為兩人互相對話，圖說就會增添原圖沒有的關係。看圖時可先辨識參與者、動作的方向及周圍環境，再問這是一幅交代事件的圖，還是一組讓讀者比較、辨識或分類的元素。同一畫面也可以讓幾種關係並存。（PDF 頁 19–21。）
 
-**1. Representational meaning — what is depicted**
-- **Narrative processes**: participants related through the unfolding of actions and events, processes of change — walking, playing, driving, laughing, crying.
-- **Conceptual processes**: participants related through generalised, stable, timeless essence.
-  - *Classificational* — taxonomic relations (books arranged on a library shelf).
-  - *Analytical* — part-whole relations (body parts labelled in a biology textbook).
-  - *Symbolic* — symbolic relations (a cross standing for Christianity).
+**人物如何面對觀看者。** 直視鏡頭的人彷彿在向觀眾有所要求，視線移開的人則常成為觀眾觀察的對象。近景、遠景讓臉部表情或整個人物佔據不同空間，也讓社會距離讀來不同。水平角度影響觀眾感到在場參與還是從旁看，垂直角度可能影響誰顯得有力。這些關係屬於畫面如何安排觀看位置。只能看見側臉的遠景，足以說明讀者被放在較遠的位置，通常不足以獨立證明人物心中有某種意圖。若要解讀羞怯、蔑視、悲傷或服從，還須看人物所處情境、動作、對白和前後反應。（PDF 頁 20–21，第 1、2、4 章，PDF 頁 40–43、66–70、108–114。）
 
-**2. Interactive meaning — the image's relation to the viewer**
-- **Contact**: whether human participants engage viewers, mainly through **gaze**. A returned gaze demands; an averted gaze offers.
-- **Social distance**: constructed by shot distance. Long shot = distant relation; close shot = intimate.
-- **Attitude**:
-  - *Involvement* via the horizontal angle — **frontal** angle maximally involves the viewer; **oblique** angle depicts participants as others or strangers.
-  - *Power* via the vertical angle — **high angle** symbolises the viewer's power over what is shown; **low angle** symbolises the depicted participant's power over the viewer.
-- **Modality** (added in the picturebook chapter's four-element version): judgments about the reliability or credibility of visual messages.
+**構圖如何安排閱讀。** 置中、置頂、靠邊、分欄會讓元素出現在不同的位置。大小、焦點、色彩反差使某些元素特別醒目，框線、間距與背景使原本分開的項目相連，也可以讓相鄰內容顯得各自獨立。稱一個元素「突出」時，至少能指出是放大、清楚、顏色鮮明、居中，還是因與周圍留出距離而引人注意。版面上的優先順序也不一定是故事中的重要順序，封面最顯眼的字有時是推薦語，書中關鍵的詞反而排得很小。圖說、題名、正文和廣告用語各由誰發出，得連同它們出現的位置閱讀。（PDF 頁 20–21，第 2、5 章，PDF 頁 60–62、66–72、147、154–158。）
 
-**3. Compositional meaning — how it is arranged**
-- **Information value**: the placement of elements — centre or margin, top or bottom, left or right.
-- **Salience**: how some elements are made more eye-catching and conspicuous than others, through **size, sharpness of focus, and colour contrast**.
-- **Framing**: the disconnection and connection of different visual elements.
+**隱喻有時在圖文交界才成立。** 某一概念可藉另一組經驗來理解。畫面可直接合併兩種物件、並排比較，或藉周圍環境使一件物品占據通常應由另一件物品出現的位置。遇到這類圖文組合，要分辨借來的是物件形狀、用途、一段旅程的方向，還是一段人際關係。只在圖說中找與物件同名的字，往往會漏掉兩者如何相聯。反過來，認得某個物件也不能證明作者要傳達所有常見聯想。在實際跨媒介比較中，需要對準共同的概念關係，並保留哪一部分只出現在文字或畫面的區別。（PDF 頁 21–24，第 6 章，PDF 頁 166–171。）
 
-**Translator's use**: this framework is applied across the volume to translated picturebooks, TV shows, book covers and city promotional materials. For a working translator its value is diagnostic — it tells you *which* visual property a line of text is leaning on, so you know what the translation must preserve.
+### 第 1 章　字幕如何讓看得見、聽得到和必須讀出的意思互相承接
 
-### Ch. 1 — Intersemiotic shifts in subtitling (Chinese costume drama)
+Qian Hong (Sunny)、Feng Dezheng (William)，〈Intersemiotic shifts in the translation of Chinese costume drama subtitles〉，PDF 頁 31–55。
 
-Starting point is Delabastita's model of semiotic shifts across codes, derived from classical rhetoric, in which audiovisual texts transfer meaning through combinations of verbal (linguistic and para-linguistic), narrative, vestimentary, moral and cinematic signs:
+**從同一個場景開始。** 原語台詞進入字幕時，會從有聲、有節奏的說話變成畫面上的書寫。兩邊可用的手段不一樣。比較時把片段編號、截圖、圖中動作和說話的音量、音高、語速分開記，再與實際字幕一起讀。這樣才看得出被省去的是一個字、一種情緒，還是同時已由動作表明的關係。動作太快時，一張截圖甚至不能兼顧字幕與動作的前後，需用連續畫面理解。五種處理方式來自《甄嬛傳》個案。不同片種、說話者和觀眾是否會用同樣頻率，該材料無法決定。（§2–4，PDF 頁 32–38、42。）
 
-| Delabastita's shift | Description |
-|---|---|
-| **Adiectio** (Addition) | The translation incorporates additional signs — new images, sounds, dialogue or spoken comments |
-| **Detractio** (Omission) | The translation reduces the verbal and non-verbal semiotics of the source |
-| **Substitutio** (Substitution) | One sign is replaced by a more or less equivalent one from a different code, possibly a partial substitution of visual/non-verbal signs by verbal signs on the visual channel |
+**增補。** 字面多出一個稱呼，不一定多造了一個關係。太監應華妃吩咐的實例中，原來的單字答話帶宮廷身分意味，他同時低頭，聲音低、答得快。英文字幕補出對對方的敬稱，使不熟悉原稱法的觀眾仍可辨別雙方位置。「向上司敬禮的士兵」是本章前面為解釋模型而舉的示意，這裡的實際人物、動作、性別和稱謂均由該鏡頭及上下文決定。若只能辨出恭敬，卻沒有線索判明官位或性別，具體稱謂就不能由這個例子直接借來。標點也是增補的一種，突出的驚疑、喊叫或悲憤可以透過句末標點留下痕跡，但普通的陳述未必需要加強。框架裡的士兵回答「是」，示意字幕用 “Yes, sir.”。劇裡太監回答「嗻」，字幕用 “Yes, my lady.”。兩句英文都保留上下關係，但敬稱要隨受話者改變。若只取前例當成「嗻」的固定英譯，觀眾連受話者是誰都會認錯。（§3、§4.2，PDF 頁 34–41。）
 
-**The chapter's revised five-type model** (Substitutio dropped as unattested in the data; Latin terms replaced with the usual translation-studies English; three types added):
+**省略。** 用來宣布皇后抵達的詞含有到場和尊位兩層。畫面可見轎子經過、眾人低頭跪迎，拉長的通報聲也可聽見，英文字幕便可將有限空間留給稱謂和宣布的氣勢。此處能少寫一個移動動詞，依賴的是同一刻確有抵達可看見。另一案中，向皇帝道賀的皇后用自謙的身分稱謂。她的姿勢、站立的位置和皇帝的坐姿表明兩人關係，英文字幕保留道賀與對皇帝的敬稱，沒有逐字說出她怎麼自稱。這兩例省略的根據各有不同。前者的動作可在現場看見，後者的人際位置靠幾項線索合在一起才讀得出來。（§4.3，PDF 頁 41–43。）
 
-1. **Addition**
-   - Add **punctuation marks** to transmit meaning carried by speech para-verbal modes in the source. A speaker's pitch rising in outrage is a meaning-bearing feature; an **exclamation mark** can carry it into the subtitle.
-   - Add **addressing terms** to show interpersonal relations that the source conveys non-verbally. A soldier's bare 「是」, delivered standing upright and saluting, becomes *"Yes, sir."* — the *sir* is an addition contextualised by the gesture.
-2. **Omission** — omit culturally connoted expressions or addressing terms **because the accompanying settings already transmit the omitted meaning**. A humbling self-designation used in greeting a superior is dropped in English because the accompanying **bow** already indicates the status difference and the deference.
-3. **Omission + Addition** (the compound move, three sub-types)
-   - Omit **modal particles** and add punctuation carrying the meaning of those particles plus the para-verbal delivery.
-   - Omit modal particles and add **verbal** material carrying what the particles and the non-verbal modes conveyed.
-   - Omit **repetition** and add punctuation carrying what the repetition conveyed.
-4. **Compensation**
-   - Explain meanings **verbally** in the target text where cultural connotations sit in either the verbal or the visual mode.
-   - Compensate translational cultural loss **with an image**.
-5. **Typographic Transformation** — **italicise** to differentiate inner monologue or on-screen written text from regular spoken subtitle.
+**刪減兼增補。** 有些中文語氣詞讓一句話帶有譏諷、訴苦或懇求。英文有時無法照詞數對應，卻能透過標點、句型或有實義的字把強度做出來。責怪對方太聽別人的話時，表情、口氣和句末語氣詞共同使句子帶刺。英譯可以用感嘆的句形承接。皇后訴說自己有多痛苦時，只去掉原句反覆出現的語氣詞，可能把竭力自辯變成平靜陳述，字幕可另以表示強調的詞補回。若求饒者反覆說同一請求，跪姿、發顫和急促語速也在承擔恐懼。當文字因篇幅壓縮，先查這種強度是否還有著落，再決定適當手段。沒有一個標點能逐次替代所有「啊」「吧」「呢」。（§4.4、§5.1，PDF 頁 44–47、51–53。）
 
-**Every one of these shifts involves non-verbal participation** — para-verbal speech features, punctuation marks, or images. That is the point: subtitling is not compressed translation, it is redistribution of meaning across available channels.
+**補償。** 補償關心的是原本依賴文化習慣的意思如何到達觀眾。宮廷中以喜事間指懷孕，若英譯只留下愉快的字面意思，觀眾可能不明白接下來為何要求照料。字幕可以直接表明懷孕，把照護的理由交代清楚，仍讓說話者的笑容和溫和語氣保有原來姿態。另一幕御醫以謙稱自稱，英文換成第一人稱後，跪在床邊、與病人之間的距離、低頭和低聲作答，有助維持尊卑。前者由語言補出文化詞的所指，後者則靠聲畫保住代名詞容納不下的部分。能看到角色在場，與能看出那個特定文化詞所指為何，是兩種不同的證據。（§4.5，PDF 頁 47–49。）
 
-### Ch. 2 — Paratexts in bilingual picturebooks (Mulan)
+**字體變換。** 觀眾聽原聲時，可能立刻辨出一段畫外音是內心獨白，或是有人在讀文書。字幕一律排成相同字體後，這兩者和面對面說話可能十分相像。劇中角色望月時閉著嘴，聲音卻表達他的思念，斜體使英語讀者辨認內心話，避免誤以為心上人聽得見。另一幕是朗讀詔書，聲音莊重、畫面和文字的性質又不同。字體在這裡標的是話語的來源，沒有表示某個字較大聲或特別重要。若交件媒介不顯示原來的字體區別，原例用斜體得到的效果也就不能直接假定會保留。（§4.6、§5.1，PDF 頁 49–53。）
 
-- **Paratext** (Genette): a zone between text and off-text — not only of transition but of **transaction**; a privileged place of a pragmatics and a strategy, of an influence at the service of a better reception of the text and a more pertinent reading of it. Paratexts have spatial, temporal, substantial, pragmatic and functional characteristics; their function is to make the text present, to ensure its presence in the world and its reception and consumption in the form of a book.
-- **Peritext vs epitext**: **peritext** = elements within the same volume — front covers, titles, authorial names, prefaces, notes. **Epitext** = more distant elements outside the book — interviews, conversations, letters, diaries.
-- **Pellatt's broader definition, used here**: paratext is any material additional to, appended to, or external to the core text, with functions of explaining, defining, instructing, supporting, adding background information, or carrying the relevant opinions and attitudes of scholars, translators and reviewers — the **layers of packaging that initially protect and gradually reveal the essence of the packaged item**.
-- **Picturebook paratext inventory**: footnote/endnote, preface/foreword, introduction, afterword, index, title and subtitle, front and back cover, illustration, blurb on dust jacket and flap, frontispiece, dust jacket design, endpaper design, title page design, **font**, **page layout**.
-- **Two agencies, two readings** — the chapter's most useful distinction for a translator:
-  - Notes, prefaces, introductions and afterwords **reveal translators' preferences and strategies** — where they state their views, and where they supply social, historical or cultural background. Prefacing and footnoting can even be a tool for opposing cultural hegemony or foregrounding gender identity.
-  - Covers, illustrations, blurbs and jacket design are usually controlled by **patrons or publishing agencies**, so they tell you about the production and reception conditions of the translated work rather than about the translator.
-- **Practical rule**: when you are asked to translate "the book", establish which paratextual elements are within your remit and which are the publisher's. Your title may not survive; your footnotes may.
+**有畫面仍可能漏譯。** 在一場人物悲慟而竭力自辯的戲，臉部扭曲、聲音很高，配上了情緒強烈的句末語氣。英語字幕如果只交代事情發生了，便可能和同時看到、聽到的表現拉開距離。研究中的這處反例說明，原聲對原語觀眾有效的方式，未必等量傳達給不了解其語言與說話習慣的觀眾。也不能反過來把所有喊話都加同樣的驚嘆號。問話人的困惑、被激怒、難過和反諷有時用的是相近的音量。要聽說話之前發生了什麼、說給誰聽、對方怎麼回應，再判斷何種英語句式或標點能承受相應語氣。（§4.2、§5.1–5.2，PDF 頁 39–41、51–54。）
 
-### Ch. 3 — Intersemiotic translation of rhetorical figures in *The Art of War*
+### 第 2 章　雙語繪本裡，封面、內頁和註解各提示什麼
 
-**Author and locator:** Luo Tian (Kevin), pp. 66–89; especially §2.4, §3.2 and the concluding discussion. This chapter supplies a different model from Chapter 1's subtitle shifts; keep the two inventories distinct.
+Chen Xi (Janet)，〈A multimodal study of paratexts in bilingual picturebooks on Mulan〉，PDF 頁 58–78。
 
-- **Rhetorical figure (RF):** a patterned deviation from expectation that carries expressive or persuasive effect beyond literal statement. Recognize the effect before equating the words with the picture.
-- **Three dimensions:** (1) **semiotic resource**, such as words, sounds, shapes or colors; (2) **logic-semantic relation**, categorized as identity, similarity, difference, opposition or negation; (3) **deviational operation**, categorized as juxtaposition, suppression, substitution, destabilization or fusion.
-- **Operations:** juxtaposition places units together, enabling parallelism/anaphora; suppression leaves an inferable unit unexpressed; substitution replaces one unit with another; destabilization disrupts order or scale; fusion conjoins units so their interaction carries the effect. These are analytic categories, not instructions to alter a user's media.
-- **Four transfer strategies:** **equivalence** retains a counterpart figure across modes; **replacement** uses another type of figure for a related effect; **omission** removes a figure or renders it plainly; **addition** introduces a figure absent from the source. Distinguish the disappearance of wording from the disappearance of its rhetorical function.
-- **Method:** align source sentence, target sentence and visual episode; where the mapping is not one-to-one, prioritize the episode. Identify the source RF in all three dimensions, identify its target realization, then compare rather than inferring a shift from one side alone.
-- **Boundary:** visual resources do not necessarily reproduce phonetic rhyme or alliteration; abstract and concrete concepts may be easy to juxtapose verbally but hard to draw. The case establishes both transfer possibilities and failures. Do not claim that an image automatically compensates every verbal loss.
-- **Use for this skill:** preserve parallelism, antithesis, contrast or irony where it is doing work. With actual accompanying visuals, check whether the figure remains in the words, moves to the image, changes type or is absent. Without those visuals, translate the textual effect and do not invent an intersemiotic equivalence.
+**把正文和引導讀者進入正文的材料分開。** 書名、副標、封面、跨頁文字、註解、前言、後記、字體和內外封面，都可能在讀者接觸故事之前先引出一種解讀。研究比較四本木蘭雙語繪本，先比中文與英譯，再讀封面如何安排人物，最後看兩者如何合用。引導讀者認識文化背景的註解可能揭示譯者的選擇。封面如何分配視覺位置、選哪種圖像面向哪群讀者，則常與畫家、出版機構或整個製作團隊有關。若出版流程未交代由誰決定，不能只憑封面效果就把立場歸給正文敘述者或譯者。（§2–3、§6，PDF 頁 59–63、75–77。）
 
-### Chs. 4–5 — Reshaping a figure; book covers as interpretation
+**同一背景資訊可以在不同位置出現。** 木蘭回家後恢復女裝的場景涉及髮式及面部裝飾。某一版本用腳註交代英語讀者可能不知道的妝飾習俗，使詩行仍能簡短，較詳盡背景可另讀。在戰地守夜的例子裡，註釋解釋夜間報時之物及其用途，幫助讀者把聽見的聲音放回當時的生活環境。另一本繪本將較長的歷史說明集中於書末，涉及時代、族群和木蘭傳說形成的脈絡。這兩個位置對閱讀節奏的影響不同：腳註連回具體字詞，書末說明則解釋整個版本所採的背景。若把史註的推論挪到木蘭自己嘴裡，說話者和確定程度都會改變。（§4，PDF 頁 63–66。）
 
-- Heroic image reconstruction (Monkey King) and the visual re-presentation of a canonical Western text in Chinese editions (Hamlet covers) both demonstrate that **the same narrative acquires different interpersonal positioning through visual choice alone**.
-- Observed pattern worth carrying into practice: participants shown **without eye contact with the viewer and in long shot** are positioned as objects of contemplation rather than as figures addressing the reader — a distance the accompanying blurb or caption can either reinforce or contradict.
-- **Interpret disagreement before repairing it:** differing verbal and visual perspectives can create irony, tension or an intended audience relationship. Diagnose accidental contradiction separately; text translation does not authorize redesigning the cover.
+**辨認一張圖按哪一段文字才讀得通。** 某一版本的導言談傳統詩畫，內頁再配小幅畫例，使讀者能一邊看、一邊了解它在介紹哪種美術傳統。有的環襯將器物、壁畫、碑刻等歷史材料排在一起，透過位置和短說明交代來源。這些圖像和文字介紹的是版本採用的文化與美術背景，未必逐一屬於木蘭故事中發生的事件。若把介紹歷史實物的圖注誤當敘事，讀者會以為木蘭曾見過圖上的每件物品。若只把它們當裝飾，又會漏掉圖片補足文字的教育功能。翻譯時要能辨認同一頁哪個標籤屬於哪個小圖，周邊圖與主圖的說明是否在談同一件事。（§4–5，PDF 頁 65–73。）
 
-### Ch. 6 — Metaphor across modes (Belt and Road discourse)
+**封面人物也有觀點。** 一幅遠景中的木蘭穿著戰士服裝、頭髮掩在頭盔下，只能看見側面。這樣的畫面讓讀者遠觀她的軍人身分，難以從臉部細看表情或女性特徵。另一版本用不同顏色、題名的排列和反覆出現的裝飾，讓封面與內頁互相呼應。若封底短詩已交代為父從軍的動機，它是在與正面圖像共同引介人物。只靠正面服裝不能直接寫出這一動機，反過來也不能因短詩表達親情，就將任何姿勢解讀為孝順。題名、短詩、人物位置與封底推薦標誌是不同的發話位置，其訊息強度和所指都要各自核對。（§5–6，PDF 頁 66–77。）
 
-- **Core idea**: conceptual metaphors in political discourse can be translated **from the verbal mode into the visual mode** to suit a different communicational context.
-- **Function of the source metaphors**: increasing persuasive effect by **de-politicising the framing** of the initiative and arousing global awareness of a cooperative plan.
-- **The four techniques observed** when the metaphors were relocated into a mini-documentary: **literal translation, selection, rearrangement, and foregrounding**.
-- **Causes of the shift**: changed contextual factors and socio-political constraints — not linguistic difficulty.
-- **Practical consequence**: in political and promotional material, a metaphor that disappears from the words has often *moved*, not died. Check whether the visual is now carrying it before you decide the translation has lost something.
+### 第 3 章　從原文修辭追到漫畫分鏡
 
-### Ch. 7 — Corpus-assisted multimodal analysis of promotional material
+Luo Tian (Kevin)，〈Intersemiotic translation of rhetorical figures: a case study of the multimodal translation of The Art of War〉，PDF 頁 81–104。
 
-- Combines corpus analysis of the verbal layer with multimodal analysis of the visual layer for city and event promotion — the methodological bridge between this volume and corpus-based genre work.
-- **Method and boundary (§4, pp. 175–176):** pair verbal frequency/concordance and transitivity analysis with timestamped video analysis. The chapter supplements static visual grammar with Baldry and Thibault's micro/macro transcription because static-image categories alone cannot capture dynamic video. Shared themes can coexist with mode-specific emphases; a frequency/salience mismatch is not automatically incoherence. This case concerns selected official Macao promotional material, not every tourism genre.
+修辭有時靠相同開頭、相近句法或相反意思打破讀者預期。讀漫畫譯本時，先辨三個層次。用了哪些資源，例如語音、詞、線條、顏色或物件。這些資源之間形成相同、相近、相異、對立還是否定關係，它們透過並置、省去一項、替換、改變尺度或次序，還是融合而起作用。有共同題材不足以構成相同修辭。兩句話成對揭出矛盾，配圖只畫出人物所處的環境，即使圖的內容正確，原先的對比或反常關係仍可能沒有呈現。（§2–3，PDF 頁 81–90。）
 
-### Ch. 8 — Non-verbal paralanguage in consecutive interpreting (the one empirical study)
+**對齊單位決定能看見什麼。** 先把原文、譯作中的詞句和相應分鏡對齊，再分別找出原文的文字修辭與譯作中的視覺修辭。對應可能是一句對一幕、數句合在一幕，或一句展開成多幕。後兩種情況要以分鏡片段為單位。若只逐字對圖像找同名物件，可能把文字轉移成畫面的部分判為漏譯。若從一格裡看見一對人物就宣稱全篇還在用原來的排比，又會把偶然的相似放大為文本結構。譯者新增的說明文字、橫跨數格的反覆與單幅圖的特徵都應分開辨明。（§2.4、§3.1–3.2，PDF 頁 86–90。）
 
-- **Setup**: a videotaped mock conference with one speaker and nine qualified student interpreters; analysis of the speaker's verbal speech and paralanguage, the interpreters' gaze, and their output. Framework: SFL plus Martin & Zappavigna's social-semiotic account of paralanguage; focus on **interpersonal meaning**.
-- **Theoretical basis**: process models of interpreting explicitly recognise multimodal input from verbal and non-verbal channels — intonation, facial expression, gesture and other visual means — and hold that interpreters must process acoustic and visual signs **together** to transfer the speaker's intended meaning. Context is what is "with the text" and goes beyond what is said and written to the total environment in which a text unfolds.
-- **Finding**: the selected comparisons suggest that non-verbal para-linguistic elements can facilitate rendition. Interpreters with **more frequent eye contact with the speaker during the input stage presented meaning more accurately and more completely** than those without.
-- **Counterexample and limits (discussion, pp. 213–214):** the low-gaze case slightly outperformed the middle-gaze case, and some meaning was recovered without gaze. This prevents a simple dose-response or causal rule. **Honest limits stated by the authors**: the exact relationship between capturing paralanguage and interpersonal meaning transfer in output **remains to be explored**; the sample is small and single-experiment; prosodic features and further process variables were not modelled. Treat the finding as directionally supported, not established.
-- **Implication**: an interpreter's visual access to the speaker is a working condition, not a courtesy — relevant to booth placement, remote-interpreting setups, and professional guidelines.
+**四種結果。** 對等是找到對應的同類修辭，例如前後畫格仍用相似結構構成排比。替換是保有某種力量卻改用另一種修辭，例如文字原有對稱，畫面改以極度懸殊的尺寸表現兩方的關係。省略指該修辭未再出現，內容仍可能用平直的文字說出。增補則是圖像產生原文沒有的修辭。這四項辨別針對修辭前後怎麼變，不等於第一章字幕的五種處理。字幕可能少一個稱謂而由姿勢承接尊卑。畫面可能已保有事件大意，卻沒有承接原句的對仗。兩種研究問的問題不同。（§3.2、§4，PDF 頁 89–103。）
 
----
+**辨得出事物，還要辨得出它們之間的關係。** 本章一例將表面混亂與內在秩序等概念成對並列，三組句子長度相近，各自含有看似矛盾的狀態。漫畫雖能畫出混亂的隊伍，若沒有呈現另一面，也沒有對應的三組排列，就只使讀者看見混亂。此時可分別指出原句的悖論與排比都沒有可指認的圖像對應。另一些原句反覆某一引語標記，漫畫則在多章反覆畫出同一形象。這項對應的證據來自各章圖像之間的比較，內容即使沒有逐字保留，反覆出場的構造仍有去處。只有其中一頁時，只能觀察該頁有人物，無法判定整本書是否規律反覆。（§4.2、§4.5，PDF 頁 92–94、101–103。）
 
-## Worked Example (study depth)
+### 第 4 章　畫面相同，配音仍然能改變人物的動機
 
-**Constructed synthesis of Chapter 1's separate cases, not a verbatim single source scene. Task:** subtitle a costume-drama exchange in which a subordinate greets a superior with an elaborate self-deprecating formula while bowing, and the superior replies with a curt monosyllable delivered at high pitch, followed by a modal particle.
+Wang Hui (Wanda)、Li Xiaowei，〈Reshaping the heroic image of Monkey King via multimodality: a hero is back〉，PDF 頁 106–137。
 
-**Bottom-up subtitle**: renders the self-deprecating formula in full, glosses the status term, translates the monosyllable flatly, and drops the particle as untranslatable. Result: a subtitle that is too long to read in the available time, redundant against the picture, and interpersonally flat.
+動畫配音不只受台詞長度影響。這個個案取中文與英語配音，對照角色說出的動作或狀態、否定的範圍、語氣和聲音變化，再讀同一鏡頭留下哪些姿勢和表情。音軌中的語言和非詞語成分可以分開聽，音量變大、音高升起、音域變寬、尾音發顫、吐氣或突然收聲，效果各不相同。沒有聲音時，一張人物張嘴的圖只能證明口部動作，不能替聲音提供音高或篤定程度。反過來，聽到同樣的輕聲，也不能推定兩種語言說出了同樣的態度。（§2–3，PDF 頁 107–112。）
 
-**Intersemiotic procedure:**
+救不回孩子的段落把「能力」與「意願」的差異顯得很清楚。中文版的孫悟空一再表示自己辦不到，背景是他的能力尚受限制。緊接著，小和尚繼續懇求，他反覆喊出同一句，音量升高。這既反映被追問的不耐煩，也讓原先無力的感受延續。相應英語台詞轉而將孩子的處境說成不在自己責任之內，下一步又談到要走自己的路。話語仍然可以搭配失望的臉孔和轉身的動作，然而觀眾得到的解釋，已從能力受阻移向不願承擔。以「整幕仍大致說得通」來驗收，便會漏掉這一層人物動機的轉變。（§4.1–4.2，PDF 頁 110–117。）
 
-1. **Inventory what each mode is already carrying.** The bow carries status differential and deference. The high pitch carries the superior's irritation. The modal particle carries the same attitudinal colouring the pitch does. The costume and setting carry period.
-2. **Apply Omission where a non-verbal mode duplicates the verbal.** The humbling self-designation goes, only if the bow is actually visible to the target audience and its deferential function is sufficiently legible in this context. Cultural interpretation and accessibility cannot be assumed. If that condition fails, retain a verbal cue.
-3. **Apply Addition where a source mode has no target-language home.** The para-verbal pitch has no lexical slot in English; an **exclamation mark** gives it one. Interpersonal relations conveyed by the salute get a lexical anchor: *sir*.
-4. **Apply Omission + Addition to the particle.** The particle is dropped and its attitudinal load is absorbed by the punctuation already added — one meaning, one carrier, no residue.
-5. **Apply Typographic Transformation if needed.** Had the same speaker's inner thought followed, italics would mark it off from spoken subtitle.
-6. **Apply Compensation only for what is genuinely stranded** — a cultural connotation carried by neither the picture nor available punctuation. Verbal explanation is one option; an image is another where production allows.
-7. **Check the result against the frame.** The subtitle is now shorter, the interpersonal relationship is legible, and nothing on screen is being narrated back to the viewer in words.
+讀聲畫的先後也要留心。同一句在受激將、拒絕、獨自低語和終於下定決心的幾個時刻，音量和節奏會轉變，而旁觀者是否聽得見，也會影響它是給誰的回應。畫面裡孫悟空浸在水中背向觀眾，接著鏡頭接近，他閉眼、嘴角繃緊。中文一再回到不能出手的難處，英文版本在幾處改成不想牽涉其中。任一個鏡頭看來都可能和兩種理解相容，連讀反覆的措辭和後面的轉折，才看得出兩版各自鋪成了什麼弧線。只比最後他確實決定救人，不能證明一路上的責任感、痛苦或抉擇都維持相同。（§4.3–4.8，PDF 頁 117–135。）
 
-**The general lesson**: in multimodal translation, the question is never only "what does this say?" but "**which mode should carry this in the target, given what the other modes are already doing?**"
+稱呼和命令也有前後關係。衝突時對同行者的喝止帶有辱罵，臉部緊繃和音量都加重了那句話。到決定一起出發時，稱呼又顯出熟悉，中文命令短促有力，英文把要救孩子的意圖說得更明白。兩版都能令觀眾理解角色已轉而行動，卻用不同方式交代是誰提起此事、彼此多親近，以及原要聽者從哪裡推知行動目的。校對配音稿或從成片抽出的字幕，須把同一句的主詞、行為和情態與此前幾處人際線索比較。畫面可保住最後的行動方向，不能替一句「不願」保住另一句「不能」的語意。（§4.4–5，PDF 頁 120–136。）
 
----
+### 第 5 章　封面上的書名、人物與宣傳文字怎麼分工
+
+Xie Guixia (Rosie)，〈“Dis”covering Hamlet in China: a case analysis of book covers of the Chinese Hamlet〉，PDF 頁 139–160。
+
+《哈姆雷特》不同中譯本的封面替同一齣戲安排了不同的入口。研究從各版本中選出七十款封面，重印而沿用同一設計者不再重複計次。這樣取樣所能顯示的是可區分的設計及其分布。同一封面曾印行多少本、多少讀者確實形成某種看法，不能從出現款數直接推出。分析先要能認出圖中人物究竟是作者莎士比亞、劇中哈姆雷特，還是未具名的人物或一般象徵。題名和作者名旁放一幅肖像時，直接把最近的名字接給圖中人物，會把介紹經典作家的封面錯讀為描畫主角。（§3–4，PDF 頁 142–152。）
+
+**釐清、增添、限定。** 書名和圖像可以各自獨立、彼此補充，也可能有一方附屬於另一方。在意思上，一項可以把另一項所指的範圍具體化，補充另一項沒有說出的相關內容，或限定它發生在什麼環境。樣本中，舞台上的演員剪影替書名補出「這是一齣戲」的線索。城堡圖像可以交代故事可能發生的地點。若把圖裡的空間線索譯成作品的確切歷史斷言，便提高了確定性。有些圖像純為喚起作者或作品周圍的文化聯想，並不等於某個場景的插圖。沒有相應文本時，不能把圖中人物的當下動作當作原作某句台詞的內容。（§3.1、§4.2，PDF 頁 142–146、149–152。）
+
+**畫中人對讀者的態度，和故事裡對另一角色的態度有別。** 某些封面把哈姆雷特畫成遠景中的人物，沒有直視觀看者。就圖像與讀者的關係而言，此種安排較像邀請觀察，非直接搭話。若用這一點推論哈姆雷特對劇中某人很冷淡，便跨過了證據所及的層次。遠近和角度還可彼此配合，遠景使人難以辨清表情，正面或側面則決定讀者是否彷彿參與其處境。同樣由上往下看的兩幅圖，畫中人正在做什麼、是否與觀者眼神相接，仍有可能不同。借用圖像檢查人稱、敬稱或情緒時，要先確定關係的兩端各是誰。（§3.2、§4.2，PDF 頁 145–146、152–154。）
+
+**題名最大未必是唯一主角。** 書名、作者名、出版社資訊和推薦文字可以透過大小、顏色和上下位置改變顯著程度。有的封面將適合中小學生閱讀之類的宣傳語放大，讀者先接觸的是這個版本被推給誰，再認出作品。另一些只靠文字和少量裝飾，使作品顯得莊重。較晚的封面中可以同時見到高度商業化和維持簡潔的設計。校對封面文字時，版本推薦、出版方宣傳和作品名稱須維持各自的來歷，無法因字大或緊貼書名就把推薦語連成正式副標題。文類判斷也以該款封面為準，不能反推劇本正文已經改寫成輕小說或學校教材。（§3.3、§4–5，PDF 頁 147–148、154–159。）
+
+### 第 6 章　短片把演說裡的隱喻帶到何處
+
+Zhang Xiaoyu (Heather)，〈Belt and Road Initiatives in texts and images: a critical perspective on intersemiotic translation of metaphors〉，PDF 頁 163–181。
+
+比較的兩端不是同一段話的雙語逐字稿。文字材料是七篇不同場合的演說，影像材料是稍後發布、重新編排成六分鐘的宣傳短片。先辨認原文用哪種熟悉經驗來說明抽象政策，再查短片哪一個鏡頭和旁白合在一起構成對應。若僅因短片少了某個句子就說譯者漏譯，便忽略它已換了媒介、交際對象和篇幅。若因短片多了一幅引人注目的圖像，就認定演說原句也那樣強烈，同樣把兩端的選擇混在一起。文獻將詞句、隱喻所連結的概念，以及產製文本的社會場合分層比較。（§3–5，PDF 頁 165–171。）
+
+**四種對應根據概念怎麼變。** 原來的隱喻大致照樣可見，是直接呈現（literal translation）。選取（selection）涉及哪些原有意象在取捨後根本沒有進入影片。凸顯（foregrounding）是兩者仍屬同一概念關係，卻突顯該關係裡不同面向。重新安排（rearrangement）則換了用來表達的隱喻架構。這些差別無法只靠清點名詞判定。畫面照字面出現「路」，未必已經承接演說所說的同行、方向、風險或進展。原文說出成就有如成果，影片可能不用植物，但仍藉另一個有組織的意象說明成就。對照時要看具體物件和它被放在哪個語境裡。（§4–6，PDF 頁 167–178。）
+
+**相同概念不保證相同重點。** 航行的成語可以著重同船者需要合作、遭遇困難時互相幫忙、是否順利，或參與者彼此競逐。演說即使用到同一組船和水的詞，也可能正是否定事情會一帆風順。沒有讀出那個否定，配上順暢前行的譯詞，便抹去原來講者面對困難的態度。影片中的一組運動與兒童鏡頭則使人際往來可見，也帶進青春與年齡的突出意味。原先把國家擬人成保護者、建造者或帶有焦慮情緒的個體，並未因此一併出現在畫面。只能說兩版仍可用人來理解國與國的互動，不能說所有屬性完整移轉。（§6.1–6.2，PDF 頁 171–176。）
+
+**看旁白如何把一幅圖接回主題。** 演說用植物結果來講合作取得成果。短片相應處讓人物在尺寸誇張的俄羅斯套娃旁出現。玩偶本身可讓人想到特定文化，與合作項目的關係還需文字協助辨認。圖像的分量和誇張效果在影片裡很強，卻不能據此翻回去，把先前演說也改成談玩具。與現場聽眾對話的演說，和在網路向一般觀眾播放的短片，有不同的時間、目的與人際距離，它們提供解釋差異的背景。由作品可直接指出選了哪個物件、哪個比喻沒有重現，至於決策者的動機，章內提出的是有條件的解釋。（§6.3–8，PDF 頁 176–181。）
+
+### 第 7 章　活動新聞稿和宣傳片的重點怎麼比較
+
+Lam Sut I (Michelle)、Lei Sao San (Susann)，〈A corpus-assisted multimodal approach to tourism promotional materials of Macao〉，PDF 頁 183–205。
+
+澳門的節慶案例包含電影節、光影節和農曆新年巡遊，材料選自三年間的記者會新聞稿與官方宣傳影片。新聞稿對記者交代何時何地有何活動，影片面向可能到場的人，會讓觀眾藉人物、燈光、動作和情境體會參加的感受。兩端都有藝術文化、歡樂、活力等主題，卻未必讓相同的人或物成為句子及畫面的中心。校對若混淆了宣傳片和記者會資料，就可能將片中邀請觀眾想像的生活經驗寫成主辦單位保證會發生的事件，或把新聞稿本有的時間和地點當作無關緊要的背景。（§2–4、§5.3–6，PDF 頁 185–191、201–204。）
+
+**文字有詞頻，也有句子角色。** 將不同年度的文字分別看，可以找出哪些字反覆出現、哪些特定年份更顯著。還須逐句看是主辦方做了什麼、活動提供了什麼、觀眾獲得何種參與機會。某字出現多，只能提示相關主題值得查，不能逕自把它當宣傳口號。例如受邀參與者成為句子裡動作的主詞，與活動主辦方在句首介紹活動內容，會把讀者帶向不同位置。只核對名詞是否出現在字幕而略去動詞及參與角色，可能複製了詞彙卻漏譯了對觀眾的邀請。（§4、§5.1，PDF 頁 190–194。）
+
+**影片要按時間和動作對齊。** 靜態構圖可分析單幅影像的位置和視線，但一句字幕可能橫跨鏡頭轉換，人物的手勢又可能在前一秒才開始。動態分析把影片分成較大的片段和較細的動作單位，記下時間、鏡位、人物、動作、視線和相應字詞，將每項觀察放回次序中。人物朝畫面外看，和目光指向畫中另一件物品，未必是同一種邀請。演員對著運動、燈飾、手機或某項活動所作的反應，能把觀眾帶進情境。單截下一格卻可能無法辨出人物正在回應什麼。若只有一張靜態圖，涉及轉場和先後的判斷就應保留。（§2.3、§4、§5.2，PDF 頁 187–191、194–201。）
+
+**不對稱的突出不一定是矛盾。** 新聞稿可能讓活動、細節和主辦方成為中心，宣傳片則讓觀眾看見一家人、遊客、表演者或有情感進展的小故事。這些畫面加強親近感，未必意在逐幕交代新聞稿所列的行程。某些時刻文字和影像共享主題，另一些時刻一方給精確資訊、一方著重情緒。比較時應指出兩端各自在做什麼，再判斷是否真的有一項遺漏。這組材料選自政府宣傳，並未追蹤不同受眾實際看完如何行動，也不能推定其他城市、平台或旅遊文類會有相同分配。（§5.2–6，PDF 頁 194–204。）
+
+### 第 8 章　逐步口譯中可見的態度，以及觀察不到的部分
+
+Ouyang Qianhua (Tasha)、Fu Ai (Ivy)，〈Effects of non-verbal paralanguage capturing on meaning transfer in consecutive interpreting〉，PDF 頁 207–230。
+
+同一段發言同時描述事情、對事情有所評價，還向在場者提出某種互動。口譯可能已經把事件、大致先後和名詞說對，卻漏掉說話者的把握程度、厭惡、寬慰或對行為的評判。研究先區分言語功能、情態和評價，後者又涉及人的感受、對行為的判斷和對事物的評價。檢核「態度有沒有留下」時，需指出是誰的感受、對什麼態度、強度和方向如何。將人物受到震撼改成環境中有很多垃圾，物理情況仍在，人的反應卻已不見。（§2–4，PDF 頁 208–215、221–227。）
+
+**把能取得的線索對準同一小句。** 實驗安排一名講者、九名有資格參與的學生口譯員，在一場模擬會議中做逐步口譯。多台攝影機記下講者與譯員，譯文另行錄音，研究者逐小句核對聲音、手勢、面部動作及譯員在輸入時是否看向講者。記到某時刻講者皺眉，是資料。把這個皺眉解作苦惱，則須連同所說的情境、目光與口部動作一併解讀。只看譯員抬頭的次數，不能證明他注意到哪一個表情、理解成什麼，或之後如何運用。聲畫同步，才有機會核實某個解讀至少和該小句相符。（§3–4，PDF 頁 212–217。）
+
+海灘的段落裡，講者談到受曝曬干擾、恢復輕鬆，又想逃離悶熱。面部一度放鬆、微笑，另處則皺眉、嘴角下垂，手勢也改變。正負感受的轉換關係著整段如何帶領聽者想像。在另一段，受污染的海岸引起人物強烈反應，事件描述和對污染程度的負面評價共同帶出後面的行動。兩例都顯示，照原文把「陽光、海灘、垃圾、船」逐一點到，仍可能漏掉態度及後來為何行動。另一方面，觀察到的嘴角動作並非通用的詞典，不能把任何一次皺眉都譯成同一個感情詞。關鍵在它和該處敘述、詞語評價、姿勢是否互相支持。（§4.2，PDF 頁 217–226。）
+
+**效果的範圍。** 此次個案中，較常看講者的一位學生還原的人際意義較多，尤其有些含蓄的評價能從言語與姿勢共同取得線索。但較少看講者的一位，其若干結果仍略好於中間頻率的個案。有些意思在人沒有看向講者時也能傳達。這樣的比較不能給出抬眼幾次必有多少準確度的公式，亦不能從最後譯文倒推譯員當時必然看見哪個手勢。記憶、筆記、多工與處理時間等也可能影響輸出。若一份材料只是逐字稿，能直接核對的是它記下的語句。聽不到的語調、未見的面部動作和講者心中的實意，都不因實驗發現「聲畫有幫助」就成為已知。（§4–6，PDF 頁 213–215、226–230。）
+
+## Worked Example
+
+《甄嬛傳》有一幕，皇后到皇帝面前道賀。待核的部分是她在話中使用帶身分意味的自稱，英語字幕卻直接祝賀並稱呼皇帝。如果只把原句、譯句排成兩欄，會看見一項稱謂少了。但這還不足以決定觀眾得到的禮數是否跟著少了。（第 1 章 §4.3.2，案例 4，PDF 頁 43。）
+
+研究的同幕轉錄載明，皇后站著，與皇帝隔著一段距離，說話時微微欠身。皇帝坐在座位上靠著扶手，旁邊的太監低著頭。字幕仍向皇帝致意。兩人的相對高度、姿勢、空間及稱謂共同使觀眾看出位階差異。原句中自稱所表達的敬意，在同一時刻有可指認的去處。此處的判準不是每個字都要有英文對應，而是讀者有什麼線索辨出誰在向誰致意、兩人處於何種關係。（第 1 章，PDF 頁 42–43、51。）
+
+若只有文字記錄，仍可由用詞讀出自謙和對皇帝的敬稱，卻沒有同一動作或空間供觀眾觀看。以「她已欠身」為刪字理由的判斷便少了必要條件。即便取得完整畫面，另一場失子哀痛的戲仍顯示，臉部和喊聲未必足以替平淡字幕承擔全部情緒。這處對照界定了道賀一幕的適用範圍：可以證明特定敬意由可見動作支持，無法據此斷言每個自稱都可省、每種情感都已由演員代為翻譯。（第 1 章 §4.3、§5.1，PDF 頁 43、51–52。）
 
 ## Decision Rules & Judgment
 
-- **Inventory the modes before translating.** Ask of every meaning-bearing element: is another mode already carrying this for the target viewer?
-- **Omission requires verified redundancy and a suitable target channel.** Without the image, or in a transcript/description for users who cannot access it, preserve necessary verbal meaning.
-- **Add where a source mode has no target home.** Punctuation is the cheapest carrier for para-verbal meaning; an addressing term is the cheapest carrier for interpersonal positioning conveyed by gesture.
-- **Modal particles and repetition are prime Omission + Addition candidates** — drop the element, relocate its load.
-- **Use the supplied platform's conventions** to distinguish inner monologue, on-screen text and speech; italics are the chapter's observed technique, not universal subtitle syntax.
-- **Reserve Compensation for genuinely stranded meaning**, and prefer verbal explanation where an added image would over-determine the scene.
-- **Check the function of text–image agreement or disagreement.** Preserve intentional irony; do not manufacture visual evidence or silently repair the source by changing its claims.
-- **Match deixis to the real spatial relationship** — *above*, *左圖*, *the figure on the left*, *the red button* must still point where the layout actually points after translation.
-- **Read a layout for information value, salience and framing** before deciding what the caption must foreground: centre/margin, top/bottom, size/focus/colour contrast, connection/disconnection.
-- **In political and promotional material, look for the metaphor in the visual before concluding it was dropped.** Check whether selection, rearrangement or foregrounding has relocated it.
-- **Establish paratextual remit early.** Titles, covers and blurbs are usually the publisher's; notes, prefaces and afterwords are usually where a translator's own strategy can legitimately appear.
-- **Treat the interpreting chapter as bounded supporting evidence** for attending to available nonverbal cues, not a new interpreting/coaching task or proof that more gaze causes better translation.
+| 想改的地方 | 先核對的具體證據 | 取捨依據 |
+|---|---|---|
+| 字幕冗長，想少寫稱謂、動作或語氣詞 | 對應影格的實際動作、對方是否入鏡、音軌及譯語觀眾能否理解，連同仍在字幕裡的字一起讀 | 畫面上的抵達、跪迎可以承擔動作和部分身分意味。人物在場本身不夠證明諷刺、痛苦或具體職銜。（第 1 章，PDF 頁 39–45、51–54。） |
+| 配音的句型換了，畫面仍然合得上 | 查主詞、責任、意願與能力是否相同，再聽音量、重音、前後幾次回應有何變化 | 同一轉身可以配上無法相救或不願過問，兩稿對角色的判斷會不同。要看影像之外的差異是否有原文依據。（第 4 章，PDF 頁 110–117、125–135。） |
+| 斜體、框線、註號或圖說看似多餘 | 查它區分的是聲音來源、說話對象、補充背景，還是把標籤接到特定小圖 | 內心話若排得和一般對白相同，可能改變誰知道這件事。圖說與小圖錯配則會把一件物品的時地交給另一件。（第 1、2 章，PDF 頁 49–50、63–73。） |
+| 詞句的比喻、對比或反覆消失 | 將原句和相應的全組分鏡對讀，找出是否可辨識同樣的關係或另一種修辭 | 圖中有相同題材只證明能認出事物。要說聲畫補回排比或對仗，還須有相應的形式、位置或重複。（第 3、6 章，PDF 頁 86–94、101–103、169–177。） |
+| 封面文字和圖像似乎對不上 | 區分圖中人、觀看者、原作者與出版方，查書名、宣傳語、題字和圖像的位置與從屬 | 有些圖定位情境，有些展示作者形象或向讀者推銷版本。這些功能不一定重複正文，也不自動變成敘事事實。（第 2、5 章，PDF 頁 66–77、142–152、154–158。） |
+| 宣傳短片的焦點和新聞稿不同 | 分別辨認文字的施事者、片中參與者、受眾、時間及畫面轉換 | 同一活動在新聞稿裡可能主要用來告知，在影片裡則邀請體驗。先對到同一個意義單位，才能判斷差異屬於遺漏或材料分工。（第 6、7 章，PDF 頁 166–170、178–181、188–194、200–204。） |
+| 用姿勢或表情替一句話指定情緒 | 看該小句的詞彙、聲音和可觀察動作是否互補，區分說話者、引述角色、聽者及其評價對象 | 有現場影像可增加判斷依據。缺少畫面時只依已有措辭。觀察到的動作與推斷出的感情各需交代依據。（第 4、8 章，PDF 頁 109–114、213–215、219–229。） |
 
 ## Key Takeaways
 
-1. Translation happens **between** modes as well as within language; the five shift types — Addition, Omission, Omission + Addition, Compensation, Typographic Transformation — are the operational vocabulary.
-2. Visual grammar gives three meanings: representational (narrative vs conceptual processes), interactive (gaze, shot distance, frontal/oblique, high/low angle), compositional (information value, salience, framing).
-3. Paratext is a zone of **transaction**, not decoration; peritext sits inside the volume, epitext outside, and the two are usually controlled by different agents.
-4. Omission is a legitimate and often correct move when a non-verbal mode is already carrying the meaning for the target audience.
-5. In political discourse a metaphor may migrate from words into images via literal translation, selection, rearrangement and foregrounding — driven by context and socio-political constraint, not linguistic difficulty.
-6. Gaze and meaning transfer were associated in selected comparisons; counterexamples and the small sample prevent a general causal rule.
+1. 指出究竟哪個動作、聲音、字體或位置承擔哪層意思。關係、事件和感情可以由不同材料分別呈現。
+2. 來源和讀者最後取得的媒介都會限制刪改。只在原聲聽得見的差別，可能要轉到字幕。讀者看不到的動作，也無法替獨立文字承擔意義。
+3. 比較單位有時是小句，有時是一個鏡頭、跨頁或跨章重現的形象。先對齊，再說某種修辭是保留、變形或消失。
+4. 每次解讀都受材料與文類約束。字幕案例、封面取樣、宣傳影片和口譯模擬會議各自能回答的問題不同。能從場景觀察的線索，也要和對動機、效果的進一步推論分開。

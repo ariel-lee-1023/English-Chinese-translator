@@ -1,6 +1,10 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "SKILL.md body is ~2,683 tokens, above its ~2,425 planning estimate (300 + 75x7 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
+    "reference-williams-bizup-style.md is ~7,703 tokens against a planning estimate of 6,974 for 6 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
+    "reference-yu-chinese.md is ~5,375 tokens against a planning estimate of 4,800 for 1 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence."
+  ],
   "facts": {
     "skill_root": ".",
     "discovery_entry": ".agents/skills/chinese-english-master-translator",
@@ -12,43 +16,83 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 2657,
-    "master_budget": 3600,
-    "master_capabilities": 6,
+    "master_body_tokens": 2683,
+    "master_budget": 2425,
+    "master_capabilities": 2,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
     "references": {
       "reference-baer-text-formation.md": {
-        "tokens": 6328,
+        "tokens": 7667,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 7,
         "budget": 7269
       },
-      "reference-pellatt-schema.md": {
-        "tokens": 7148,
+      "reference-orwell-english.md": {
+        "tokens": 5188,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 1,
+        "budget": 4800
+      },
+      "reference-pellatt-schema.md": {
+        "tokens": 9678,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 14,
         "budget": 8912
       },
-      "reference-zhang-multimodal.md": {
-        "tokens": 5668,
+      "reference-williams-bizup-style.md": {
+        "tokens": 7703,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 6,
+        "budget": 6974
+      },
+      "reference-yu-chinese.md": {
+        "tokens": 5375,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 1,
+        "budget": 4800
+      },
+      "reference-zhang-multimodal.md": {
+        "tokens": 8128,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 9,
         "budget": 7800
       },
       "reference-zhu-yikang-voice.md": {
-        "tokens": 1797,
+        "tokens": 9253,
+        "guideline": 14000,
         "cap": 14000,
+        "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
         "sections": 12,
         "budget": 8496
       }
     },
-    "books": 4
+    "books": 7
   }
 }

@@ -1,14 +1,47 @@
 {
   "status": "pass",
   "errors": [],
-  "relative_links_checked": 38,
-  "canonical_references": 4,
-  "runtime_sha256": {
-    "SKILL.md": "440ffd0c3e90a532a4c52d6301b399256c6119c53afd8060261c8f9646b84b8b",
-    "references/reference-baer-text-formation.md": "f159722748aa9f585caecf2ccd51bc371b2f50503cca26446630a88ac7dc68ec",
-    "references/reference-pellatt-schema.md": "a54c76a54b33c5897f4d8f774cf5b32da61a521c70e891abc681b47222ed95cf",
-    "references/reference-zhang-multimodal.md": "dfdc18055ad9220a9229228ffd1b51102456eee1548d5531933c23440b4a21bd",
-    "references/reference-zhu-yikang-voice.md": "1a2abc65b275cdbcc5b1856bc69340e6e6ed8663ca2f20fec64b152fd9086f90"
+  "relative_links_checked": 79,
+  "canonical_references": 7,
+  "estimated_reference_tokens": {
+    "references/reference-baer-text-formation.md": {
+      "minimum": 7269,
+      "actual": 7667
+    },
+    "references/reference-orwell-english.md": {
+      "minimum": 4800,
+      "actual": 5188
+    },
+    "references/reference-pellatt-schema.md": {
+      "minimum": 8912,
+      "actual": 9678
+    },
+    "references/reference-williams-bizup-style.md": {
+      "minimum": 6974,
+      "actual": 7703
+    },
+    "references/reference-yu-chinese.md": {
+      "minimum": 4800,
+      "actual": 5375
+    },
+    "references/reference-zhang-multimodal.md": {
+      "minimum": 7800,
+      "actual": 8128
+    },
+    "references/reference-zhu-yikang-voice.md": {
+      "minimum": 8496,
+      "actual": 9253
+    }
   },
-  "scope": "Packaging, links, discovery and raw-material exclusion only; not translation quality."
+  "runtime_sha256": {
+    "SKILL.md": "98ed14a4b39dfae33cd6a3afb93d876c11a10026c50332c6584a775fe2ac2cb2",
+    "references/reference-baer-text-formation.md": "acb6b23a8a1572cd2a01937fb3ccefe50a0a3e64a93994a1c7ac3c992e11c66a",
+    "references/reference-orwell-english.md": "d700add71a0dea78a928f0f09d7c4c07398ff3df70ac3520fe17b0b2c128ff15",
+    "references/reference-pellatt-schema.md": "06f97cf601ee6c88c88673d4e1a9df0cc6ca6a47897ead5da8e84e02a946e6cf",
+    "references/reference-williams-bizup-style.md": "3d6fa520a245ee46e1e8f1464fc6b0b622c5d34f36cd755bb5648464ce8da115",
+    "references/reference-yu-chinese.md": "870ab91c97f71b42a8216f73661803c7b32a2d6585cf8eb84d50cfb1cdeadedc",
+    "references/reference-zhang-multimodal.md": "b18bbdd6ee477e33298877a2fc3888bd93918a96221e3da6d5ab746e68be409e",
+    "references/reference-zhu-yikang-voice.md": "835bd5eefa1911966ad2713a6ebbc27a04a42df13d74cbdd52ed420d253be885"
+  },
+  "scope": "Reference lengths and structure, links, discovery and raw-material exclusion; not translation quality."
 }
