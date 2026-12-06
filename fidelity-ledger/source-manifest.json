@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "distinct_sources": 7,
+  "date": "2026-12-06",
+  "distinct_sources": 8,
   "sources": [
     {
       "file": "translation/Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).md",
@@ -80,6 +80,28 @@
       "minimum_estimated_tokens": 4800,
       "source_language": "en",
       "reference_language": "en"
+    },
+    {
+      "file": "18世纪哲学家的天城 (何兆武译).md",
+      "bytes": 354224,
+      "lines": 2907,
+      "sha256": "183964b1f1d3bb8e9fa2f319bd429acc6f3f0e9c64b2db776ce9021bcab8f719",
+      "reference": "references/reference-he-zhaowu-voice.md",
+      "edition": "卡尔·贝克尔著，何兆武译，《18世纪哲学家的天城》，北京大学出版社，2013 年 9 月第 1 版，ISBN 978-7-301-22895-1。",
+      "translation_base": "The translator’s preface (line 240, signed 1998 on line 244) identifies the 35th Yale University Press printing (1971) as the edition used for translation.",
+      "source_language": "zh-Hans",
+      "reference_language": "zh-Hans-CN",
+      "minimum_estimated_tokens": 6300,
+      "maximum_estimated_tokens": 6930,
+      "comparison_text": {
+        "file": "The heavenly city of the eighteenth-century philosophers (Becker, Carl L).md",
+        "bytes": 297672,
+        "lines": 7615,
+        "sha256": "2ff9361038d811b0c0e473d2913ee727917c248e3397c31e6b0204196a641fa9",
+        "edition": "Carl L. Becker, The Heavenly City of the Eighteenth-Century Philosophers, 2nd ed., Yale Nota Bene, Yale University Press, 2003, with a foreword by Johnson Kent Wright. First edition 1932. ISBN 0-300-10150-3 (pbk.).",
+        "role": "English text used for bilingual spot checks of speakers, connectives, logic, and the scope of claims in the four lectures. The second-edition foreword is excluded.",
+        "language": "en"
+      }
     }
   ],
   "previous_snapshot": {

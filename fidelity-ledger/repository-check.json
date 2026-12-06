@@ -1,13 +1,19 @@
 {
   "status": "pass",
   "errors": [],
-  "relative_links_checked": 92,
-  "canonical_references": 7,
+  "relative_links_checked": 104,
+  "canonical_references": 8,
   "estimated_reference_tokens": {
     "references/reference-baer-text-formation.md": {
       "minimum": 7269,
       "actual": 8060,
       "prose": 7734
+    },
+    "references/reference-he-zhaowu-voice.md": {
+      "minimum": 6300,
+      "actual": 6775,
+      "prose": 6405,
+      "maximum": 6930
     },
     "references/reference-orwell-english.md": {
       "minimum": 4800,
@@ -41,8 +47,9 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "5d8f903320ab099b03b865d3a099a04b7063ef492346b488a7ddc5a07ff6706d",
+    "SKILL.md": "675a782afcd8497cd0d6802d1d02c285be3f887b15899a5c63762639e235c9d6",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
+    "references/reference-he-zhaowu-voice.md": "dcebfd270bd8edc3f4ac2e92ebd8cb9ef58b98abdf0c91191c314c24da5ad91e",
     "references/reference-orwell-english.md": "b4a0d64dce6a401d307bfe50bb9f5c3b9f25da74fbb32316b4f4f6bf8eeb773b",
     "references/reference-pellatt-schema.md": "f68b52e86c6d9c505117f9361527ed358901b66c213155343ccfe843b78630ce",
     "references/reference-williams-bizup-style.md": "98d9e4c32e2e7b2ef6eee360ec6a6187441fe8c5701908983d3d5f8c3a25ec88",
@@ -50,5 +57,5 @@
     "references/reference-zhang-multimodal.md": "7eec6e6d1ecdf88915e9c4309afabb5e6bd2a0581feeb54a69fefad9046aa207",
     "references/reference-zhu-yikang-voice.md": "c610bd01c60085fd07a6b56feb290e40391e173bbf54dfa1483938098e9f9606"
   },
-  "scope": "Whole-file and prose lengths, predominant script, stage routing, section order, links, discovery, and raw-material exclusion."
+  "scope": "Whole-file and prose lengths, predominant script, Han-character checks in the English-only README and SKILL, stage and locale routing, section order, links, discovery, and raw-material exclusion."
 }

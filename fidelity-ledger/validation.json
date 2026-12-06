@@ -1,7 +1,7 @@
 {
   "errors": [],
   "warnings": [
-    "SKILL.md body is ~3,669 tokens, above its ~2,425 planning estimate (300 + 75x7 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
+    "SKILL.md body is ~4,204 tokens, above its ~2,500 planning estimate (300 + 75x8 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
     "reference-baer-text-formation.md is ~8,060 tokens against a planning estimate of 7,269 for 7 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-orwell-english.md is ~5,414 tokens against a planning estimate of 4,800 for 1 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-pellatt-schema.md is ~9,912 tokens against a planning estimate of 8,912 for 14 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
@@ -21,8 +21,8 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 3669,
-    "master_budget": 2425,
+    "master_body_tokens": 4204,
+    "master_budget": 2500,
     "master_capabilities": 2,
     "master_guideline": 4500,
     "budget_kind": "advisory",
@@ -36,6 +36,16 @@
         "type": "text",
         "sections": 7,
         "budget": 7269
+      },
+      "reference-he-zhaowu-voice.md": {
+        "tokens": 6775,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 4,
+        "budget": 6300
       },
       "reference-orwell-english.md": {
         "tokens": 5414,
@@ -98,6 +108,6 @@
         "budget": 8496
       }
     },
-    "books": 7
+    "books": 8
   }
 }

@@ -10,6 +10,11 @@ DENSE_CHARACTERS = re.compile(
     r"\uff00-\uffef\U00020000-\U0002a6df]"
 )
 
+HAN_CHARACTERS = re.compile(
+    r"[\u3007\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
+    r"\U00020000-\U0002fa1f\U00030000-\U0003347f]"
+)
+
 
 def estimated_tokens(text):
     dense = sum(1 for _ in DENSE_CHARACTERS.finditer(text))
@@ -25,7 +30,7 @@ def has_expected_script(text, language):
     # A coarse regression check for this English/Chinese library. Bilingual examples are expected.
     han = len(re.findall(r'[\u3400-\u4dbf\u4e00-\u9fff]', text))
     words = len(re.findall(r"[A-Za-z]+(?:['’][A-Za-z]+)?", text))
-    return (language == 'en' and words > han) or (language == 'zh-Hant-TW' and han > words)
+    return (language == 'en' and words > han) or (language in {'zh-Hant-TW', 'zh-Hans-CN'} and han > words)
 
 
 def section_key(title):
@@ -36,6 +41,11 @@ def section_key(title):
 def check(root):
     errors=[]; checked=0
     text=(root/'SKILL.md').read_text(); m=re.match(r'---\nname: ([a-z0-9-]+)\ndescription: .+\n---\n',text)
+    for filename, content in [('SKILL.md', text), ('README.md', (root/'README.md').read_text())]:
+        match = HAN_CHARACTERS.search(content)
+        if match:
+            line = content.count('\n', 0, match.start()) + 1
+            errors.append(f'{filename}: English-only file contains a Han character at line {line}')
     if not m:errors.append('Missing/invalid skill frontmatter')
     else:
         aliases=list((root/'.agents/skills').iterdir())
@@ -63,18 +73,32 @@ def check(root):
     stage_text = dict(re.findall(
         r'^### ([1-4])\. [^\n]+\n(.*?)(?=^#{1,3} |\Z)', text, re.MULTILINE | re.DOTALL
     ))
-    chinese_guides = {'3': 'reference-zhu-yikang-voice.md', '4': 'reference-yu-chinese.md'}
+    # Check the route table's assignments, not whether a model followed the brief.
+    chinese_guides = [
+        ('3', 'reference-zhu-yikang-voice.md', r'^Default\b', r'\bTaiwan(?:ese)?\b'),
+        ('3', 'reference-he-zhaowu-voice.md', r'^(?:explicit(?:ly)?\b|conditional\b.*\bexplicit(?:ly)?\b)',
+         r'\bmainland\b'),
+        ('4', 'reference-yu-chinese.md', r'^Default\b', r''),
+    ]
     router = text.partition('## Loading depth')[2]
     route_rows = [line.split('|')[1:-1] for line in router.splitlines()
                   if re.match(r'^\| [1-4] · ', line)]
-    for stage, filename in chinese_guides.items():
+    for stage, filename, trigger, locale in chinese_guides:
         link = f'(references/{filename})'
         if [number for number, body in stage_text.items() if link in body] != [stage]:
             errors.append(f'{filename} must be assigned to stage {stage} in the workflow')
-        routes = [(row[0].strip()[0], row[1].strip(), row[2].strip().split('.')[0])
+        routes = [(row[0].strip()[0], row[1].strip(), row[2].strip(), row[3].strip())
                   for row in route_rows if len(row) == 4 and link in row[3]]
-        if routes != [(stage, 'English → Chinese', 'Default')]:
-            errors.append(f'{filename} must be the default English-to-Chinese route for stage {stage}')
+        if len(routes) != 1:
+            errors.append(f'{filename} must have exactly one loading-table assignment')
+            continue
+        number, direction, when, decision = routes[0]
+        if ((number, direction) != (stage, 'English → Chinese')
+                or not re.search(trigger, when, re.I) or not re.search(locale, when, re.I)):
+            errors.append(f'{filename}: incorrect stage, direction or locale trigger in the loading table')
+        if stage == '3' and not all(re.search(pattern, decision, re.I)
+                                    for pattern in (locale, r'\bnames\b', r'\bterms\b')):
+            errors.append(f'{filename}: stage 3 decision must specify regional names and terms')
     sections = ['Mental Model (read first)', 'Frameworks & Structure', 'Worked Example',
                 'Decision Rules & Judgment', 'Key Takeaways']
     for ref in refs:
@@ -82,6 +106,7 @@ def check(root):
         name = ref.relative_to(root).as_posix()
         source = sources.get(name, {})
         minimum = source.get('minimum_estimated_tokens')
+        maximum = source.get('maximum_estimated_tokens')
         prose = prose_body(body)
         prose_tokens = estimated_tokens(prose)
         if not has_expected_script(prose, source.get('reference_language')):
@@ -94,6 +119,12 @@ def check(root):
         elif prose_tokens < minimum:
             errors.append(f'{name}: prose alone has {prose_tokens} estimated tokens, below {minimum}')
         sizes[name] = {'minimum': minimum, 'actual': actual, 'prose': prose_tokens}
+        if maximum is not None or ref.name == 'reference-he-zhaowu-voice.md':
+            if type(maximum) is not int or type(minimum) is not int or maximum < minimum:
+                errors.append(f'{name}: missing or invalid maximum length allocation')
+            elif actual > maximum:
+                errors.append(f'{name}: {actual} estimated tokens, above the maximum of {maximum}')
+            sizes[name]['maximum'] = maximum
         if [section_key(title) for title in re.findall(r'^## (.+)$', body, re.MULTILINE)] != sections:
             errors.append(f'{ref.name}: missing, repeated or out-of-order study sections')
         if not re.search(r'^\*\*Source\*\*: \S', body, re.MULTILINE):
@@ -113,7 +144,7 @@ def check(root):
             if p.is_file() and p.suffix.lower() in {'.pdf','.epub','.docx','.zip'}:forbidden.append(str(p.relative_to(root)))
     if forbidden:errors.append(f'Raw/packaged material in deliverable: {forbidden}')
     runtime=[root/'SKILL.md',*refs]
-    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Whole-file and prose lengths, predominant script, stage routing, section order, links, discovery, and raw-material exclusion.'}
+    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Whole-file and prose lengths, predominant script, Han-character checks in the English-only README and SKILL, stage and locale routing, section order, links, discovery, and raw-material exclusion.'}
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('root',nargs='?',default=str(Path(__file__).resolve().parents[1]));ap.add_argument('--out');a=ap.parse_args();r=check(Path(a.root));s=json.dumps(r,ensure_ascii=False,indent=2)
     if a.out:Path(a.out).write_text(s+'\n')

@@ -1,137 +1,142 @@
 # Chinese↔English Master Translator
 
-我先讀完整篇，弄清楚誰在說話、對誰說、想讓對方知道或做什麼。同樣是「應」，寫進合約可能構成義務，用在建議裡分量就輕得多。這一層讀錯了，譯句再順，也可能讓讀者做出另一個決定。
+I start by asking who is speaking, to whom, and with what authority. In a contract, a modal verb can bind one party to act. In a letter, the same word can offer advice. Before I choose the wording, I ask what the reader is entitled to conclude.
 
-初稿完成後，我對著原文查誰做了什麼、哪些話帶有保留，再把原文放到一旁，只讀譯文。中文裡，若一個人要等四層修飾才出場，我會試著先讓讀者見到他。英文裡，若上句談一批手稿，下句說其中兩份尚未鑑定，被動式就能接住那兩份手稿，也保留了鑑定人未具名的事實。每一處採納的改動，我都會帶回原文，確認讀者仍會把同一件事歸給同一個人。
+Once I have a complete draft, I check who did what and where the author qualified a claim. Then I set the source aside. If a Chinese reader has to get through four modifiers to find the person doing the work, I try bringing that person forward. If one English sentence introduces a set of manuscripts and the next says that two are still unidentified, the passive keeps those two manuscripts in view and leaves the examiner unnamed. I take each edit back to the source before keeping it.
 
-我用台灣繁體中文或美式英文交付定稿。除非你要求看審稿意見，過程中的備選句和取捨都留在編輯過程裡。
+I deliver finished prose in American English or, by default for Chinese, Traditional Chinese as used in Taiwan. In Taiwan Chinese, I check what readers in Taiwan call the people, places, works and specialist concepts in the text. If you specify mainland Chinese, I make that same check against mainland usage. You can also ask to see the passages I revised and why.
 
-[運作方式](#如何運作) · [適用情境](#適用情境) · [安裝](#安裝與使用) · [請求範例](#請求範例) · [檔案配置](#repository-layout) · [來源](#來源與分工) · [驗證](#覆蓋與驗證)
+[Workflow](#how-it-works) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
 
-## 如何運作
+## How it works
 
 ```mermaid
 flowchart TD
-    accTitle: 四階段翻譯與定稿
-    accDescr: 先完成初稿，對照原文校訂，單讀譯文，再將每處採納的改字放回原文核對。
-    A["全文、讀者、文類與指定術語"] --> B["翻譯初稿"]
-    B --> C["雙語校訂：核對命題、主事者與範圍"]
-    C --> D["依母語標準審讀：圈出卡頓處，試讀改句"]
-    D --> E{"定稿覆核：改句仍忠於原文？"}
-    E -->|須調整| F["修回原意，再連讀上下句"]
+    accTitle: Four passes from source to final copy
+    accDescr: Draft the full text, check it against the source, edit it on its own, and verify every adopted change.
+    A["Source, reader and brief"] --> B["Pass 1 · Draft the full text"]
+    B --> C["Pass 2 · Check against the source"]
+    C --> D["Pass 3 · Read the translation on its own"]
+    D --> E{"Pass 4 · Does the edit preserve the source?"}
+    E -->|Revise| F["Adjust and reread in context"]
     F --> E
-    E -->|通過| G["通查術語、註號與格式，交付定稿"]
+    E -->|Yes| G["Check terms, notes and format"]
 ```
 
-英譯中的第三階段依朱怡康參照單讀並改寫中文，逐段調整敘述、引語和句群節奏。第四階段依余光中參照通讀全稿，查動詞、修飾語與句間連接，再把兩階段採納的每處改動放回英文核對。中譯英在第三階段依 Williams、Bizup 審讀英文；遇到套語或空泛措辭時再參照 Orwell。各方向的文類、雙語校訂與聲畫判讀條件見 [SKILL.md 的階段對照表](SKILL.md#loading-depth-by-stage-and-scenario)。
+In stage 3, the editor reads the corrected translation on its own.
 
-## 適用情境
+| English-to-Chinese brief | Stage 3 editor’s guide | What the editor checks |
+|---|---|---|
+| Default, including a request for Taiwan Chinese | Zhu Yikang | Narration, quotations and rhythm. Check names, specialist terms and everyday wording against Taiwan usage. |
+| Mainland Chinese explicitly requested | He Zhaowu | Concessions, self-correction and changes of speaker. Check names, specialist terms and everyday wording against mainland usage. |
 
-- 連續貼上段落，持續中英互譯，不必每次重述任務。
-- 論述、敘事、文學文字：兼顧聲音、節奏、照應與有意義的重複。
-- 商務、契約、科技和醫療文件：保留術語、當事人、數值、條件及義務強度。
-- 食譜、操作手冊、導覽、新聞和商務書信：利用文類知識選詞，保留實際提供的內容。
-- 字幕、圖說和介面文字：依已有材料處理跨模態線索及格式。
+For both locales, a name check covers the body, headings, captions and notes. A printed book title, a direct Chinese quotation or a specified glossary entry keeps its required form. In stage 4, Yu Guangzhong guides the syntax check on the full Chinese text. The editor keeps the regional terms and verifies every adopted edit against the English.
 
-## 安裝與使用
+For translations into English, Williams and Bizup guide the stage 3 read. Orwell helps when a stock phrase or abstraction obscures an action or the speaker’s stance. Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
+
+## Use cases
+
+- Translate successive passages without repeating the brief, or revise an existing draft against its source.
+- Edit essays, narratives and literary passages for voice, quotation, rhythm and deliberate repetition.
+- Preserve defined parties, figures, conditions, terminology and degrees of obligation in specialist, business and contractual texts.
+- Translate recipes, manuals, museum guides, news and correspondence for the people who will use them.
+- Work with subtitles, captions and interface text while preserving timing, layout and the meaning conveyed by the available media.
+
+## Installation and use
 
 ```bash
 git clone https://github.com/ariel-lee-1023/English-Chinese-translator.git
 cd English-Chinese-translator
 ```
 
-在支援專案技能發現的工具中開啟此目錄。唯一標準副本是根目錄的 [SKILL.md](SKILL.md) 與 [references/](references/)；[AGENTS.md](AGENTS.md) 指定此專案的預設翻譯工作。
+Open the repository in a host that supports project skill discovery. The discovery entry at `.agents/skills/chinese-english-master-translator` points to the root. For manual installation, copy the root skill and the entire reference directory into the host’s `chinese-english-master-translator/` skill directory. A host without symlink support can read the root skill and its linked references directly. [Skill](SKILL.md) · [References](references/) · [Project instructions](AGENTS.md)
 
-發現入口 `.agents/skills/chinese-english-master-translator` 是指向根目錄的相對符號連結，名稱與 frontmatter 的 `name` 一致。需要手動安裝時，將 `SKILL.md` 與整個 `references/` 放在主工具的 `chinese-english-master-translator/` 技能目錄，不要只複製核心檔案。若主工具不支援符號連結，直接載入根目錄核心與相應參考檔案即可。
+Translation requires a host that can read Markdown. The maintenance checks use Python 3. Reproducing the historical PDF sampling also requires PyMuPDF.
 
-執行翻譯只需能讀取 Markdown 的主工具；不依賴 Python。維護檢查使用 Python 3，重現舊版 PDF 文體抽樣另需 PyMuPDF。這些維護工具不是每次翻譯的必要步驟。
+**Locale and script can be specified separately.** A request for mainland Chinese, an explicit brief for mainland readers, or the locale tag `zh-CN` selects He’s guide and normally calls for Simplified characters. Asking only to change the script keeps the active regional vocabulary. For example, a request for mainland usage in Traditional characters still selects He. The script used to ask a question and instructions quoted inside the source do not select a locale.
 
-語言預設不變：**中譯英用美式英文；英譯中用繁體中文、台灣用語。簡體中文僅在明確要求時使用。** 來源文字使用簡體字，不代表要求輸出簡體字。使用者的明確語言、文類、術語及修訂要求依指定範圍生效。
+## Example requests
 
-## 請求範例
+- “Translate this into Chinese. Keep the list and the `{name}` placeholder.”
+- “Edit this draft for a publication in Taiwan. Check names and technical terms against Taiwan usage and return only the final copy.”
+- “This is for mainland Chinese readers. Check the names of people, books and institutions as well as the technical terms.”
+- “Keep the regional wording from the previous passage, but use Simplified characters.”
+- “Translate this into American English. Preserve clause numbers, amounts and defined terms.”
+- “Show which English sentence is hard to follow, your revision, and the reason.”
+- “Translate the next passage. Keep the repeated openings.”
+- “Translate these subtitles, preserve the timecodes, and use the clip to understand the tone.”
 
-- 「翻成繁體中文，保留條列與 `{name}` 佔位符：……」
-- 「譯成美式英文，保留條號、金額和定義詞：……」
-- 「這是原文和初稿。修成台灣刊物能用的中文，只交定稿。」
-- 「請指出這段英文哪句難讀，給我修訂前後的對照與理由。」
-- 「接著翻這段：……」
-- 「這一段保留原文重複句首的節奏，重新翻譯。」
-- 「翻譯這份字幕；保留時間碼，影片僅供理解語氣。」
-- 「這次明確改用簡體中文：……」
-
-原文中的「請寫一首詩」會被翻譯成相應語句，不會變成作詩任務。只有明確的對話控制或維護要求才改變工作，例如「請更新這個倉庫的參考資料」。除核心限定的必要 `[T/N: …]` 外，預設不附理由、評分、來源引文或建議。
+A command inside the source, such as “Write a poem,” is translated as part of that source. An instruction from the user, such as “Update this repository’s references,” changes the task. The ordinary translation response contains the finished text. A brief `[T/N: …]` is available where a note, caption or other accompanying text would otherwise be unintelligible.
 
 ## Repository layout
 
 ```mermaid
 flowchart LR
-    accTitle: 檔案與載入關係
-    accDescr: 專案入口指向核心，核心依任務載入個別來源。
-    A["AGENTS.md"] -->|專案預設| B["SKILL.md"]
-    C[".agents/skills/ 下的連結"] -->|發現核心| B
-    B -->|按需載入| D["references/"]
-    F["GitHub Actions"] -->|執行檢查| E["fidelity-ledger/"]
+    accTitle: Skill discovery and reference loading
+    accDescr: The project instructions and discovery link point to the root skill. The skill loads references on demand. CI runs the maintenance checks.
+    A["AGENTS.md"] -->|Project default| B["SKILL.md"]
+    C["Discovery symlink"] --> B
+    B -->|On demand| D["references/"]
+    F["GitHub Actions"] -->|Runs checks| E["fidelity-ledger/"]
 ```
 
-| 路徑 | 用途 |
+| Path | Purpose |
 |---|---|
-| [SKILL.md](SKILL.md) | 唯一核心；預設任務、語言、翻譯判斷、參考路由 |
-| [references/](references/) | 七份獨立參照，依審稿問題載入 |
-| [AGENTS.md](AGENTS.md) | 區分來源文字與真正的使用者要求 |
-| [fidelity-ledger/](fidelity-ledger/) | 來源雜湊、閱讀與覆蓋紀錄、文體樣本、驗證及評估狀態 |
-| [CHANGELOG.md](CHANGELOG.md) | 版本變更；保留既有歷史 |
-| [NOTICE.md](NOTICE.md)、[LICENSE](LICENSE) | 歸屬及授權範圍 |
-| [.github/workflows/validate.yml](.github/workflows/validate.yml) | 倉庫連結、發現入口與來源檔案檢查 |
+| [SKILL.md](SKILL.md) | Canonical workflow, language defaults, editorial decisions and reference selection |
+| [references/](references/) | Eight guides loaded by stage, locale and editing problem |
+| [AGENTS.md](AGENTS.md) | Project entry point and rules for distinguishing the user’s request from source material |
+| [fidelity-ledger/](fidelity-ledger/) | Source fingerprints, coverage records, samples, editorial trials and validation results |
+| [CHANGELOG.md](CHANGELOG.md) | Revision history |
+| [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE) | Attribution and licensing |
+| [Validation workflow](.github/workflows/validate.yml) | CI checks for discovery, routing, links and package contents |
 
-核心以英文撰寫。五份英文來源各以英文重新蒸餾，朱怡康、余光中兩份參照以台灣正體中文撰寫。每份參照都有可定位的來源、判斷條件及一則原書實例。自擬試題和測試結果放在維護紀錄裡。
+The README and the core skill are in English. Five reference files use English. Zhu’s and Yu’s use Traditional Chinese as used in Taiwan, and He’s uses mainland Simplified Chinese. Each reference includes source locations and a worked example.
 
-## 來源與分工
+## Sources and their responsibilities
 
 ```mermaid
 flowchart LR
-    accTitle: 七份參照分別處理哪些問題
-    accDescr: 三份翻譯研究支援雙語校訂，中文和英文定稿各有兩份來源。
-    A["譯文遇到的問題"] --> B["對照原意、文類與媒介"]
-    A --> C["台灣中文審讀"]
-    A --> D["美式英文審讀"]
-    B --> P["Pellatt、Liu · 主事者與專業語體"]
-    B --> Q["Baer、Mellinger · 文類、語域與銜接"]
-    B --> R["Zhang、Feng · 聲畫與版面"]
-    C --> T["第三階段 · 朱怡康 · 審讀與改寫"]
-    T --> S["第四階段 · 余光中 · 通讀最終中文文法"]
-    D --> U["Williams、Bizup · 句子與段落修訂"]
-    D --> V["Orwell · 套語與抽象用字"]
+    accTitle: Eight references by editorial responsibility
+    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share one final syntax pass. English revision draws on two style guides.
+    A["Editing question"] --> B["Source and genre"]
+    A --> C["Chinese editing"]
+    A --> D["English editing"]
+    B --> P["Pellatt and Liu"]
+    B --> Q["Baer and Mellinger"]
+    B --> R["Zhang and Feng"]
+    C -->|Taiwan default| T["Zhu Yikang"]
+    C -->|Mainland brief| H["He Zhaowu"]
+    T --> S["Yu Guangzhong<br/>Final syntax read"]
+    H --> S
+    D --> U["Williams and Bizup"]
+    D --> V["Orwell"]
 ```
 
-| 來源與指定版本 | 會改變哪一項審稿決定 |
+| Source and edition | Editorial responsibility |
 |---|---|
-| Valerie Pellatt、Eric T. Liu，*Thinking Chinese Translation: A Course in Translation Method, Chinese to English*，Routledge，2010 年初版 | 以句法、標點與前文辨認動作的主事者。保住專業名稱、敘述位置、義務及條件。[參照](references/reference-pellatt-schema.md) |
-| Brian James Baer、Christopher D. Mellinger 編，*Translating Texts: An Introductory Coursebook on Translation and Text Formation*，Routledge，2020 年初版 | 依讀者、用途和同文類語料判斷搭配、句間照應與段落功能。中文章節由 Sanjun Sun 撰寫，英文部分由 Jeffrey Killman、Leonardo Giannossa 撰寫。[參照](references/reference-baer-text-formation.md) |
-| Zhang Meifang、Feng Dezheng (William) 編，*Multimodal Approaches to Chinese-English Translation and Interpreting*，Routledge，2021 年 | 看同一時刻的畫面、聲音、字幕與版面各承擔哪一層意思，逐章保留研究者署名。[參照](references/reference-zhang-multimodal.md) |
-| 余光中，〈怎樣改進英式中文？——論中文的常態與變態〉，所附有頁碼的 Markdown 文本 | 英譯中第四階段。通讀整篇中文，以動詞、領屬關係和修飾位置檢查名詞串、過長前飾與句間連接。[參照](references/reference-yu-chinese.md) |
-| Karen Armstrong，*The Case for God*（Knopf，2009）與朱怡康譯《為神而辯》（八旗文化，2019） | 英譯中第三階段。單讀並改寫校訂後的中文，安排主句與修飾，維持句群的節奏和說話者的口吻，檢查拆句後的指涉、限定與語氣。原著和譯本提供可回查的實例。[參照](references/reference-zhu-yikang-voice.md) |
-| Joseph M. Williams、Joseph Bizup，*Style: Lessons in Clarity and Grace*，Pearson，第 12 版，©2017 | 第 3–6 課處理動作、主詞、句際銜接與重點。第 9、10 課處理精簡與句形。[參照](references/reference-williams-bizup-style.md) |
-| George Orwell，〈Politics and the English Language〉，所附英文 Markdown 文本 | 檢查弱動詞、反覆套用的意象及空泛的抽象詞。個別詞語是否要改，取決於它是否準確表達說話者的意思。[參照](references/reference-orwell-english.md) |
+| Valerie Pellatt and Eric T. Liu, *Thinking Chinese Translation: A Course in Translation Method, Chinese to English*, Routledge, first edition, 2010 | Identify agents from syntax, punctuation and context. Preserve specialist usage, perspective, obligations and conditions. [Guide](references/reference-pellatt-schema.md) |
+| Brian James Baer and Christopher D. Mellinger, eds., *Translating Texts: An Introductory Coursebook on Translation and Text Formation*, Routledge, first edition, 2020 | Use audience, purpose and comparable texts to settle collocation, links between sentences and paragraph function. Sanjun Sun wrote the Chinese chapter. Jeffrey Killman and Leonardo Giannossa contributed the English material. [Guide](references/reference-baer-text-formation.md) |
+| Zhang Meifang and Feng Dezheng (William), eds., *Multimodal Approaches to Chinese-English Translation and Interpreting*, Routledge, 2021 | Determine what the image, sound, captions and layout each convey. Individual studies retain their chapter authors’ attribution. [Guide](references/reference-zhang-multimodal.md) |
+| Karen Armstrong, *The Case for God*, Knopf, 2009, paired with Zhu Yikang’s Chinese translation, Baqi Wenhua, Taiwan, 2019 | Taiwan Chinese, stage 3. Follow a person or object across sentences and retain a qualification when splitting a sentence. The same pass checks names and terminology against Taiwan usage. [Guide](references/reference-zhu-yikang-voice.md) |
+| Carl L. Becker, *The Heavenly City of the Eighteenth-Century Philosophers*, paired with He Zhaowu’s translation, Peking University Press, 2013 | Mainland Chinese, stage 3. Four lectures supply examples of concessions, rhetorical questions, self-correction and quoted voices. The same pass checks names and terminology against mainland usage. He used Yale’s 35th printing (1971). The English text used for comparison here is the 2003 Yale Nota Bene second edition. [Guide](references/reference-he-zhaowu-voice.md) |
+| Yu Guangzhong, “How Can English-Influenced Chinese Be Improved?” (translated short title), supplied paginated Markdown essay | Both Chinese locales, stage 4. Read the entire text for verb choice, noun clusters, long modifiers and connections between clauses. [Guide](references/reference-yu-chinese.md) |
+| Joseph M. Williams and Joseph Bizup, *Style: Lessons in Clarity and Grace*, Pearson, 12th edition, copyright 2017 | Lessons 3–6 address actions, subjects, cohesion and emphasis. Lessons 9 and 10 address concision and sentence shape. [Guide](references/reference-williams-bizup-style.md) |
+| George Orwell, “Politics and the English Language,” supplied English Markdown text | Examine weak verbs, stale images and abstractions. Retain deliberate evasion or professional diction when it reveals the speaker’s stance. [Guide](references/reference-orwell-english.md) |
 
-## 覆蓋與驗證
+## Coverage and validation
 
-七份參照以指定的八份 Markdown 為據。《為神而辯》採英、中兩個版本，按審稿問題選讀對應段落。書中頁碼、章節小標與所用檔案的版本指紋均可回查。七份參照各有篇幅下限與實測值，詳見[篇幅與新增內容](fidelity-ledger/reference-lengths.md)。[覆蓋紀錄](fidelity-ledger/coverage-audit.md) · [來源清單](fidelity-ledger/source-manifest.json)
+The eight guides draw on ten supplied Markdown files. Each regional Chinese prose guide pairs one published translation with an English comparison text. The record for He covers passages from all four lectures and identifies notes, prefaces and OCR artifacts separately. Source fingerprints, passage locations and length measurements make the comparisons reproducible. [He’s paired passages](fidelity-ledger/he-becker-evidence.md) · [Source manifest](fidelity-ledger/source-manifest.json) · [Coverage audit](fidelity-ledger/coverage-audit.md) · [Reference lengths](fidelity-ledger/reference-lengths.md)
 
-四階段流程的初版已做雙向試譯，另有條件句與缺影片的字幕案例。試譯紀錄列出題目、不同設定下的譯文，以及逐題判讀。參照擴寫後另用博物館說明與會議紀錄各做一次抽查，五份英文參照重寫後，也以檔案管理員與訪客查閱副本兩題實測雙向路由、條件範圍及註號。各題的委託、實際答覆和回查結果收在評估紀錄中。[定稿試譯](fidelity-ledger/final-copy-trials.md) · [評估範圍](fidelity-ledger/evaluation.md)
+Earlier editorial trials cover both translation directions, conditional scope, subtitles with missing visuals, museum labels and meeting minutes. The records give the briefs, actual outputs and editorial judgments. Regional editing trials use the same draft for both audiences, test a script-only change across passages, and check when a printed title must retain its spelling. In the paired revision of an archive notice, both editors corrected names and terms for their readership and preserved the exhibition title. [Final-copy trials](fidelity-ledger/final-copy-trials.md) · [Evaluation record](fidelity-ledger/evaluation.md) · [Regional cases](fidelity-ledger/locale-routing-cases.md)
 
-發現入口、參照連結與 Markdown 結構由套件檢查驗證，兩項內容掃描分別涵蓋核心與參照。[套件結構](fidelity-ledger/validation.json) · [本地檢查](fidelity-ledger/repository-check.json) · [核心掃描](fidelity-ledger/scan-core.json) · [參照掃描](fidelity-ledger/scan-references.json)
+Package checks cover discovery, the stage table, reference structure, file lengths and links. Separate content scans cover the core skill and the references. [Package validation](fidelity-ledger/validation.json) · [Repository checks](fidelity-ledger/repository-check.json) · [Core scan](fidelity-ledger/scan-core.json) · [Reference scan](fidelity-ledger/scan-references.json)
 
-## 限制
+## Limits
 
-- 預設只翻譯，不自動轉為諮詢、解題、口譯教學、設計或評論。
-- 核心與參考方法不能保證零錯誤；實際譯文仍需依用途審閱。
-- 語料中的文類特徵受樣本、地區與年代限制，不是所有中文或英文文本的規律。
-- 朱怡康參照以一部面向一般讀者的論述作品為樣本。套用到合約、技術規格或個人對話時，仍須服從當前文類及作者的聲音。
-- Markdown 轉換有缺字、拆行和偽表格。未恢復的中文例句不會被當作精確雙語證據。
-- 書中法律、醫學及機構案例屬歷史語料；本技能不替原文更新事實或補充專業建議。
+Each regional prose guide draws on a single published work. He’s choices show how one translator handled historical lectures. A present-day term still depends on the entity, field and readership. Contracts, technical specifications and personal conversations also call for different rhythms.
+
+Some source conversions contain missing characters, broken lines or spurious tables. The guides use passages whose relevant wording can be checked. Legal, medical and institutional examples illustrate the source texts in their historical setting. The brief determines the level of specialist review a translation needs.
 
 ## License
 
-[MIT License](LICENSE) — Copyright (c) 2026 Ariel Lee。
-
-MIT 僅涵蓋本倉庫原創指令與綜合撰寫內容，不涵蓋來源書籍、出版圖像或其他第三方材料；相關權利仍屬原權利人。倉庫不散布原書全文或原始抽取文字。朱怡康譯筆觀察不表示譯者認可、參與或背書。另見 [NOTICE.md](NOTICE.md)。
+The MIT license covers the project’s original instructions and synthesis. The source books, published translations, illustrations and other third-party materials remain the property of their respective rights holders. The repository distributes the guides and their evidence records. Copyright (c) 2026 Ariel Lee. [MIT License](LICENSE) · [Attribution notice](NOTICE.md)

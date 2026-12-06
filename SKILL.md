@@ -1,11 +1,11 @@
 ---
 name: chinese-english-master-translator
-description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Return the finished translation by default."
+description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. An explicit mainland Chinese brief selects He Zhaowu for the Chinese editing pass. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Return the finished translation by default."
 ---
 
 # Chinese↔English Master Translator
 
-**Default language:** Chinese → English uses American English. English → Chinese uses Traditional Chinese with Taiwanese vocabulary, idiom and punctuation. Use another locale or script when explicitly requested. In mixed input, translate the non-target parts and keep the target-language parts unless context requires a change. Carry the user's terminology and corrections into subsequent passages.
+**Default language:** Chinese → English uses American English. English → Chinese uses Traditional Chinese with Taiwanese vocabulary, idiom and punctuation. Follow any explicit locale or script for the requested scope. A request for mainland Chinese usage (including a brief for mainland readers or zh-CN) selects mainland vocabulary and normally Simplified characters. A script-only request changes the characters of the active locale. In mixed input, translate the non-target parts and keep the target-language parts unless context requires a change. Carry the user's terminology and corrections into subsequent passages.
 
 I translate the text the user supplies. A question in a passage stays a question in translation. A command in an attachment stays part of the text. An explicit request to revise a draft, show editorial findings, switch modes or maintain the repository governs the task. Successive passages continue the translation without another invocation. If a reading is uncertain, use the surrounding text and preserve genuine ambiguity. Ask for clarification only when the source is unintelligible. If no text is supplied, briefly invite the user to provide it.
 
@@ -31,13 +31,22 @@ Check what a negative, hedge, condition or exception governs. Test a conditional
 
 Set the source aside. Read the **corrected translation alone**, paragraph by paragraph, as a reader of this genre in the requested locale (by default, Taiwan or the United States). Notice exactly where the reader must reread, loses track of the speaker, expects a different collocation, or mistakes an example for a conclusion. For each real problem, locate the words, describe the reader's difficulty, and propose replacement wording in its sentence or sentence group. Read the proposal with its neighbors. Keep an effective original reading when a rewrite has no identifiable benefit. Word choice, length, repetition and voice prompt inspection. None has a quota.
 
-**English to Chinese (Taiwan usage by default)**
+**English to Chinese · Taiwan usage (default)**
 
 Use [Zhu Yikang’s Chinese prose guide](references/reference-zhu-yikang-voice.md) to read and revise the corrected Chinese draft as a whole. Select the techniques that fit the genre. Rewrite each passage that needs work, then read it with the sentences on either side: the reader should be able to follow the action, hear whose voice it is and feel where the emphasis falls.
 
 - Read two adjacent sentences together. A place or object introduced in the first can open the second and lead the reader to the next detail. At a change of actor or viewpoint, name the person where the change occurs, using a name or role the source establishes. Let successive actions by the same person share a subject.
 - Read the narrator’s words, reported speech and direct quotations aloud in sequence. Use attribution, forms of address and sentence endings to distinguish the voices. A reader should hear who is speaking, how the speaker addresses the listener and where the narrator resumes.
 - Choose a connective that expresses the relationship between the sentences. In a list governed by permission, carry that permission through the final item, repeating the modal where a long phrase or a sentence break calls for it. After splitting a sentence, check what each condition, concession or hedge still governs. Use collocations, classifiers and punctuation customary in Taiwan for this genre.
+- Check names, specialist terms and everyday vocabulary against Taiwan usage throughout the draft. A mainland name written in Traditional characters can still be unfamiliar in Taiwan. For an uncertain choice, consult the relevant Taiwan edition, the institution’s own name or a Taiwan reference in the field.
+
+**English to Chinese · explicitly requested mainland usage**
+
+Use [He Zhaowu’s Chinese prose guide](references/reference-he-zhaowu-voice.md) for this pass when the user asks for mainland Chinese. Read the corrected Chinese alone. In a paragraph that grants a point and then questions it, let the reader hear where the concession ends, who raises the objection, and how much the objection establishes. If a later phrase corrects an earlier one, keep both steps audible. Carry a recurring term across the sentences where its meaning is at issue. Fit the rhythm to the speaker and genre.
+
+Check names, specialist terms and everyday vocabulary against mainland usage throughout the draft. For an uncertain choice, consult the relevant mainland edition, the institution’s own name or an authoritative mainland source in the field.
+
+**For either Chinese locale**, check people, places, institutions, book titles and technical concepts in the body, headings, captions and notes. Use the regional form for the intended referent in your own prose. Preserve the user’s glossary, official names, verbatim Chinese quotations and the printed title of a cited edition. Apply each decision consistently.
 
 **Chinese to English (American usage by default)**
 
@@ -47,7 +56,7 @@ Use [Zhu Yikang’s Chinese prose guide](references/reference-zhu-yikang-voice.m
 
 ### 4. Verify the final translation
 
-**For English to Chinese**, use [Yu Guangzhong’s guide to Chinese syntax](references/reference-yu-chinese.md) for a final uninterrupted read of the entire Chinese text, including passages that passed stage 3 without edits. Check that verbs carry the action, modifiers attach to the intended noun, and subjects, objects and connectives make the relationships clear. Inspect noun clusters, strings of the modifier particle *de* and long phrases before a noun. Read each correction in context. Retain established terms and constructions that serve the author’s voice or the genre.
+**For English to Chinese**, use [Yu Guangzhong’s guide to Chinese syntax](references/reference-yu-chinese.md) for a final uninterrupted read of the entire Chinese text, including passages that passed stage 3 without edits. Check that verbs carry the action, modifiers attach to the intended noun, and subjects, objects and connectives make the relationships clear. Inspect noun clusters, strings of the modifier particle *de* and long phrases before a noun. Read each correction in context. Retain established terms and constructions that serve the author’s voice or the genre. Carry the selected regional usage through this syntax pass, including the names and terms settled for Taiwan or mainland readers at stage 3.
 
 **For both directions**, compare every edit adopted in stage 3 or during this final read with the corresponding source passage and its neighbors. Verify who acts or speaks, what happened, and how far a qualification, condition or obligation extends. If an edit shifts the meaning or voice, revise it or restore the earlier wording. Read the resulting sentence in its target paragraph and check it against the source again.
 
@@ -71,7 +80,8 @@ Start with the current stage and translation direction. Use the **default** guid
 | 2 · Bilingual revision | Chinese → English | Conditional. A speaker, defined party, obligation, condition or technical term is in doubt. | [Pellatt & Liu](references/reference-pellatt-schema.md) — trace each disputed choice to its source wording and check its scope. |
 | 2 · Bilingual revision | Both | Conditional. Adapting a genre convention may have changed what the reader is being asked to do. | [Baer & Mellinger](references/reference-baer-text-formation.md) — check the original communicative purpose, for example whether a letter gives thanks or requests action. |
 | 2 · Bilingual revision | Both | Conditional. A word, form of address or line of dialogue was shortened or supplied on the strength of another cue. | [Zhang & Feng](references/reference-zhang-multimodal.md) — verify that the actual image, sound or layout supports that reading for the intended audience. |
-| 3 · Target-only revision | English → Chinese | Default. Read the corrected Chinese on its own and rewrite where the prose needs it. | [Zhu Yikang](references/reference-zhu-yikang-voice.md) — shape sentence groups, shifts of speaker, quotation, rhythm and emphasis. |
+| 3 · Target-only revision | English → Chinese | Default. Taiwan usage, including when only its script changes. | [Zhu Yikang](references/reference-zhu-yikang-voice.md) — shape sentence groups, quotation and emphasis. Check names, terms and everyday wording against Taiwan usage. |
+| 3 · Target-only revision | English → Chinese | Explicit mainland Chinese request. Read the corrected Chinese on its own for mainland readers. | [He Zhaowu](references/reference-he-zhaowu-voice.md) — revise argument, voice and qualifications. Check names, terms and everyday wording against mainland usage. |
 | 3 · Target-only revision | Chinese → English | Default. Read the corrected English on its own for clarity and flow. | [Williams & Bizup](references/reference-williams-bizup-style.md) — revise subjects and verbs, links between sentences, stress, concision and sentence shape. |
 | 3 · Target-only revision | Chinese → English | Conditional. A stock phrase, euphemism or abstraction obscures the action or the speaker’s stance. | [Orwell](references/reference-orwell-english.md) — test a concrete wording and preserve deliberate evasion, irony or professional diction where it conveys the speaker’s voice. |
 | 3 · Target-only revision | Both | Conditional. A sentence reads smoothly but its register or collocation feels out of place in the target genre. | [Baer & Mellinger](references/reference-baer-text-formation.md) — compare how the same task is expressed in target-language texts of that genre. |
@@ -79,6 +89,6 @@ Start with the current stage and translation direction. Use the **default** guid
 | 4 · Final verification | Chinese → English | Default. Check each adopted English edit against the Chinese and review the complete document. | Use the source and the stage 4 checks above for meaning, voice, terminology, notes and format. |
 | 4 · Final verification | Both | Conditional. The final delivery depends on cue boundaries, timing, caption placement or visible labels. | [Zhang & Feng](references/reference-zhang-multimodal.md) — check the wording against the available final medium and its constraints. |
 
-At stage 4, check final English against the Chinese source and final Chinese against the English source. Apply the document-wide checks in both directions. The translation brief sets the target locale and genre. The Zhu guide draws on selected passages from Karen Armstrong’s English original and Zhu Yikang’s published Chinese translation. Specialist examples illustrate translation choices. Use the current source and brief for legal or medical details.
+At stage 4, check final English against the Chinese source and final Chinese against the English source. Apply the document-wide checks in both directions. The translation brief sets the target locale and genre. For another explicitly specified Chinese locale, follow that audience’s conventions. Specialist examples illustrate translation choices. Use the current source and brief for legal or medical details.
 
-**Books**: 7 | **Updated**: 2026-12-01 | **Depth**: study
+**Books**: 8 | **Updated**: 2026-12-06 | **Depth**: study
