@@ -74,16 +74,18 @@ def check(root):
         r'^### ([1-4])\. [^\n]+\n(.*?)(?=^#{1,3} |\Z)', text, re.MULTILINE | re.DOTALL
     ))
     # Check the route table's assignments, not whether a model followed the brief.
-    chinese_guides = [
-        ('3', 'reference-zhu-yikang-voice.md', r'^Default\b', r'\bTaiwan(?:ese)?\b'),
-        ('3', 'reference-he-zhaowu-voice.md', r'^(?:explicit(?:ly)?\b|conditional\b.*\bexplicit(?:ly)?\b)',
-         r'\bmainland\b'),
-        ('4', 'reference-yu-chinese.md', r'^Default\b', r''),
+    editorial_guides = [
+        ('3', 'English → Chinese', 'reference-zhu-yikang-voice.md', r'^Default\b', r'\bTaiwan(?:ese)?\b'),
+        ('3', 'English → Chinese', 'reference-he-zhaowu-voice.md',
+         r'^(?:explicit(?:ly)?\b|conditional\b.*\bexplicit(?:ly)?\b)', r'\bmainland\b'),
+        ('4', 'English → Chinese', 'reference-yu-chinese.md', r'^Default\b', ''),
+        ('3', 'Chinese → English', 'reference-williams-bizup-style.md', r'^Default\b', ''),
+        ('4', 'Chinese → English', 'reference-orwell-english.md', r'^Default\b', ''),
     ]
     router = text.partition('## Loading depth')[2]
     route_rows = [line.split('|')[1:-1] for line in router.splitlines()
                   if re.match(r'^\| [1-4] · ', line)]
-    for stage, filename, trigger, locale in chinese_guides:
+    for stage, expected_direction, filename, trigger, locale in editorial_guides:
         link = f'(references/{filename})'
         if [number for number, body in stage_text.items() if link in body] != [stage]:
             errors.append(f'{filename} must be assigned to stage {stage} in the workflow')
@@ -93,12 +95,20 @@ def check(root):
             errors.append(f'{filename} must have exactly one loading-table assignment')
             continue
         number, direction, when, decision = routes[0]
-        if ((number, direction) != (stage, 'English → Chinese')
+        if ((number, direction) != (stage, expected_direction)
                 or not re.search(trigger, when, re.I) or not re.search(locale, when, re.I)):
-            errors.append(f'{filename}: incorrect stage, direction or locale trigger in the loading table')
-        if stage == '3' and not all(re.search(pattern, decision, re.I)
-                                    for pattern in (locale, r'\bnames\b', r'\bterms\b')):
+            errors.append(f'{filename}: incorrect stage, direction or loading condition in the loading table')
+        if locale and not all(re.search(pattern, decision, re.I)
+                              for pattern in (locale, r'\bnames\b', r'\bterms\b')):
             errors.append(f'{filename}: stage 3 decision must specify regional names and terms')
+        if expected_direction == 'Chinese → English':
+            target_locale = r'\b(?:target|selected|requested|chosen|active)\s+(?:English\s+)?(?:locale|variety)\b'
+            if stage == '3' and not all(re.search(pattern, decision, re.I) for pattern in
+                                        (target_locale, r'\bspelling\b', r'\bnames\b', r'\bterms\b')):
+                errors.append(f'{filename}: stage 3 must check spelling, names and terms for the target English locale')
+            if stage == '4' and not re.search(
+                    r'\b(?:retain|keep|preserve|maintain)\s+(?:the\s+)?' + target_locale, decision, re.I):
+                errors.append(f'{filename}: stage 4 must preserve the selected English locale')
     sections = ['Mental Model (read first)', 'Frameworks & Structure', 'Worked Example',
                 'Decision Rules & Judgment', 'Key Takeaways']
     for ref in refs:

@@ -1,7 +1,7 @@
 {
   "status": "pass",
   "errors": [],
-  "relative_links_checked": 104,
+  "relative_links_checked": 107,
   "canonical_references": 8,
   "estimated_reference_tokens": {
     "references/reference-baer-text-formation.md": {
@@ -47,7 +47,7 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "675a782afcd8497cd0d6802d1d02c285be3f887b15899a5c63762639e235c9d6",
+    "SKILL.md": "7006aef0c579d7e5cfe543ea267713a5d9b2b7d0bfbd2c93dd0de38bd1b2d9a6",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
     "references/reference-he-zhaowu-voice.md": "dcebfd270bd8edc3f4ac2e92ebd8cb9ef58b98abdf0c91191c314c24da5ad91e",
     "references/reference-orwell-english.md": "b4a0d64dce6a401d307bfe50bb9f5c3b9f25da74fbb32316b4f4f6bf8eeb773b",

@@ -4,7 +4,7 @@ I start by asking who is speaking, to whom, and with what authority. In a contra
 
 Once I have a complete draft, I check who did what and where the author qualified a claim. Then I set the source aside. If a Chinese reader has to get through four modifiers to find the person doing the work, I try bringing that person forward. If one English sentence introduces a set of manuscripts and the next says that two are still unidentified, the passive keeps those two manuscripts in view and leaves the examiner unnamed. I take each edit back to the source before keeping it.
 
-I deliver finished prose in American English or, by default for Chinese, Traditional Chinese as used in Taiwan. In Taiwan Chinese, I check what readers in Taiwan call the people, places, works and specialist concepts in the text. If you specify mainland Chinese, I make that same check against mainland usage. You can also ask to see the passages I revised and why.
+I deliver finished prose in American English or, by default for Chinese, Traditional Chinese as used in Taiwan. In English I check spelling and wording against US usage, or against the variety you specify. In Taiwan Chinese, I check what readers in Taiwan call the people, places, works and specialist concepts in the text. If you specify mainland Chinese, I make that same check against mainland usage. You can also ask to see the passages I revised and why.
 
 [Workflow](#how-it-works) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
 
@@ -13,26 +13,33 @@ I deliver finished prose in American English or, by default for Chinese, Traditi
 ```mermaid
 flowchart TD
     accTitle: Four passes from source to final copy
-    accDescr: Draft the full text, check it against the source, edit it on its own, and verify every adopted change.
+    accDescr: After drafting and bilingual revision, Zhu or He edits Chinese and Yu checks syntax. Williams and Bizup edit English and Orwell checks diction and voice. Both directions verify changes against the source.
     A["Source, reader and brief"] --> B["Pass 1 · Draft the full text"]
     B --> C["Pass 2 · Check against the source"]
-    C --> D["Pass 3 · Read the translation on its own"]
-    D --> E{"Pass 4 · Does the edit preserve the source?"}
+    C -->|Taiwan default| T["Pass 3 · Zhu Yikang"]
+    C -->|Mainland brief| H["Pass 3 · He Zhaowu"]
+    C -->|Into English| W["Pass 3 · Williams and Bizup<br/>Target usage · US by default"]
+    T --> Y["Pass 4 · Yu Guangzhong<br/>Chinese syntax"]
+    H --> Y
+    W --> O["Pass 4 · George Orwell<br/>English diction and voice"]
+    Y --> E{"Does each edit preserve the source?"}
+    O --> E
     E -->|Revise| F["Adjust and reread in context"]
     F --> E
     E -->|Yes| G["Check terms, notes and format"]
 ```
 
-In stage 3, the editor reads the corrected translation on its own.
+Stage 3 reads the corrected translation on its own. Stage 4 reads the whole final text in its target language, then checks every adopted edit against the source.
 
-| English-to-Chinese brief | Stage 3 editor’s guide | What the editor checks |
+| Target | Stage 3 · Edit the draft | Stage 4 · Read before delivery |
 |---|---|---|
-| Default, including a request for Taiwan Chinese | Zhu Yikang | Narration, quotations and rhythm. Check names, specialist terms and everyday wording against Taiwan usage. |
-| Mainland Chinese explicitly requested | He Zhaowu | Concessions, self-correction and changes of speaker. Check names, specialist terms and everyday wording against mainland usage. |
+| Taiwan Chinese (default for Chinese) | **Zhu Yikang** for narration, quotations and rhythm. Check names, terms and everyday wording against Taiwan usage. | **Yu Guangzhong** for Chinese syntax. Keep the regional wording and verify edits against the English. |
+| Mainland Chinese (explicit request) | **He Zhaowu** for argument, qualifications and changes of speaker. Check names, terms and everyday wording against mainland usage. | **Yu Guangzhong** for Chinese syntax. Keep the regional wording and verify edits against the English. |
+| English (American usage by default) | **Joseph M. Williams and Joseph Bizup** for sentence structure, cohesion and emphasis. Check spelling, everyday usage, names and specialist terms for the target English locale. | **George Orwell** for diction and voice. Preserve the selected regional usage and verify every edit against the Chinese. |
 
-For both locales, a name check covers the body, headings, captions and notes. A printed book title, a direct Chinese quotation or a specified glossary entry keeps its required form. In stage 4, Yu Guangzhong guides the syntax check on the full Chinese text. The editor keeps the regional terms and verifies every adopted edit against the English.
+For both Chinese locales, the name check covers the body, headings, captions and notes. Preserve the printed title of a cited edition, direct Chinese quotations and the user’s glossary. The English locale check likewise covers the whole document. Use *elevator* for US readers and *lift* for UK readers when describing a building, while preserving any quoted sign as printed. In the English final read, a speaker’s deliberate euphemism may be essential evidence of their stance. Keep it in their voice. Simplify roundabout wording introduced by the translation when the source supports a more direct account.
 
-For translations into English, Williams and Bizup guide the stage 3 read. Orwell helps when a stock phrase or abstraction obscures an action or the speaker’s stance. Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
+Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
 
 ## Use cases
 
@@ -53,7 +60,7 @@ Open the repository in a host that supports project skill discovery. The discove
 
 Translation requires a host that can read Markdown. The maintenance checks use Python 3. Reproducing the historical PDF sampling also requires PyMuPDF.
 
-**Locale and script can be specified separately.** A request for mainland Chinese, an explicit brief for mainland readers, or the locale tag `zh-CN` selects He’s guide and normally calls for Simplified characters. Asking only to change the script keeps the active regional vocabulary. For example, a request for mainland usage in Traditional characters still selects He. The script used to ask a question and instructions quoted inside the source do not select a locale.
+**Locale and script can be specified separately.** An English translation defaults to US usage. A brief for another English locale selects that variety throughout editing and verification. A request for mainland Chinese, an explicit brief for mainland readers, or the locale tag `zh-CN` selects He’s guide and normally calls for Simplified characters. Asking only to change the script keeps the active regional vocabulary. For example, a request for mainland usage in Traditional characters still selects He. The script used to ask a question and instructions quoted inside the source do not select a locale.
 
 ## Example requests
 
@@ -97,7 +104,7 @@ The README and the core skill are in English. Five reference files use English. 
 ```mermaid
 flowchart LR
     accTitle: Eight references by editorial responsibility
-    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share one final syntax pass. English revision draws on two style guides.
+    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share a final syntax pass. For English, Williams and Bizup guide revision and Orwell guides the final read.
     A["Editing question"] --> B["Source and genre"]
     A --> C["Chinese editing"]
     A --> D["English editing"]
@@ -108,8 +115,8 @@ flowchart LR
     C -->|Mainland brief| H["He Zhaowu"]
     T --> S["Yu Guangzhong<br/>Final syntax read"]
     H --> S
-    D --> U["Williams and Bizup"]
-    D --> V["Orwell"]
+    D --> U["Williams and Bizup<br/>Stage 3 revision"]
+    U --> V["George Orwell<br/>Stage 4 final read"]
 ```
 
 | Source and edition | Editorial responsibility |
@@ -120,8 +127,8 @@ flowchart LR
 | Karen Armstrong, *The Case for God*, Knopf, 2009, paired with Zhu Yikang’s Chinese translation, Baqi Wenhua, Taiwan, 2019 | Taiwan Chinese, stage 3. Follow a person or object across sentences and retain a qualification when splitting a sentence. The same pass checks names and terminology against Taiwan usage. [Guide](references/reference-zhu-yikang-voice.md) |
 | Carl L. Becker, *The Heavenly City of the Eighteenth-Century Philosophers*, paired with He Zhaowu’s translation, Peking University Press, 2013 | Mainland Chinese, stage 3. Four lectures supply examples of concessions, rhetorical questions, self-correction and quoted voices. The same pass checks names and terminology against mainland usage. He used Yale’s 35th printing (1971). The English text used for comparison here is the 2003 Yale Nota Bene second edition. [Guide](references/reference-he-zhaowu-voice.md) |
 | Yu Guangzhong, “How Can English-Influenced Chinese Be Improved?” (translated short title), supplied paginated Markdown essay | Both Chinese locales, stage 4. Read the entire text for verb choice, noun clusters, long modifiers and connections between clauses. [Guide](references/reference-yu-chinese.md) |
-| Joseph M. Williams and Joseph Bizup, *Style: Lessons in Clarity and Grace*, Pearson, 12th edition, copyright 2017 | Lessons 3–6 address actions, subjects, cohesion and emphasis. Lessons 9 and 10 address concision and sentence shape. [Guide](references/reference-williams-bizup-style.md) |
-| George Orwell, “Politics and the English Language,” supplied English Markdown text | Examine weak verbs, stale images and abstractions. Retain deliberate evasion or professional diction when it reveals the speaker’s stance. [Guide](references/reference-orwell-english.md) |
+| Joseph M. Williams and Joseph Bizup, *Style: Lessons in Clarity and Grace*, Pearson, 12th edition, copyright 2017 | English, stage 3. Lessons 3–6 address actions, subjects, cohesion and emphasis. Lessons 9 and 10 address concision and sentence shape. [Guide](references/reference-williams-bizup-style.md) |
+| George Orwell, “Politics and the English Language,” supplied English Markdown text | English, stage 4. Read the full draft for weak verbs, stale images and abstractions. Keep deliberate evasion or professional diction when it conveys the source speaker’s stance. [Guide](references/reference-orwell-english.md) |
 
 ## Coverage and validation
 

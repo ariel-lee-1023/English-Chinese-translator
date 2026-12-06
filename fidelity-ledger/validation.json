@@ -1,7 +1,7 @@
 {
   "errors": [],
   "warnings": [
-    "SKILL.md body is ~4,204 tokens, above its ~2,500 planning estimate (300 + 75x8 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
+    "SKILL.md body is ~4,475 tokens, above its ~2,500 planning estimate (300 + 75x8 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
     "reference-baer-text-formation.md is ~8,060 tokens against a planning estimate of 7,269 for 7 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-orwell-english.md is ~5,414 tokens against a planning estimate of 4,800 for 1 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-pellatt-schema.md is ~9,912 tokens against a planning estimate of 8,912 for 14 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
@@ -21,7 +21,7 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4204,
+    "master_body_tokens": 4475,
     "master_budget": 2500,
     "master_capabilities": 2,
     "master_guideline": 4500,

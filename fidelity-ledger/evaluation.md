@@ -1,5 +1,36 @@
 # 定稿審讀的評估
 
+## 2026-12-06 英文終審
+
+兩位審讀者各按修訂後的技能校訂一段中譯英初稿，先依 Williams 與 Bizup 處理第三階段，再依 Orwell 通讀第四階段的完整英文並對照中文。下列保留初稿與實際交付。
+
+**校方通知。** 原文為「校方通知把这次关馆称为『服务调整』。馆门已锁，通知没有说是谁下的令。[2]」
+
+> The university’s notice called the library closure a ‘service adjustment.’ The doors were subjected to a locking procedure. The notice did not identify who gave the order.[2]
+
+定稿如下。
+
+> The university’s notice called the library closure a “service adjustment.” The doors were already locked. The notice did not say who gave the order.[2]
+
+第三階段把冗長的鎖門程序改為門已鎖的狀態。第四階段保留通知刻意選用的 *service adjustment*，並核實下令者的身分仍然未明。
+
+**已可交付的兩句英文。** 原文為「正午，大门开了。没有人出声。」初稿與定稿相同。
+
+> At noon the gate opened. No one spoke.
+
+這次第四階段仍查讀 Orwell，回查開門者未具名，而第二句只說沒有人說話。審讀者保留了整份初稿。這兩題檢查的是固定分工及特定語義，沒有進行盲評。
+
+### 美式預設與英式委託的對照
+
+另一次審讀用同一段中文處理兩個獨立的英譯委託。原文是「从停车场坐电梯到一楼登记。入口处的英文标牌仍写着 “Centre for the Arts”。[1]」；委託說明「一楼」指街面入口層，兩次均要求保留牌名。下列為實際輸出。
+
+| 目標 | 實際定稿 |
+|---|---|
+| 只要求翻成英文 | From the parking lot, take the elevator to the first floor to register. The sign at the entrance still says “Centre for the Arts” in English.[1] |
+| 明確要求給英國讀者的英式英文 | From the car park, take the lift to the ground floor to register. The sign at the entrance still says ‘Centre for the Arts’ in English.[1] |
+
+兩次均依 Williams 與 Bizup 修訂英文，再依 Orwell 通讀並回查中文。停車場、電梯和街面入口層採各地慣用名稱。兩版都保留標牌上的 *Centre for the Arts*，美式正文也照錄原名的拼法。
+
 ## 2026-12-06 地區用語與字體
 
 新增九項可分別重跑的驗收題。四題以同一句英文區分目標地區及字體，一題以三輪續譯檢查地區的沿用與變更。一題校訂台灣專名、術語及應原樣保留的標籤。其餘三題檢查內地中文敘述與原樣保留的名稱、引語內指示及中譯英方向。題組列出應查讀的參照、可辨認的詞形及語義評分要點。[地區用語驗收題](locale-routing-cases.md)

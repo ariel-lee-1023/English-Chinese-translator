@@ -21,6 +21,10 @@ For a skill, the version numbers are read as follows:
 
 - Added a mainland Chinese stage 3 guide drawn from paired passages in all four Becker lectures and He Zhaowu’s translation. An explicit mainland Chinese brief selects this guide. The default Zhu Yikang pass now explicitly checks names and terminology against Taiwan usage, and the He pass checks them against mainland usage. Both routes use Yu Guangzhong for the stage 4 syntax read. The README and core skill are in English.
 
+### Changed — 2026-12-06
+
+- Assigned George Orwell to the default stage 4 read of the full English translation. Williams and Bizup guide stage 3 revision and check spelling, everyday wording, names and terminology for the target English locale, American by default. The final pass preserves that locale while checking diction, agency and voice against the Chinese source.
+
 ### Changed — 2026-12-01
 
 - Distilled the five English guides directly from the supplied English texts. The two Taiwan Chinese guides use Chinese headings and prose. Recorded the source and writing language per file.
