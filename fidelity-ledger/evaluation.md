@@ -1,5 +1,17 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Whose expectation does a connective express?
+
+Read each pair aloud. Expand the implied link, then check who supplies the expectation and whether the source commits to it.
+
+| Context | Wording | Editorial test |
+|---|---|---|
+| Editorial title based on John Gray’s *Feline Philosophy* | 貓不追問該怎麼活而活得很好 | With 「也」, the reader may hear 「即使不追問，也活得很好」. The human expectation then frames the cats’ experience. Here 「而」 leaves readers to notice the irony in the two uses of 「活」. |
+| Explicit concession | Even without a guide, we still found our way home. 即使沒人帶路，我們也找到了回家的路。 | Keep the speaker’s sense that the result defied expectations. |
+| Addition | She also kept a diary. 她也寫日記。 | 「也」 adds a fact. No concession is implied. |
+
+The first example is an editorial title. In the translated passage, preserve the separate force of “anxiously” in “without anxiously inquiring how to live.” The other two examples test the limits of the preference. Neither connective has a fixed function in isolation.
+
 ## 2026-12-16 Choosing 必 or 必須 in context
 
 Read the clause aloud with its subject and the words that follow. Then ask what a reader would hear. Can the person fail to do what the sentence calls for? If so, a translation that predicts the person will certainly do it changes the claim.

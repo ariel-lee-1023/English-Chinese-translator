@@ -27,6 +27,8 @@ Compare each passage side by side. Trace **each source claim** to the draft for 
 
 **Preserve the force of the claim in both directions.** Did she sign? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against both texts. Revise if the answers differ.
 
+**Whose expectation does the connective express?** In prose and titles, try expanding the link to “even though X, still Y.” Who finds Y surprising? If the expectation belongs to the reader alone, let the order and rhythm of the facts carry any irony. In “Cats Live Well Without Asking How to Live,” *yě* can suggest that living well normally requires asking. Here *ér* quietly links the facts. Read both versions aloud. Check for unintended contrast or causation. Preserve genuine concessions and keep *yě* where it means “also.”
+
 **Need and necessity.** Distinguish what someone needs (*xūyào*), what is necessary (*bìyào*), what a rule requires (*yāoqiú*) and what it permits (*yǔnxǔ*). Preserve who needs what, who judges it necessary and for what purpose. Leave open what the author leaves open. For “She need not sign” in isolation, prefer *tā bù xūyào qiānzì*. Calling the signature unnecessary adds a judgment. “She must not sign” forbids signing. “She must be home by now” can express an inference.
 
 **Keep a good idiom.** Let context guide the wording of “need.” In John Gray’s “Cats have no need of philosophy,” *yòng bu zháo* conveys the lack of need. Standardizing it to *bù xūyào* dulls the dry wit.
