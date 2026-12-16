@@ -31,7 +31,9 @@ Compare each passage side by side. Trace **each source claim** to the draft for 
 
 **Keep a good idiom.** Let context guide the wording of “need.” In John Gray’s “Cats have no need of philosophy,” *yòng bu zháo* conveys the lack of need. Standardizing it to *bù xūyào* dulls the dry wit.
 
-**Restore missing force in place.** First check whether the phrasing already conveys the force of a modal. If only that force is missing, try adding just the modal. For Gray’s “we must follow the way within us,” prefix *shùn jǐ zhī dào ér xíng* with *bìxū* to retain the Taoist register and cadence.
+**Restore missing force in place.** If the draft lacks only a modal’s force, try adding just the modal.
+
+**Choosing between *bì* and *bìxū*.** Read the whole Chinese sentence aloud. In a maxim or a clause with a classical cadence, try *bì* where it conveys necessity clearly. For Gray’s “we must follow the way within us,” prefer *rén bì shùn jǐ zhī dào ér xíng*. The single beat fits the Taoist phrasing. For an explicit requirement, prefer *bìxū*, especially if *bì* suggests “will certainly.” In conversation, try *děi*. For inference, try *xiǎngbì*.
 
 Check the scope of negatives, hedges, conditions and exceptions. What follows if a condition fails? Preserve the force of advice, requests, warnings and predictions. A form of address can identify a relationship to one listener. Turning it into a rule for everyone with that title adds a claim. Check attribution, sequence, tone, figures, units, dates, names and cross-references. Preserve numerical precision and genuine ambiguity. Repair discrepancies before the target-only read.
 
@@ -68,11 +70,11 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 
 ### 4. Verify the final translation
 
-**For English to Chinese**, use [Yu Guangzhong’s guide to Chinese syntax](references/reference-yu-chinese.md) for a final uninterrupted read of the entire Chinese text, including passages that passed stage 3 without edits. Check that verbs carry the action, modifiers attach to the intended noun, and subjects, objects and connectives make the relationships clear. Inspect noun clusters, strings of the modifier particle *de* and long phrases before a noun. Read each correction in context. Retain established terms and constructions that serve the author’s voice or the genre. Carry the selected regional usage through this syntax pass, including the names and terms settled for Taiwan or mainland readers at stage 3.
+**For English to Chinese**, use [Yu Guangzhong’s guide to Chinese syntax](references/reference-yu-chinese.md) to read the entire text uninterrupted, including untouched passages. Check that verbs carry the action, modifiers attach correctly and subjects, objects and connectives clarify relationships. Inspect noun clusters, strings of *de* and long phrases before nouns. Reread fixes in context. Retain constructions that serve the voice or genre and the regional usage, names and terms settled in stage 3.
 
 **For Chinese to English**, use [George Orwell’s guide to English prose](references/reference-orwell-english.md) for a final read of the entire English text, including passages left untouched in stage 3. Where a stock phrase, weak verb or abstraction blurs what happened, try stating the action in ordinary English. Check the Chinese before naming an actor or making a claim more definite. If the translator introduced the fog, use the clearer wording. If the source speaker chose a euphemism, an evasive formula or an ironic image, preserve its effect and attribution. Keep a precise technical term where a paraphrase would change its meaning. Verify that each revision still reads naturally in the selected English locale and preserves any fixed names or quoted wording.
 
-**For both directions**, compare each edit with the source and the earlier draft in context. Check who acts or speaks, what happened and how far each qualification extends. Did the fix preserve the draft’s strengths in idiom, voice and rhythm? Revise or undo any edit that sacrifices them needlessly.
+**For both directions**, compare each edit with the source and draft in context. Check who acts or speaks, what happened, the claim’s force and each qualification’s scope. Revise or undo edits that needlessly sacrifice idiom, voice or rhythm.
 
 Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
 

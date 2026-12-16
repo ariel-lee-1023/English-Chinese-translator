@@ -1,5 +1,21 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Choosing 必 or 必須 in context
+
+Read the clause aloud with its subject and the words that follow. Then ask what a reader would hear. Can the person fail to do what the sentence calls for? If so, a translation that predicts the person will certainly do it changes the claim.
+
+| Context | Source | Suggested reading | What to listen for |
+|---|---|---|---|
+| Taoist maxim in philosophical prose | we must follow the way within us | 人必順己之道而行 | 「人必」 leads straight into 「順己之道而行」. The single syllable suits the classical phrasing. |
+| A precondition in a maxim | To correct others, one must first correct oneself. | 欲正人，必先正己。 | 「欲」 and 「必先」 make the condition clear. |
+| An explicit requirement | He must attend tomorrow’s meeting. | 他明天必須出席會議。 | 「他明天必到」 predicts attendance. A requirement leaves open whether he will come. |
+| Conversation | I have to go. | 我得走了。 | Read the line as speech. The shorter literary 「必」 would sound affected here. |
+| An inference | She must be home by now. | 她這會兒想必已經到家了。 | The speaker is drawing a conclusion about her whereabouts. |
+
+Compare 「人必須順己之道而行」 with 「人必順己之道而行」. Both can express the same necessity. In Gray’s account of the Taoist teaching, the latter keeps the rhythm of the existing phrase. If the surrounding passage invites a reading of inevitability, make the requirement explicit. A shorter wording earns its place only when the reader can still hear the intended force.
+
+**One trial with the revised skill.** A fresh reader revised 「道家相信，人必須順己之道而行。」 to 「道家相信，人必順己之道而行。」 For the other four prompts, the reader produced 「欲正人，必先正己。」, 「所有訪客都必須到櫃檯登記。」 for a sign-in rule, 「我得走了，孩子們還在等我。」 in dialogue and 「她這會兒想必已經到家了。」 for an inference.
+
 ## 2026-12-16 Preserving a good draft during revision
 
 These two passages from John Gray’s *Feline Philosophy* call for different editorial decisions.
@@ -7,13 +23,13 @@ These two passages from John Gray’s *Feline Philosophy* call for different edi
 | Source | Draft | Revision | Reason |
 |---|---|---|---|
 | Cats have no need of philosophy. | 貓用不著哲學。 | 貓用不著哲學。 | The idiom already conveys the meaning and the dry wit. |
-| we must follow the way within us | 順己之道而行 | 必須順己之道而行 | The draft needs the force of “must.” Its diction and cadence already suit the Taoist context. |
+| we must follow the way within us | 順己之道而行 | 必順己之道而行 | The draft needs the force of “must.” Its diction and cadence already suit the Taoist context. |
 
 In the first passage, Gray has just suggested that the philosopher who tried to teach his cat would have done better to learn from it. The matter-of-fact 「用不著」 lets the irony carry over. 「貓不需要哲學」 conveys the basic sense, but standardizing the wording costs the line some of its wit. The distinction between need and necessity leaves room for idiom.
 
-In the second passage, 「人必須循著內在的道而行」 restores the force of “must” at the cost of the more graceful 「順己之道而行」. Read the smaller correction in its sentence, 「道家相信，人必須順己之道而行，說的也是這個意思。」 Check both the meaning recovered and the phrasing retained.
+In the second passage, 「人必須循著內在的道而行」 restores the force of “must” at the cost of the more graceful 「順己之道而行」. Read the smaller correction in its sentence, 「道家相信，人必順己之道而行，說的也是這個意思。」 Check both the meaning recovered and the phrasing retained.
 
-**One revision trial.** A fresh reader using the staged skill retained 「貓用不著哲學。」 and revised 「道家相信，人順己之道而行。」 to 「道家相信，人必須順己之道而行。」 Both examples appear in the skill. A third passage tested the same distinction in a new setting.
+**Earlier trial before the cadence check.** A fresh reader using the staged skill retained 「貓用不著哲學。」 and revised 「道家相信，人順己之道而行。」 to 「道家相信，人必須順己之道而行。」 Both examples appeared in that version of the skill. A third passage tested the same distinction in a new setting.
 
 - Source — “We had no need of a guide. But we had to be back before dark.”
 - Draft — 「我們用不著嚮導。可天黑以前，我們就回來了。」
