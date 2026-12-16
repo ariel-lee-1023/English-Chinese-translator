@@ -17,6 +17,10 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Changed — 2026-12-16
+
+- The four-pass workflow now checks whether the source and translation allow the same conclusions about what happened, what was required and what was permitted. The final pass checks translated headings and requested editorial titles against the original passage and the finished translation.
+
 ### Added — 2026-12-06
 
 - Added a mainland Chinese stage 3 guide drawn from paired passages in all four Becker lectures and He Zhaowu’s translation. An explicit mainland Chinese brief selects this guide. The default Zhu Yikang pass now explicitly checks names and terminology against Taiwan usage, and the He pass checks them against mainland usage. Both routes use Yu Guangzhong for the stage 4 syntax read. The README and core skill are in English.

@@ -29,7 +29,9 @@ flowchart TD
     E -->|Yes| G["Check terms, notes and format"]
 ```
 
-Stage 3 reads the corrected translation on its own. Stage 4 reads the whole final text in its target language, then checks every adopted edit against the source.
+Stage 2 tests whether the draft preserves the force of each claim. Could a reader conclude that someone signed a form? “She left without signing” rules that out. “She left without having to sign” leaves it open. The same check works in either translation direction.
+
+Stage 3 reads the corrected translation on its own. Stage 4 checks every adopted edit against the source after reading the whole final text in its target language. It also compares headings and requested editorial titles with the source passage and the final paragraph.
 
 | Target | Stage 3 · Edit the draft | Stage 4 · Read before delivery |
 |---|---|---|

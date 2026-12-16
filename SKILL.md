@@ -17,7 +17,7 @@ Work through the four passes in order on the whole supplied text. A short passag
 
 ### 1. Draft the translation
 
-Read the entire source, including headings, notes, captions and the end of the argument. Establish the reader, purpose, genre, speaker, relationship to the reader, target locale and required terminology. Distinguish a report of someone else's position from the author's own claim, a courtesy request from an obligation, or a literary refrain from accidental repetition. Use the text's structure and the reader's task to settle local choices. Use an established target name or pinyin as appropriate and follow supplied naming conventions.
+Read the full source, including headings, notes, captions and the end of the argument. Establish audience, purpose, genre, speaker, relationship to the reader, locale and terminology. Identify whose claim it is and how firmly the speaker makes it. Keep observations distinct from judgments of necessity, obligation or permission. Distinguish requests from orders and refrains from accidental repetition. Follow supplied naming conventions, using established names or pinyin as appropriate.
 
 Draft every unit within the requested scope. Keep dialogue turns, verse lines, paragraphs, numbered clauses, table cells and subtitle cues in their assigned places when the format requires it. Split or combine sentences within those boundaries as needed. Check that the draft reaches the last unit and covers the captions and notes included in the commission. A familiar genre can suggest idiom or a customary sequence. Adding an absent fact, service, diagnosis or request requires an explicit adaptation brief and supporting material.
 
@@ -25,7 +25,9 @@ Draft every unit within the requested scope. Keep dialogue turns, verse lines, p
 
 Read source and draft side by side, passage by passage. For **each source claim**, find its counterpart in the draft to catch omissions. For **each target claim**, identify its basis to catch additions. At a change of speaker or subject, name who does what to whom, who reports it, and what each pronoun or defined term denotes. An English subject sometimes needs stating. When the source leaves the agent open, keep that uncertainty.
 
-Check what a negative, hedge, condition or exception governs. Test a conditional reading by asking what the sentence permits the reader to conclude when the condition fails. Compare permission, advice, obligation and prediction in context. Check the speech act as well as the words. A title addressed to one listener identifies a relationship. Turning it into a rule for everyone with that title adds a claim. Check attribution, time sequence, degree of certainty, warning strength and tone, as well as figures, units, dates, names and cross-references. Keep numerical precision and ambiguous dates intact. Repair discrepancies in the draft before the target-only read. A literary ambiguity or a specialist term can be the right match even when a smoother substitute is available.
+**Preserve the force of the claim in both directions.** Did she sign on her way out? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against source and draft. If the answers differ, revise. Use equivalents of “need not” only when the source supports that reading. Check each modal in context. “She need not sign” denies a requirement. “She must not sign” forbids signing. “She must be home by now” can express an inference.
+
+Check what each negative, hedge, condition or exception governs. Ask what follows if a condition fails. Keep advice, requests, warnings and predictions as strong as the speaker makes them. A form of address can identify a relationship to one listener. Turning it into a rule for everyone with that title adds a claim. Check attribution, sequence, tone, figures, units, dates, names and cross-references. Preserve numerical precision and genuine ambiguity. Repair discrepancies before the target-only read.
 
 ### 3. Edit the translation on its own
 
@@ -64,7 +66,9 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 
 **For Chinese to English**, use [George Orwell’s guide to English prose](references/reference-orwell-english.md) for a final read of the entire English text, including passages left untouched in stage 3. Where a stock phrase, weak verb or abstraction blurs what happened, try stating the action in ordinary English. Check the Chinese before naming an actor or making a claim more definite. If the translator introduced the fog, use the clearer wording. If the source speaker chose a euphemism, an evasive formula or an ironic image, preserve its effect and attribution. Keep a precise technical term where a paraphrase would change its meaning. Verify that each revision still reads naturally in the selected English locale and preserves any fixed names or quoted wording.
 
-**For both directions**, compare every edit adopted in stage 3 or during this final read with the corresponding source passage and its neighbors. Verify who acts or speaks, what happened, and how far a qualification, condition or obligation extends. If an edit shifts the meaning or voice, revise it or restore the earlier wording. Read the resulting sentence in its target paragraph and check it against the source again.
+**For both directions**, compare every edit with its source and neighbors. Recheck who acts or speaks, what happened and how far each qualification extends. If smoothing a sentence changed its force or voice, revise or undo the edit and check it again in context.
+
+Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
 
 Check the complete delivery for consistent terms and names, note markers attached to the correct claims with corresponding notes in order, headings, lists, line breaks, tags, code, links, placeholders such as `{name}` and `%s`, and cue numbers and timings where applicable. Apply the requested output format and any project-specific article or bilingual Markdown conventions. Release when each adopted edit survives the comparison, document-wide checks are complete and the reader can follow the finished text in the intended locale. Source meaning, authorial voice and genre requirements take precedence over a stylistic preference.
 
@@ -76,7 +80,7 @@ Identify what the translator can actually inspect and what the target reader wil
 
 ## Loading depth by stage and scenario
 
-Start with the current stage and translation direction. Use the **default** guide for that pass. Add a **conditional** guide when its stated problem arises, consulting the relevant section. In stages 1 and 2, work from the brief, source and draft unless a listed condition applies. If a draft is supplied, check its coverage before bilingual revision.
+Use the **default** guide for the current stage and direction. Consult a **conditional** guide only for the issue listed. In stages 1 and 2, otherwise work from the brief, source and draft.
 
 | Stage | Direction | When to use it | Reference and decision |
 |---|---|---|---|
@@ -94,6 +98,6 @@ Start with the current stage and translation direction. Use the **default** guid
 | 4 · Final verification | Chinese → English | Default. Read the entire final English text for precision and voice. | [George Orwell](references/reference-orwell-english.md) — check diction and voice, retain the selected English locale, and verify every adopted edit against the Chinese. |
 | 4 · Final verification | Both | Conditional. The final delivery depends on cue boundaries, timing, caption placement or visible labels. | [Zhang & Feng](references/reference-zhang-multimodal.md) — check the wording against the available final medium and its constraints. |
 
-At stage 4, check final English against the Chinese source and final Chinese against the English source. Apply the document-wide checks in both directions. The translation brief sets the target locale and genre. For another explicitly specified Chinese locale, follow that audience’s conventions. Specialist examples illustrate translation choices. Use the current source and brief for legal or medical details.
+Follow the brief for genre and any other requested Chinese locale. Specialist examples illustrate translation choices. Take legal and medical details from the current source and brief.
 
-**Books**: 8 | **Updated**: 2026-12-06 | **Depth**: study
+**Books**: 8 | **Updated**: 2026-12-16 | **Depth**: study

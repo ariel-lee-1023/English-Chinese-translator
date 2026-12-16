@@ -1,5 +1,27 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Preserving the force of a claim
+
+An independent reader used the staged skill and its guides in a fresh conversation. The reader received the three tasks below without suggested answers. These are single editorial trials. They do not measure reliability across runs.
+
+**Revise a Taiwan Chinese draft.** The source reads “The children found their way home without asking for directions. In the morning they were told they need not take the same route again.” The supplied draft was 「孩子們無須問路就找到了回家的路。早上，有人告訴他們，不得再走同一條路。」
+
+> 孩子們沒問路就找到了回家的路。早上，有人告訴他們，不必再走同一條路。
+
+The first sentence says what the children did. The second leaves them free to take the same route. The revision corrects both 「無須」 and 「不得」 while retaining a genuine 「不必」.
+
+**Translate into English.** The source was 「她沒有報名。她的同事不必報名。來賓可以旁聽，但不得錄音。」
+
+> She didn’t register. Her colleagues don’t have to register. Guests may sit in but must not make audio recordings.
+
+The translation keeps the woman's action, her colleagues' exemption, the guests' permission and the recording ban distinct.
+
+**Write a bilingual editorial title.** The source reads “Swimmers here learned to float long before anyone explained buoyancy to them. Even now, most float quite happily without asking what keeps them up.”
+
+> Most Swimmers Here Float Happily Without Asking What Keeps Them Afloat（這裡的泳客大多浮得很自在也不問自己為什麼浮得起來）
+
+Both titles retain the local scope and the qualifier “most.” Both describe the swimmers' behavior without advising them whether to ask.
+
 ## 2026-12-06 英文終審
 
 兩位審讀者各按修訂後的技能校訂一段中譯英初稿，先依 Williams 與 Bizup 處理第三階段，再依 Orwell 通讀第四階段的完整英文並對照中文。下列保留初稿與實際交付。
