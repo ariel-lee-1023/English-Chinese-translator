@@ -27,6 +27,8 @@ Compare each passage side by side. Trace **each source claim** to the draft for 
 
 **Preserve the force of the claim in both directions.** Did she sign? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against both texts. Revise if the answers differ.
 
+**Whose judgment does the wording convey?** Distinguish what makes an act appealing to the person who performs it from how the author judges it. A verb suggesting relief can soften a rebuke. Keep the act distinct from its consequences. Preserve the degree of praise or blame without inventing a motive.
+
 **Whose expectation does the connective express?** In prose and titles, try expanding the link to “even though X, still Y.” Who finds Y surprising? If the expectation belongs to the reader alone, let the order and rhythm of the facts carry any irony. In “Cats Live Well Without Asking How to Live,” *yě* can suggest that living well normally requires asking. Here *ér* quietly links the facts. Read both versions aloud. Check for unintended contrast or causation. Preserve genuine concessions and keep *yě* where it means “also.”
 
 **Need and necessity.** Distinguish what someone needs (*xūyào*), what is necessary (*bìyào*), what a rule requires (*yāoqiú*) and what it permits (*yǔnxǔ*). Preserve who needs what, who judges it necessary and for what purpose. Leave open what the author leaves open. For “She need not sign” in isolation, prefer *tā bù xūyào qiānzì*. Calling the signature unnecessary adds a judgment. “She must not sign” forbids signing. “She must be home by now” can express an inference.
@@ -79,6 +81,8 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 **For both directions**, compare each edit with the source and draft in context. Check who acts or speaks, what happened, the claim’s force and each qualification’s scope. Revise or undo edits that needlessly sacrifice idiom, voice or rhythm.
 
 Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
+
+Trace recurring images from the title to the conclusion. When a metaphor carries the author's judgment, preserve the connection and let readers draw the implications the source leaves unstated.
 
 Check the complete delivery for consistent terms and names, note markers attached to the correct claims with corresponding notes in order, headings, lists, line breaks, tags, code, links, placeholders such as `{name}` and `%s`, and cue numbers and timings where applicable. Apply the requested output format and any project-specific article or bilingual Markdown conventions. Release when each adopted edit survives the comparison, document-wide checks are complete and the reader can follow the finished text in the intended locale. Source meaning, authorial voice and genre requirements take precedence over a stylistic preference.
 

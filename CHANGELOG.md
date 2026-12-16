@@ -19,6 +19,7 @@ For a skill, the version numbers are read as follows:
 
 ### Changed — 2026-12-16
 
+- Distinguish the appeal of an action from the author's judgment of it. Check that a central metaphor retains its force across the title, argument and conclusion.
 - Check whose expectations a connective introduces. Preserve understated irony when the author lets readers draw the contrast from two facts.
 - Choose between *bì* and *bìxū* by reading the sentence for cadence and checking whether it expresses a requirement, a prediction or an inference.
 - Keep idioms that convey the author's meaning and tone. When a draft misses the force of a modal, try restoring it in place and check the result against the original phrasing and rhythm.

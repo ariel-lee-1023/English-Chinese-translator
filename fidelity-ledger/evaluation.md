@@ -1,5 +1,16 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Whose judgment does the wording convey?
+
+In *The Abdication of Judgment*, the prospect of relief explains why people welcome a way of avoiding difficult judgments. The title criticizes their choice. Read the title again after the closing image of surrender.
+
+| Wording | Editorial test |
+|---|---|
+| 卸下判斷之責 | Whose experience does the verb evoke? The relief of setting down a burden can displace the criticism in the title. |
+| 判斷力的喪失 | What has happened? A loss of capacity can follow the decision to yield authority. This wording gives the consequence in place of the act. |
+| 判斷的退位 | What links the title to the conclusion? The image of relinquishing authority anticipates surrender. Readers can infer the responsibility at stake. |
+| She was glad to lay down that burden. 她很高興能卸下這副重擔。 | Here the speaker explicitly describes her relief. The verb preserves that point of view. |
+
 ## 2026-12-16 Whose expectation does a connective express?
 
 Read each pair aloud. Expand the implied link, then check who supplies the expectation and whether the source commits to it.
