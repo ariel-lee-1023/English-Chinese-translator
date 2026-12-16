@@ -1,5 +1,26 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Preserving a good draft during revision
+
+These two passages from John Gray’s *Feline Philosophy* call for different editorial decisions.
+
+| Source | Draft | Revision | Reason |
+|---|---|---|---|
+| Cats have no need of philosophy. | 貓用不著哲學。 | 貓用不著哲學。 | The idiom already conveys the meaning and the dry wit. |
+| we must follow the way within us | 順己之道而行 | 必須順己之道而行 | The draft needs the force of “must.” Its diction and cadence already suit the Taoist context. |
+
+In the first passage, Gray has just suggested that the philosopher who tried to teach his cat would have done better to learn from it. The matter-of-fact 「用不著」 lets the irony carry over. 「貓不需要哲學」 conveys the basic sense, but standardizing the wording costs the line some of its wit. The distinction between need and necessity leaves room for idiom.
+
+In the second passage, 「人必須循著內在的道而行」 restores the force of “must” at the cost of the more graceful 「順己之道而行」. Read the smaller correction in its sentence, 「道家相信，人必須順己之道而行，說的也是這個意思。」 Check both the meaning recovered and the phrasing retained.
+
+**One revision trial.** A fresh reader using the staged skill retained 「貓用不著哲學。」 and revised 「道家相信，人順己之道而行。」 to 「道家相信，人必須順己之道而行。」 Both examples appear in the skill. A third passage tested the same distinction in a new setting.
+
+- Source — “We had no need of a guide. But we had to be back before dark.”
+- Draft — 「我們用不著嚮導。可天黑以前，我們就回來了。」
+- Result — 「我們用不著嚮導。可我們得在天黑以前回來。」
+
+The reader kept the first sentence and corrected the second. The source gives a deadline and leaves open whether the travelers met it. Adding a modal alone to the draft would leave 「就回來了」 suggesting that they did.
+
 ## 2026-12-16 Need, necessity and the speaker's judgment
 
 These examples specify the intended readings for the stage 2 check. The passage determines the choice in either direction.

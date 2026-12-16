@@ -23,21 +23,25 @@ Draft every unit within the requested scope. Keep dialogue turns, verse lines, p
 
 ### 2. Check the draft against the source
 
-Read source and draft side by side, passage by passage. For **each source claim**, find its counterpart in the draft to catch omissions. For **each target claim**, identify its basis to catch additions. At a change of speaker or subject, name who does what to whom, who reports it, and what each pronoun or defined term denotes. An English subject sometimes needs stating. When the source leaves the agent open, keep that uncertainty.
+Compare each passage side by side. Trace **each source claim** to the draft for omissions and **each target claim** back to the source for additions. When speakers or subjects change, check who does what to whom, who reports it and what pronouns or defined terms denote. Supply subjects as English requires, preserving uncertainty about who acted.
 
 **Preserve the force of the claim in both directions.** Did she sign? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against both texts. Revise if the answers differ.
 
 **Need and necessity.** Distinguish what someone needs (*xūyào*), what is necessary (*bìyào*), what a rule requires (*yāoqiú*) and what it permits (*yǔnxǔ*). Preserve who needs what, who judges it necessary and for what purpose. Leave open what the author leaves open. For “She need not sign” in isolation, prefer *tā bù xūyào qiānzì*. Calling the signature unnecessary adds a judgment. “She must not sign” forbids signing. “She must be home by now” can express an inference.
 
-Check what each negative, hedge, condition or exception governs. Ask what follows if a condition fails. Keep advice, requests, warnings and predictions as strong as the speaker makes them. A form of address can identify a relationship to one listener. Turning it into a rule for everyone with that title adds a claim. Check attribution, sequence, tone, figures, units, dates, names and cross-references. Preserve numerical precision and genuine ambiguity. Repair discrepancies before the target-only read.
+**Keep a good idiom.** Let context guide the wording of “need.” In John Gray’s “Cats have no need of philosophy,” *yòng bu zháo* conveys the lack of need. Standardizing it to *bù xūyào* dulls the dry wit.
+
+**Restore missing force in place.** First check whether the phrasing already conveys the force of a modal. If only that force is missing, try adding just the modal. For Gray’s “we must follow the way within us,” prefix *shùn jǐ zhī dào ér xíng* with *bìxū* to retain the Taoist register and cadence.
+
+Check the scope of negatives, hedges, conditions and exceptions. What follows if a condition fails? Preserve the force of advice, requests, warnings and predictions. A form of address can identify a relationship to one listener. Turning it into a rule for everyone with that title adds a claim. Check attribution, sequence, tone, figures, units, dates, names and cross-references. Preserve numerical precision and genuine ambiguity. Repair discrepancies before the target-only read.
 
 ### 3. Edit the translation on its own
 
-Set the source aside. Read the **corrected translation alone**, paragraph by paragraph, as a reader of this genre in the requested locale (by default, Taiwan or the United States). Notice exactly where the reader must reread, loses track of the speaker, expects a different collocation, or mistakes an example for a conclusion. For each real problem, locate the words, describe the reader's difficulty, and propose replacement wording in its sentence or sentence group. Read the proposal with its neighbors. Keep an effective original reading when a rewrite has no identifiable benefit. Word choice, length, repetition and voice prompt inspection. None has a quota.
+Read the **corrected translation alone**, paragraph by paragraph, for the genre and locale. Where does a reader stumble, lose track of the speaker, expect a different collocation or mistake an example for a conclusion? Identify the difficulty before editing. Leave effective wording alone. Try the smallest change that fully resolves the problem. Recast the sentence if the local fix still reads poorly in context.
 
 **English to Chinese · Taiwan usage (default)**
 
-Use [Zhu Yikang’s Chinese prose guide](references/reference-zhu-yikang-voice.md) to read and revise the corrected Chinese draft as a whole. Select the techniques that fit the genre. Rewrite each passage that needs work, then read it with the sentences on either side: the reader should be able to follow the action, hear whose voice it is and feel where the emphasis falls.
+Read the whole draft with [Zhu Yikang’s Chinese prose guide](references/reference-zhu-yikang-voice.md). Choose techniques suited to the genre. Read each revision with its neighbors to check the action, voice and emphasis.
 
 - Read two adjacent sentences together. A place or object introduced in the first can open the second and lead the reader to the next detail. At a change of actor or viewpoint, name the person where the change occurs, using a name or role the source establishes. Let successive actions by the same person share a subject.
 - Read the narrator’s words, reported speech and direct quotations aloud in sequence. Use attribution, forms of address and sentence endings to distinguish the voices. A reader should hear who is speaking, how the speaker addresses the listener and where the narrator resumes.
@@ -68,7 +72,7 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 
 **For Chinese to English**, use [George Orwell’s guide to English prose](references/reference-orwell-english.md) for a final read of the entire English text, including passages left untouched in stage 3. Where a stock phrase, weak verb or abstraction blurs what happened, try stating the action in ordinary English. Check the Chinese before naming an actor or making a claim more definite. If the translator introduced the fog, use the clearer wording. If the source speaker chose a euphemism, an evasive formula or an ironic image, preserve its effect and attribution. Keep a precise technical term where a paraphrase would change its meaning. Verify that each revision still reads naturally in the selected English locale and preserves any fixed names or quoted wording.
 
-**For both directions**, compare every edit with its source and neighbors. Recheck who acts or speaks, what happened and how far each qualification extends. If smoothing a sentence changed its force or voice, revise or undo the edit and check it again in context.
+**For both directions**, compare each edit with the source and the earlier draft in context. Check who acts or speaks, what happened and how far each qualification extends. Did the fix preserve the draft’s strengths in idiom, voice and rhythm? Revise or undo any edit that sacrifices them needlessly.
 
 Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
 
