@@ -1,5 +1,19 @@
 # 定稿審讀的評估
 
+## 2026-12-16 Need, necessity and the speaker's judgment
+
+These examples specify the intended readings for the stage 2 check. The passage determines the choice in either direction.
+
+| Source | Suggested rendering | What the author commits to |
+|---|---|---|
+| She did not sign. | 她沒簽字。 | A statement about what happened. |
+| She need not sign. | 她不需要簽字。 | The statement concerns her. It leaves open whether she signs and why she might choose to. |
+| In my view, her signature is unnecessary. | 我認為沒有必要讓她簽字。 | The speaker judges whether signing is necessary. |
+| The rules require her to sign. | 規定要求她簽字。 | The rules impose a requirement. |
+| The rules allow her to sign. | 規定允許她簽字。 | The rules grant permission. |
+
+In the second example, 「無此必要」 drops the person and can introduce an assessment of the act itself. In the third, omitting 「我認為」 would obscure whose judgment it is. Use the same distinction when shortening a passage into a title.
+
 ## 2026-12-16 Preserving the force of a claim
 
 An independent reader used the staged skill and its guides in a fresh conversation. The reader received the three tasks below without suggested answers. These are single editorial trials. They do not measure reliability across runs.

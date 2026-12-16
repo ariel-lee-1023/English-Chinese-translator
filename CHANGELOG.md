@@ -19,6 +19,7 @@ For a skill, the version numbers are read as follows:
 
 ### Changed — 2026-12-16
 
+- Separate what a person needs from what a rule requires and what a speaker considers necessary. Preserve the person concerned when translating “need not.”
 - The four-pass workflow now checks whether the source and translation allow the same conclusions about what happened, what was required and what was permitted. The final pass checks translated headings and requested editorial titles against the original passage and the finished translation.
 
 ### Added — 2026-12-06

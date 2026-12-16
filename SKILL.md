@@ -17,7 +17,7 @@ Work through the four passes in order on the whole supplied text. A short passag
 
 ### 1. Draft the translation
 
-Read the full source, including headings, notes, captions and the end of the argument. Establish audience, purpose, genre, speaker, relationship to the reader, locale and terminology. Identify whose claim it is and how firmly the speaker makes it. Keep observations distinct from judgments of necessity, obligation or permission. Distinguish requests from orders and refrains from accidental repetition. Follow supplied naming conventions, using established names or pinyin as appropriate.
+Read the full source, including headings, notes, captions and the end of the argument. Establish audience, purpose, genre, speaker, relationship to the reader, locale and terminology. Identify whose claim it is and how firmly the speaker makes it. Distinguish actions from needs and requirements, requests from orders and refrains from accidental repetition. Follow supplied naming conventions, using established names or pinyin as appropriate.
 
 Draft every unit within the requested scope. Keep dialogue turns, verse lines, paragraphs, numbered clauses, table cells and subtitle cues in their assigned places when the format requires it. Split or combine sentences within those boundaries as needed. Check that the draft reaches the last unit and covers the captions and notes included in the commission. A familiar genre can suggest idiom or a customary sequence. Adding an absent fact, service, diagnosis or request requires an explicit adaptation brief and supporting material.
 
@@ -25,7 +25,9 @@ Draft every unit within the requested scope. Keep dialogue turns, verse lines, p
 
 Read source and draft side by side, passage by passage. For **each source claim**, find its counterpart in the draft to catch omissions. For **each target claim**, identify its basis to catch additions. At a change of speaker or subject, name who does what to whom, who reports it, and what each pronoun or defined term denotes. An English subject sometimes needs stating. When the source leaves the agent open, keep that uncertainty.
 
-**Preserve the force of the claim in both directions.** Did she sign on her way out? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against source and draft. If the answers differ, revise. Use equivalents of “need not” only when the source supports that reading. Check each modal in context. “She need not sign” denies a requirement. “She must not sign” forbids signing. “She must be home by now” can express an inference.
+**Preserve the force of the claim in both directions.** Did she sign? “She left without signing” rules it out. “She left without having to sign” leaves it open. Test the same possibility against both texts. Revise if the answers differ.
+
+**Need and necessity.** Distinguish what someone needs (*xūyào*), what is necessary (*bìyào*), what a rule requires (*yāoqiú*) and what it permits (*yǔnxǔ*). Preserve who needs what, who judges it necessary and for what purpose. Leave open what the author leaves open. For “She need not sign” in isolation, prefer *tā bù xūyào qiānzì*. Calling the signature unnecessary adds a judgment. “She must not sign” forbids signing. “She must be home by now” can express an inference.
 
 Check what each negative, hedge, condition or exception governs. Ask what follows if a condition fails. Keep advice, requests, warnings and predictions as strong as the speaker makes them. A form of address can identify a relationship to one listener. Turning it into a rule for everyone with that title adds a claim. Check attribution, sequence, tone, figures, units, dates, names and cross-references. Preserve numerical precision and genuine ambiguity. Repair discrepancies before the target-only read.
 
