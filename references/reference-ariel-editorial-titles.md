@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Editorial Titles
 
-**Format**: md | **Sections**: 9 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 10 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel 自擬標題的經驗*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -135,6 +135,27 @@ Three revisions from Oswald Spengler illustrate these choices.
 - **The Decline of the West, Vol. I, Chapter II. Find the connection across subjects.** The contrast between eye and intellect in Greek and Western mathematics took a full sentence to explain. Shortening it to “Each High Culture Has Its Own Mathematics” left the reader with a difference between cultures. It lost the kinship Spengler sees within each culture. He finds the idea of calculus already expressed in Gothic architecture centuries before mathematicians formulated it. He also hears the same ordering of infinite space in Baroque music that he sees in mathematical analysis. **A Culture Speaks the Same Language in Art and Mathematics（一個文化的藝術和數學說著同一種語言）**
 - **The Decline of the West, Vol. I, Chapter III. Recover the consequence hidden in a metaphor.** Spengler writes, “Cultures are organisms, and World history is their collective biography.” On its own, 「世界史是各大文化的合傳」 can mean little more than that world history recounts the histories of different cultures. Follow the claim about organisms to the point where Spengler tells us how to recognize death. The very fulfillment of a culture’s creative possibilities ends its life, even though the civilization it becomes can endure for centuries. **A Culture Dies When It Realizes Its Full Potential（文化一旦實現全部潛能就死了）**
 - **Man and Technics, Chapter V. Keep the reversal that joins the beginning to the end.** 「西方人駕馭自然的雄心會比煤礦先枯竭」 gives a memorable reply to a particular forecast about fuel supplies. The chapter traces what happens to the inventor’s ambition to command nature. The machine built to carry out human commands comes to dictate how people live. Repeating “masters” and 「駕馭」 makes the change of master visible without an explanation. **Man Masters Nature and the Machine Masters Man（人駕馭自然卻被機器駕馭）**
+
+### Writing a title in the narrator’s voice
+
+**In a first-person adaptation, keep the author’s insight and give the narrator the choice of words, details and emphasis.** Replacing “the cat” with “I” can leave a human philosopher speaking. Establish who is speaking, to whom, at what moment and with what knowledge. What would this particular narrator notice first, want, fear, take for granted or find ridiculous? Look for a gesture, sensation, habit or exchange in the text through which the speaker can make the point.
+
+Keep track of who knows what. A cat can tell us what it did when a hand reached out. Whether the human took that gesture for a promise belongs to the human’s side of the encounter. If the piece gives several characters a voice, choose a moment that illuminates their shared predicament without giving one speaker another’s memories or settling a question the author leaves open.
+
+Five title revisions for the first-person adaptations of John Gray’s *Feline Philosophy* illustrate two different problems. These are editorial titles for the adaptations, distinct from Gray’s chapter headings and the titles of the bilingual translations.
+
+**When the judgment sounds too human (「太人不貓」), find the experience that gives the narrator grounds to say it.**
+
+- **Chapter 1.** 「你愛上了我就以為馴服了我」 diagnoses the human’s mistake from the outside. The cat knows exactly what it will accept from the hand that feeds it. One verb, “take,” brings out the difference between dependence and obedience. **I Take Tuna from You but Never Orders（我吃你餵的鮪魚可不聽你使喚）**
+- **Chapter 4.** 「我愛你也能獨自過得快活」 could come from a human lover. The cat exposes its most vulnerable spot to someone it trusts and chooses several homes for itself. Those two acts let the reader see how readily a human mistakes trust for exclusivity. **I Let You Rub My Belly but I Never Said This Was My Only Home（我讓你摸肚皮可沒說我只有這一個家）**
+- **Chapter 6.** 「我嘗盡了苦卻不知悲劇為何物」 gives the cat a human critic’s vocabulary. Return to Mèo on the window ledge. Gray’s closing thought is that meaning comes by chance and vanishes almost before we notice it. “Just” and 「剛剛」 catch the instant as it passes. The whiskers tell us whose instant it was. **The Meaning of Life Just Brushed My Whiskers（生命的意義剛剛拂過我的鬍鬚）**
+
+**When the title puzzles the reader (「不明就裡」), recover the missing action or distinction.**
+
+- **Chapter 2.** 「你找我作伴是為了躲開自己」 leaves “yourself” unexplained. Give the cat a quarry and name what pursues the human. The repeated verb changes direction. **I Chase Mice and Your Worries Chase You（我追著老鼠跑你被心事追著跑）**
+- **Chapter 3.** 「我用不著活成自己心目中的樣子」 leaves the reader guessing which ideal the cat rejects. English uses “good” twice to distinguish flourishing from meeting a standard of conduct. Chinese makes the distinction audible in 「乖」 and 「過得很好」. **I Can Lead a Good Life Without Being a Good Cat（我不當乖貓也能過得很好）**
+
+Read each language aloud as the narrator’s opening line. Could a different speaker deliver it unchanged? If so, ask which part of the experience belongs to this speaker. Then cover the title’s most colorful detail. What part of the judgment disappears with it? Keep the detail when it does real work. A catchphrase, a “meow” or a scattering of cute animal words cannot supply a point of view. Finally, read the title alone and state the insight in plain words. Both the voice and the insight should survive in each language.
 
 ### Choosing between competing titles
 
