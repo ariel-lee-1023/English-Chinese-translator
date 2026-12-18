@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Editorial Titles
 
-**Format**: md | **Sections**: 10 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 11 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel 自擬標題的經驗*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -79,6 +79,27 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 - **Participation in Government. Name the act readers might mistake for something else.** Ask what readers would picture on seeing “participation in government” or 「參與政務」. Voting and public debate are plausible readings. Kohr’s satire turns on who pays, who does the work and who thinks they rule. Citizens pay the government to do a job, do it themselves for free and take the broom in their hands as proof that they are in charge. Keep the reversal clear even for readers who have never encountered the image. **Taxpayers Do the Government’s Work for Free and Think They Are in Charge（納稅人無償替政府幹活還以為自己當家作主）**
 - **The New Tyrant. Show how the same people wield power and come under it.** 「壓迫學生的暴君正是學生自己聚成的群眾」 leaves the reader to work out what the tyrant does. Follow the power students gain from their numbers to the student who disagrees with them. **The More Power Students Gain from Their Numbers the Less Dissent They Tolerate in Their Ranks（學生愈是人多勢眾就愈容不得同學唱反調）**
 - **How to Face a Bad Grade. Keep the act that gives the satire its target.** 「低分考驗的是學生入大學時就該有的成熟」 offers a familiar lesson about setbacks. Kohr asks what a diploma certifies when students pressure teachers into raising their grades. The pressure matters. Dropping it would turn a warning about a particular practice into a verdict on every graduate. **A Degree Won by Demanding Higher Grades Certifies Only a Prolonged Adolescence（靠討分數拿到的大學文憑只證明青春期延長了）**
+
+### Revising a group of titles in one pass
+
+Ariel accepted all six Havel titles after one round of revision. Each draft had a passage to support it. The decisive question was how much of the chapter that passage could explain. **Before polishing the wording, decide whether to keep the claim, make the relationship explicit or choose a different claim.**
+
+**Too long (「太囉嗦」). Try two cuts.** First express the same judgment in fewer words. Then put the whole episode aside and ask what the author discovered through it. Compare the two versions against the rest of the chapter. Sometimes the extra words are doing the work of explaining why a minor incident matters.
+
+- **The Power of the Powerless, XVII. Keep the claim.** In 「政權得裝作守法，異議者就能拿法律約束它」 the need to keep up appearances already explains why the regime is vulnerable. Let 「裝點門面」 describe the laws and give those same laws the unexpected power to restrain. Keep “can” and 「能」. Havel saw officials grow more careful under scrutiny without mistaking procedural compliance for justice. **Even Laws Kept for Show Can Restrain a Regime（裝點門面的法律也能約束政權）**
+- **Disturbing the Peace, II. Writing for the Stage. Change the claim.** Shortening 「小劇場不理會意識形態之爭反倒顯出了論戰的可笑」 would still leave one performance at Semafor speaking for the chapter. Follow Havel from his discovery that a society can recognize itself in the theatre to his account of what spectators recognize in the wildest antics. The new title keeps the stage and changes the subject to the audience. **Audiences Recognized Themselves in the Absurdity on Stage（觀眾在臺上的胡鬧裡認出了自己）**
+
+**Unclear (「不明就裡」). Find the missing step.** Imagine a reader who has never seen the example. What would you have to explain for the two halves of the title to fit together? If the explanation makes a stronger title, keep the relationship and leave the example in the text.
+
+- **The Power of the Powerless, VI.** 「標語誰也不讀，卻人人都在逼別人服從」 leaves the reader wondering how an unread slogan compels anyone. Each person who puts one up helps set the standard everyone else feels obliged to meet. By complying, each helps enforce the rule on the other. **Totalitarian Rule Relies on the Ruled to Police Each Other（極權統治靠被統治者彼此管束）**
+
+**Too narrow (「話題太窄」). Change the scale while keeping the discovery specific.** Try removing the most vivid example. Which judgment still explains the other episodes? In a historical account, check who set events in motion. In an argument, check what the example threatens, enables or explains. Sometimes the smallest actor is indispensable.
+
+- **Disturbing the Peace, III. Facing the Establishment.** 「要求審判叛國賊比信守承諾容易」 rests on a single confrontation. Trace who moved whom across the chapter. The editors who fought to save *Tvář* emboldened reformers in the Writers’ Union. In 1968 the party leaders who drew strength from popular demands scrambled to keep up with them. **The People Led the Reformers in the Prague Spring（布拉格之春是民眾推著改革派往前走）**
+- **The Power of the Powerless, II.** 「統治你的國家也是你唯一的雇主」 isolates one means of control. Read the opening comparison with classical dictatorship alongside the closing account of life in the Soviet bloc. Revolutionary fervor had vanished and Western consumer values had taken hold. Ask what kind of power remained secure through both changes. **Totalitarian Rule Can Hold Firm in a Consumer Society（極權統治在消費社會照樣穩固）**
+- **The Power of the Powerless, VII.** 「一個人不肯再演，人人都看得出這是場戲」 ends at the exposure of a pretense. Keep the one person. A regime that depends on universal participation in a lie is vulnerable to a single exception. Naming what that person threatens brings the political force of the act into view. **One Person Living in Truth Can Threaten an Entire Regime（一個人活在真實中就能威脅整個政權）**
+
+**Read neighboring titles together, then cover each in turn.** Sections VI and VII explain opposite sides of the same dependence. One shows how ordinary people sustain the regime. The next shows why even one person can threaten it. Each title should make sense alone, and reading both should reveal a further connection. Use this test before the first delivery.
 
 ## Worked Example
 
