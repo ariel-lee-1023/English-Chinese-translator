@@ -1,6 +1,6 @@
 # Ariel’s Guide to First-Person Adaptation
 
-**Format**: md | **Sections**: 6 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 8 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee’s editorial decisions during the revision of six bilingual first-person adaptations of John Gray’s *Feline Philosophy: Cats and the Meaning of Life* (Farrar, Straus and Giroux, New York, first American edition, 2020). The first-person passages below illustrate editorial choices. They are adaptations, including imagined scenes, and should never be quoted as Gray’s words or presented as eyewitness accounts.
 
@@ -20,11 +20,30 @@ For each relevant passage, jot down the author’s claim in plain words. Record 
 
 Ask whether a reader could take in every detail of the scene and still miss the author’s judgment. If so, give the speaker a line that makes the judgment explicit. When space is tight, cut an invented flourish first. A request to fit each piece into a single note gives you a reason to be economical with the staging. It leaves the scope of the argument intact.
 
+### Keep the people and works that give a claim its meaning
+
+**Preserve who said what, who answered, and why the answer matters.** A change to “I” can make a borrowed idea sound like the narrator’s discovery. It can also turn an argument between identifiable people into a string of opinions nobody seems to hold.
+
+1. **Read for attribution.** For each claim, identify the person, work, school or institution the source names. Record what each contributes and what the author does with it. A witness reports an event, a commission draws an inference, a historian disputes it. If the witness becomes “I,” keep all three acts distinct.
+2. **Test the name in context.** Replace it briefly with “someone,” “a philosopher” or “they.” Does the reader lose the source of the evidence, the target of a criticism, the force of an allusion or the reason a remark is funny? Keep the name in the body wherever that happens. Preserve a work’s title when the argument turns on a particular text. Leave publication details to the notes. If the source names only a school or leaves a witness anonymous, respect that degree of specificity.
+3. **Give the narrator someone to answer.** At the point of use, let the narrator recall a line, test a proposition against experience, concede a point or address its author. Use precise verbs. “She observed,” “he inferred” and “I object” assign different responsibilities. Preserve indirect attribution too. If a critic reads a novelist through an earlier thinker, identify whose reading it is. Never turn a paraphrase into a quotation or invent a meeting to explain how the narrator knows a name.
+4. **Follow each person through the whole selection.** The author may borrow an insight from someone in one passage and ridicule that same person’s conclusion in another. Repeat the name when the argument changes direction or a new speaker intervenes. A single mention elsewhere in the chapter, a list of names or a bibliography cannot restore that connection.
+
+Consider this invented example from a retrospective account of a strike.
+
+> I saw the factory gates close at noon. The commission later called it a lockout. In her history of the strike, Rivera disputes that finding.
+>
+> 中午，我親眼看見工廠大門關上了。調查委員會後來認定，這是資方採取的閉廠措施。里維拉在她寫的罷工史裡質疑這項認定。
+
+Shorten this to “I saw the lockout begin at noon” (「我親眼看見資方在中午開始閉廠」) and the witness now endorses a disputed interpretation. The witness saw the gates close. The commission supplied the explanation that Rivera questioned.
+
 ### Decide what the speaker can say
 
 Identify the narrator, the listener and the moment of telling. Separate what the speaker felt or did, what someone else inferred and what the author concludes. In literary personification a cat can entertain a philosophical idea, name it, dispute it or try it out on the person holding the tin opener. The premise of a speaking cat gives you that freedom. It gives you no evidence about what an actual cat secretly thought.
 
 If the judgment exceeds the speaker’s knowledge, let the speaker address the person who made it, report it with attribution, or move it to a reflective passage in an established narrative voice. In Chapter 4, the words “I’m scared” came to Mary while she searched for Gattino. The missing cat can say, “Those were the words that came into your head as you looked for me.” Giving him a line of dialogue that Mary heard would settle a question the memoir leaves open.
+
+Check the date of the telling as well as the date of the event. A memoirist can say “I learned years later” when the source supports it. A diary confined to the day’s events needs a clearly separate later voice for subsequent findings. A literary narrator free to address readers across centuries can signal the distance in a phrase. In Chapter 2, Samuel Johnson’s cat Hodge introduces Freud with “Long after my doctor and I are gone” (「等我跟我家博士都過世很久了」). The reader can place the comparison in time without imagining that Johnson or Hodge had read Freud.
 
 ## Worked Example
 
@@ -60,6 +79,22 @@ Gray extends the charge to the history of philosophy. Keep that reach. The cat c
 >
 > 你們的哲學史，有好大一部分，寫的就是你們怎樣膜拜自己用語詞憑空造出來的東西。我信得過的是爪子碰得到、鼻子聞得到、眼睛看得見的東西。語詞管不了我。你愛念一整晚的「老鼠」，儘管念。我要盯著那一根草。
 
+### Let the reader hear the same thinker twice
+
+The first revision of Chapter 3 named Aristotle on prudence. Elsewhere it left the cat objecting to a nameless Greek philosopher. A search for “Aristotle” would have turned up a match while missing the way Gray uses Aristotle’s own observations to question his ranking of lives.
+
+> Aristotle went out with fishermen in the Aegean. In his History of Animals he tells how dolphins suckle their young, talk among themselves and give chase to fish in company. There you have a virtue, the knack of hunting together. It helps a dolphin lead a good dolphin’s life. I hunt alone. Shall we each lose a mark for failing to hunt like the other?
+>
+> 亞里斯多德曾跟著漁夫到愛琴海上去。他在《動物誌》裡記下海豚怎麼哺育幼豚，怎麼彼此傳話，怎麼結伴追魚。懂得合夥捕魚，就是海豚的一項德性，憑這本領，海豚才過得好。我獨自打獵。我倆打獵的路數不一樣，這一項各扣一分嗎？
+
+The next paragraph opens with “Now listen to the same Aristotle” (「再聽聽同一位亞里斯多德怎麼說」). In Gray’s account, Aristotle puts contemplation of the cosmos at the summit of the good life. The cat asks who excels at it.
+
+> A Greek male who owns slaves and has a taste for philosophy. How very like Aristotle.
+>
+> 希臘人，男的，蓄奴，愛好哲學。真像亞里斯多德。
+
+Keep the three voices straight. Aristotle supplies the observations about dolphins. Gray draws out their significance for virtue and mocks the likeness between Aristotle and his ideal human being. The cat supplies the question about losing marks. Attributing that joke to Aristotle would be as misleading as leaving the reader to guess whom the joke is on.
+
 ## Decision Rules & Judgment
 
 ### Keep the terms that make a distinction possible
@@ -90,5 +125,7 @@ The last line works because the cat has already said what courage means for both
 ## Key Takeaways
 
 Read the finished prose twice. First, follow the speaker. Could this narrator have noticed these things, addressed this listener and arrived at these words? Then follow the author. For each direct judgment, point to the words in the body that express it. A heading, a vivid episode, a citation or a conclusion the reader could supply from memory cannot fill a gap in the prose.
+
+Close the notes and read the body alone. Can a reader reconstruct who made each claim, who challenged it and where the narrator stands? Check every change of position, including those involving a name already mentioned. In Chapter 2, “one,” “another” and “a third” concealed three distinct remedies for unease. A reader should be able to connect Epicurus with limiting desire, the Stoics with governing thought and Pyrrho’s followers with suspending judgment, and to hear the cat’s objection to each.
 
 For a bilingual adaptation, check the source against each language independently. Two beautifully matched paragraphs can share the same omission. Restore missing reasoning where it belongs, then reread the paragraphs on either side for voice, sequence and rhythm. If one omission came from favoring scenes over argument, check the other scenes in the requested work for the same loss. Preserve the force of what the author says outright and the openness of what the author leaves undecided.

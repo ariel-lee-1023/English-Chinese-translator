@@ -11,8 +11,8 @@
     },
     "references/reference-ariel-first-person-adaptation.md": {
       "minimum": 1800,
-      "actual": 3108,
-      "prose": 2866
+      "actual": 4460,
+      "prose": 4188
     },
     "references/reference-baer-text-formation.md": {
       "minimum": 7269,
@@ -59,7 +59,7 @@
   "runtime_sha256": {
     "SKILL.md": "fb61a6c09396a8a32960541c638c887121588638fbd16fe09add08257424543c",
     "references/reference-ariel-editorial-titles.md": "c004019b3a7ecc0fc2384c5cbd5df68ee6acd17484b6ecab6101862b20421ec8",
-    "references/reference-ariel-first-person-adaptation.md": "325d35ef930c4710c92dde41efd4d212f3642cd03e4cc0a339bb1776811f5564",
+    "references/reference-ariel-first-person-adaptation.md": "e0a06d564e5768ffdd083c0cb2272e6e8de19529851c0a209038bcd29e61b4ad",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
     "references/reference-he-zhaowu-voice.md": "dcebfd270bd8edc3f4ac2e92ebd8cb9ef58b98abdf0c91191c314c24da5ad91e",
     "references/reference-orwell-english.md": "b4a0d64dce6a401d307bfe50bb9f5c3b9f25da74fbb32316b4f4f6bf8eeb773b",

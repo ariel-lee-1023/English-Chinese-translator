@@ -40,14 +40,14 @@
         "budget": 8043
       },
       "reference-ariel-first-person-adaptation.md": {
-        "tokens": 3108,
+        "tokens": 4460,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
-        "sections": 6,
-        "budget": 6974
+        "sections": 8,
+        "budget": 7543
       },
       "reference-baer-text-formation.md": {
         "tokens": 8060,
