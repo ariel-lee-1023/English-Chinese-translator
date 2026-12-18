@@ -19,6 +19,7 @@ For a skill, the version numbers are read as follows:
 
 ### Added — 2026-12-18
 
+- Added [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Bilingual examples from *Feline Philosophy* show how to restore judgments lost in a change of voice and check each language against the original after revision.
 - Moved Ariel’s editorial title rules, draft comparisons and GPT series templates into [a dedicated guide](references/reference-ariel-editorial-titles.md). The skill loads it when writing or reviewing editorial titles and checks the finished wording in both languages. Ordinary heading translation keeps the source wording and form.
 
 ### Changed — 2026-12-16

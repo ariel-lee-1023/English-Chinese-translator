@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "distinct_sources": 9,
+  "distinct_sources": 10,
   "sources": [
     {
       "file": "translation/Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).md",
@@ -111,6 +111,17 @@
       "sha256": "2b9bcd21b39e3c0ecdf2afbf82980c9411dd094111619f61a151433434001845",
       "lines": 160,
       "minimum_estimated_tokens": 7800,
+      "source_language": "en",
+      "reference_language": "en"
+    },
+    {
+      "file": "Philosophers/John Gray/Feline Philosophy (John Gray).md",
+      "reference": "references/reference-ariel-first-person-adaptation.md",
+      "role": "Ariel Lee’s editorial guidance drawn from omissions and repairs in six bilingual first-person adaptations. The fingerprint covers John Gray’s English source for the examples.",
+      "bytes": 234032,
+      "sha256": "e313f06f248e3cc3421733b429ee3f4791cd6e94fc34e1b59ec38ab8e331d862",
+      "lines": 1783,
+      "minimum_estimated_tokens": 1800,
       "source_language": "en",
       "reference_language": "en"
     }

@@ -1,6 +1,6 @@
 ---
 name: chinese-english-master-translator
-description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. An explicit mainland Chinese brief selects He Zhaowu for the Chinese editing pass. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Use Ariel’s guide when asked to write or review editorial titles. Return the finished translation by default."
+description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. An explicit mainland Chinese brief selects He Zhaowu for the Chinese editing pass. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Use Ariel’s guides for editorial titles and explicitly requested first-person adaptations. Return the finished translation by default."
 ---
 
 # Chinese↔English Master Translator
@@ -20,6 +20,8 @@ Work through the four passes in order on the whole supplied text. A short passag
 Read the full source, including headings, notes, captions and the end of the argument. Establish audience, purpose, genre, speaker, relationship to the reader, locale and terminology. Identify whose claim it is and how firmly the speaker makes it. Distinguish actions from needs and requirements, requests from orders and refrains from accidental repetition. Follow supplied naming conventions, using established names or pinyin as appropriate.
 
 When the brief calls for an editorial title or subtitle, read [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) before proposing or reviewing wording. This includes selected chapter notes and GPT series installments. Read the whole work or installment first. Choose the judgment that best explains its argument. For a title-only task, apply the same guide and final checks. In ordinary translation, translate the original heading and preserve its form.
+
+When asked to write, revise or review a first-person adaptation, read [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Identify every direct judgment in scope before choosing scenes. If a thought sounds wrong in the narrator’s voice, change how the narrator expresses it. Preserve the thought and its reasoning. Ordinary translation keeps the original point of view.
 
 Draft every unit within the requested scope. Keep dialogue turns, verse lines, paragraphs, numbered clauses, table cells and subtitle cues in their assigned places when the format requires it. Split or combine sentences within those boundaries as needed. Check that the draft reaches the last unit and covers the captions and notes included in the commission. A familiar genre can suggest idiom or a customary sequence. Adding an absent fact, service, diagnosis or request requires an explicit adaptation brief and supporting material.
 
@@ -84,6 +86,8 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 
 Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
 
+After polishing a first-person adaptation, locate each of the author’s judgments in the finished body. Check each language independently against the source for omissions, changes of speaker and shifts in certainty.
+
 Read each editorial title or subtitle on its own. Can a reader identify the claim without the body? Check the passage most likely to challenge that reading. For bilingual titles, test each version independently, then compare their meaning. For a series, read the titles together as a table of contents. Verify the displayed wording and numbering against Ariel’s guide.
 
 Trace recurring images from the title to the conclusion. When a metaphor carries the author's judgment, preserve the connection and let readers draw the implications the source leaves unstated.
@@ -103,6 +107,7 @@ Use the **default** guide for the current stage and direction. Consult a **condi
 | Stage | Direction | When to use it | Reference and decision |
 |---|---|---|---|
 | 1 · Draft | Both | Conditional. Write, revise or evaluate an editorial title or subtitle. | [Ariel Lee](references/reference-ariel-editorial-titles.md) — choose a claim that stands on its own. Reuse the guide in stage 4 to verify wording, scope and presentation. |
+| 1 · Draft | Both | Conditional. Write, revise or review a requested first-person adaptation. | [Ariel Lee](references/reference-ariel-first-person-adaptation.md) — preserve the argument in the narrator’s voice. Recheck the body against the source in stage 4. |
 | 1 · Draft | Both | Conditional. Genre or audience affects wording or information order, as in a recipe, museum guide or business letter. | [Baer & Mellinger](references/reference-baer-text-formation.md) — identify the reader’s task and choose a register and information order suited to the genre. |
 | 1 · Draft | Chinese → English | Conditional. The Chinese omits a subject or leaves a specialist term open to several readings. | [Pellatt & Liu](references/reference-pellatt-schema.md) — use the surrounding text to decide what the English needs to make explicit and where uncertainty should remain. |
 | 1 · Draft | Both | Conditional. The deliverable includes captions, subtitles, illustrations, audio or a meaningful page layout. | [Zhang & Feng](references/reference-zhang-multimodal.md) — identify which cues are available to inspect and which the audience will receive. If the media are missing, retain the meaning carried by the words. |
@@ -119,4 +124,4 @@ Use the **default** guide for the current stage and direction. Consult a **condi
 
 Follow the brief for genre and any other requested Chinese locale. Specialist examples illustrate translation choices. Take legal and medical details from the current source and brief.
 
-**Books**: 9 | **Updated**: 2026-12-18 | **Depth**: study
+**Books**: 10 | **Updated**: 2026-12-18 | **Depth**: study

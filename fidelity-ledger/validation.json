@@ -1,9 +1,9 @@
 {
   "errors": [],
   "warnings": [
-    "SKILL.md body is ~5,033 tokens, above the historical 4,500 guideline. Review source-based allocation, overlap and loading cost; this is not a length failure.",
-    "SKILL.md body is ~5,033 tokens, above its ~2,575 planning estimate (300 + 75x9 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
-    "reference-ariel-editorial-titles.md is ~9,446 tokens against a planning estimate of 7,800 for 9 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
+    "SKILL.md body is ~5,257 tokens, above the historical 4,500 guideline. Review source-based allocation, overlap and loading cost; this is not a length failure.",
+    "SKILL.md body is ~5,257 tokens, above its ~2,650 planning estimate (300 + 75x10 + 350x2 + 900 + index) by more than the 10% comparison band. Necessary supported content may exceed it.",
+    "reference-ariel-editorial-titles.md is ~10,366 tokens against a planning estimate of 8,043 for 10 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-baer-text-formation.md is ~8,060 tokens against a planning estimate of 7,269 for 7 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-orwell-english.md is ~5,414 tokens against a planning estimate of 4,800 for 1 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
     "reference-pellatt-schema.md is ~9,912 tokens against a planning estimate of 8,912 for 14 sections (text/study), above the 10% comparison band. Review the source-based allocation without trimming necessary evidence.",
@@ -23,21 +23,31 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 5033,
-    "master_budget": 2575,
+    "master_body_tokens": 5257,
+    "master_budget": 2650,
     "master_capabilities": 2,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-ariel-editorial-titles.md": {
-        "tokens": 9446,
+        "tokens": 10366,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
-        "sections": 9,
-        "budget": 7800
+        "sections": 10,
+        "budget": 8043
+      },
+      "reference-ariel-first-person-adaptation.md": {
+        "tokens": 3108,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 6,
+        "budget": 6974
       },
       "reference-baer-text-formation.md": {
         "tokens": 8060,
@@ -120,6 +130,6 @@
         "budget": 8496
       }
     },
-    "books": 9
+    "books": 10
   }
 }
