@@ -1,9 +1,14 @@
 {
   "status": "pass",
   "errors": [],
-  "relative_links_checked": 107,
-  "canonical_references": 8,
+  "relative_links_checked": 113,
+  "canonical_references": 9,
   "estimated_reference_tokens": {
+    "references/reference-ariel-editorial-titles.md": {
+      "minimum": 7800,
+      "actual": 9446,
+      "prose": 9192
+    },
     "references/reference-baer-text-formation.md": {
       "minimum": 7269,
       "actual": 8060,
@@ -47,7 +52,8 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "e98097cf1ebb1a879512dd27c37ef8b4c50f47d4132237e99299a8c5c5b8da24",
+    "SKILL.md": "42b90524155120f98560240cff4ed561028bb9102fde6f7dd3bbb48318412ad5",
+    "references/reference-ariel-editorial-titles.md": "5e54fdf7fb1ad590fbd6fcd13659ad861030a6b03e9a9f3f1acdd1af229665d7",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
     "references/reference-he-zhaowu-voice.md": "dcebfd270bd8edc3f4ac2e92ebd8cb9ef58b98abdf0c91191c314c24da5ad91e",
     "references/reference-orwell-english.md": "b4a0d64dce6a401d307bfe50bb9f5c3b9f25da74fbb32316b4f4f6bf8eeb773b",

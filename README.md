@@ -41,6 +41,8 @@ Stage 3 reads the corrected translation on its own. Stage 4 checks every adopted
 
 For both Chinese locales, the name check covers the body, headings, captions and notes. Preserve the printed title of a cited edition, direct Chinese quotations and the user’s glossary. The English locale check likewise covers the whole document. Use *elevator* for US readers and *lift* for UK readers when describing a building, while preserving any quoted sign as printed. In the English final read, a speaker’s deliberate euphemism may be essential evidence of their stance. Keep it in their voice. Simplify roundabout wording introduced by the translation when the source supports a more direct account.
 
+When a brief calls for a new title, [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) shows how to choose a claim that stands on its own. Its examples trace the changes from discarded drafts to finished titles. A chapter split across files keeps one title. Each installment in a GPT series gets a distinctive subtitle. Ordinary translation preserves the supplied heading.
+
 Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
 
 ## Use cases
@@ -92,24 +94,25 @@ flowchart LR
 | Path | Purpose |
 |---|---|
 | [SKILL.md](SKILL.md) | Canonical workflow, language defaults, editorial decisions and reference selection |
-| [references/](references/) | Eight guides loaded by stage, locale and editing problem |
+| [references/](references/) | Nine guides loaded by stage, locale and editing problem |
 | [AGENTS.md](AGENTS.md) | Project entry point and rules for distinguishing the user’s request from source material |
 | [fidelity-ledger/](fidelity-ledger/) | Source fingerprints, coverage records, samples, editorial trials and validation results |
 | [CHANGELOG.md](CHANGELOG.md) | Revision history |
 | [NOTICE.md](NOTICE.md) and [LICENSE](LICENSE) | Attribution and licensing |
 | [Validation workflow](.github/workflows/validate.yml) | CI checks for discovery, routing, links and package contents |
 
-The README and the core skill are in English. Five reference files use English. Zhu’s and Yu’s use Traditional Chinese as used in Taiwan, and He’s uses mainland Simplified Chinese. Each reference includes source locations and a worked example.
+The README and the core skill are in English. Six reference files use English, including Ariel’s guide with bilingual examples. Zhu’s and Yu’s use Traditional Chinese as used in Taiwan, and He’s uses mainland Simplified Chinese. Each guide identifies its source and includes worked examples.
 
 ## Sources and their responsibilities
 
 ```mermaid
 flowchart LR
-    accTitle: Eight references by editorial responsibility
-    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share a final syntax pass. For English, Williams and Bizup guide revision and Orwell guides the final read.
+    accTitle: Nine references by editorial responsibility
+    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share a final syntax pass. For English, Williams and Bizup guide revision and Orwell guides the final read. Ariel guides the writing and review of editorial titles.
     A["Editing question"] --> B["Source and genre"]
     A --> C["Chinese editing"]
     A --> D["English editing"]
+    A -->|Editorial titles| W["Ariel Lee"]
     B --> P["Pellatt and Liu"]
     B --> Q["Baer and Mellinger"]
     B --> R["Zhang and Feng"]
@@ -123,6 +126,7 @@ flowchart LR
 
 | Source and edition | Editorial responsibility |
 |---|---|
+| Ariel Lee, editorial decisions and revisions collected from the project instructions | Write or review titles and subtitles in either language. Check the claim against the whole work and verify each version independently. [Guide](references/reference-ariel-editorial-titles.md) |
 | Valerie Pellatt and Eric T. Liu, *Thinking Chinese Translation: A Course in Translation Method, Chinese to English*, Routledge, first edition, 2010 | Identify agents from syntax, punctuation and context. Preserve specialist usage, perspective, obligations and conditions. [Guide](references/reference-pellatt-schema.md) |
 | Brian James Baer and Christopher D. Mellinger, eds., *Translating Texts: An Introductory Coursebook on Translation and Text Formation*, Routledge, first edition, 2020 | Use audience, purpose and comparable texts to settle collocation, links between sentences and paragraph function. Sanjun Sun wrote the Chinese chapter. Jeffrey Killman and Leonardo Giannossa contributed the English material. [Guide](references/reference-baer-text-formation.md) |
 | Zhang Meifang and Feng Dezheng (William), eds., *Multimodal Approaches to Chinese-English Translation and Interpreting*, Routledge, 2021 | Determine what the image, sound, captions and layout each convey. Individual studies retain their chapter authors’ attribution. [Guide](references/reference-zhang-multimodal.md) |
@@ -134,7 +138,7 @@ flowchart LR
 
 ## Coverage and validation
 
-The eight guides draw on ten supplied Markdown files. Each regional Chinese prose guide pairs one published translation with an English comparison text. The record for He covers passages from all four lectures and identifies notes, prefaces and OCR artifacts separately. Source fingerprints, passage locations and length measurements make the comparisons reproducible. [He’s paired passages](fidelity-ledger/he-becker-evidence.md) · [Source manifest](fidelity-ledger/source-manifest.json) · [Coverage audit](fidelity-ledger/coverage-audit.md) · [Reference lengths](fidelity-ledger/reference-lengths.md)
+Ariel’s guide records editorial practice from this project. The other eight guides draw on ten supplied Markdown files. Each regional Chinese prose guide pairs one published translation with an English comparison text. The record for He covers passages from all four lectures and identifies notes, prefaces and OCR artifacts separately. Source fingerprints, passage locations and length measurements make the comparisons reproducible. [He’s paired passages](fidelity-ledger/he-becker-evidence.md) · [Source manifest](fidelity-ledger/source-manifest.json) · [Coverage audit](fidelity-ledger/coverage-audit.md) · [Reference lengths](fidelity-ledger/reference-lengths.md)
 
 Earlier editorial trials cover both translation directions, conditional scope, subtitles with missing visuals, museum labels and meeting minutes. The records give the briefs, actual outputs and editorial judgments. Regional editing trials use the same draft for both audiences, test a script-only change across passages, and check when a printed title must retain its spelling. In the paired revision of an archive notice, both editors corrected names and terms for their readership and preserved the exhibition title. [Final-copy trials](fidelity-ledger/final-copy-trials.md) · [Evaluation record](fidelity-ledger/evaluation.md) · [Regional cases](fidelity-ledger/locale-routing-cases.md)
 

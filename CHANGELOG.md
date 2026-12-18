@@ -17,6 +17,10 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Added — 2026-12-18
+
+- Moved Ariel’s editorial title rules, draft comparisons and GPT series templates into [a dedicated guide](references/reference-ariel-editorial-titles.md). The skill loads it when writing or reviewing editorial titles and checks the finished wording in both languages. Ordinary heading translation keeps the source wording and form.
+
 ### Changed — 2026-12-16
 
 - Distinguish the appeal of an action from the author's judgment of it. Check that a central metaphor retains its force across the title, argument and conclusion.

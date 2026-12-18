@@ -1,0 +1,184 @@
+# Ariel’s Guide to Writing Editorial Titles
+
+**Format**: md | **Sections**: 9 | **Depth**: study | **Direction**: Both
+
+**Source**: Ariel Lee, *Ariel 自擬標題的經驗*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
+
+## Mental Model (read first)
+
+Use this guide when writing, revising or evaluating a new title or subtitle. When translating a published heading, follow its wording and form. A chapter can have both an original heading in the publication line and an editorial title on the note.
+
+Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
+
+**Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
+
+Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Check the displayed title of the note, each part and its folder after renaming.
+
+Read the whole work and identify the judgment that best explains its argument. Keep the author's degree of certainty. Review a series as a table of contents so each title distinguishes its subject from the others. Avoid abstract labels, isolated anecdotes and questions with the question mark removed. Use examples as guidance without copying them. When assigning a new title, keep the original in the publication line and match the meaning across languages.
+
+## Frameworks & Structure
+
+### Preserving the central question and spirit of a work
+
+**For argumentative writing, give first priority to the author's sharpest claim that holds the whole piece together.** After reading the complete text, find the passage that most directly challenges an assumption the reader takes for granted. When several claims stand out, choose the one that best explains why the author raises this problem, chooses these examples and arrives at this conclusion. Preserve its force in language a reader can understand from the table of contents alone.
+
+**When an author gives a criterion, prefer it to the phenomenon it explains.** Distinguish what happened from the condition the author uses to explain why it happened or to judge when it would happen elsewhere. If the criterion carries the argument, state the condition and what follows from it in the title. Test the choice against the rest of the piece. Could a reader use this title to understand why the author treats two cases differently? A striking fact, a memorable image or a phrase the author actually uses can still be incidental. Preserve the limits and direction of the inference. Never manufacture a rule from an isolated case.
+
+In Chapter 1 of Neil Postman’s *The Disappearance of Childhood*, 「中世紀的孩子七歲就進了大人的世界」 names a phenomenon. The criterion comes when Postman explains why an oral society had no primary schools. He writes, “For where biology determines communication competence, there is no need for such schools.” The user chose 「溝通能力由生理發育決定的社會用不著上學」 for the note title. Keep the historical scope clear in the text. Postman means schools that teach basic reading and writing as a foundation for further study. He explicitly acknowledges other medieval schools. The wording 「上學」 is an editorial choice for this title, not a general translation of “primary schools.” The condition explains why learning to speak sufficed in one society and why the spread of print changed what children had to learn. “There is no need” warrants 「用不著」 here.
+
+Preserve the kind and force of the author's claim in both languages. Do not turn a statement about what someone does or what actually happens into a judgment about what is necessary. Before using 「無須」, 「不必」, 「用不著」, “need not” or similar wording in a title, check whether the source addresses necessity. Read the title against the original passage and the corresponding translated paragraph. Preserve the scope of negation and any qualifications. Correct a shift in the translation before relying on it to write the title.
+
+In John Gray's first chapter, “without anxiously inquiring how to live” describes how cats live. The user’s chosen note title is **Cats Live Well Without Asking How to Live（貓不追問該怎麼活而活得很好）**. Writing 「貓不必追問」 would leave open whether cats actually ask the question. The next sentence, “Cats have no need of philosophy,” describes what cats do not need and warrants 「貓用不著哲學」. Judge each occurrence in context.
+
+Distinguish a person's need, a requirement and a judgment of necessity. Translate “She need not sign” in isolation as 「她不需要簽字」. Preserve who needs what. Do not replace 「需要」 with 「必要」 or gloss the sentence as 「無此必要」 unless the source makes that judgment.
+
+Read the passage in context to make sure the author endorses the claim. Check for an opponent's words, irony, provisional assumptions and later qualifications. A cutting aside can overshadow the argument. When the author deliberately leaves a question open, name the dilemma and leave it open.
+
+Avoid relying on an unfamiliar name, allusion or technical term to carry an editorial title. If a person is an example, title the piece for the insight the example reveals and leave the name in the text. Use a name only when the person is the subject or the user requests it. Make the person’s role clear. Preserve original titles, bylines and quotations.
+
+When a work turns on irony, identify the ordinary expectation, who acts, and what the action actually achieves. Give the reader enough of that relationship to feel the reversal in the title itself. Preserve a condition or an agent whose omission would turn a social relation into a private feeling. Keep a repeated verb when its second use changes the force of the first. Let the outcome carry the irony without editorial labels.
+
+The approved editorial title for Rancière’s first chapter is **學生學到的第一課是離了老師就學不會**. The phrase 第一課 locates the lesson at the very start of schooling. The opening 學到 promises learning. The closing 學不會 reveals that the lesson successfully taught dependence. The words 離了老師 identify whom the student has learned to depend on. Saying only that students doubt their intelligence would lose both the irony and the teacher’s role. Apply this reading of the source to future titles without copying the sentence or imposing irony where none exists.
+
+### Finding the chapter’s own claim
+
+**Set the book title aside when drafting an editorial title.** After reading the whole chapter, ask what a reader would learn from it if it appeared as an independent essay. State in one sentence what the author claims about which subject and under what conditions. Then restore the book’s context and check the scope and attribution. Use a term from the book title whenever the chapter’s judgment requires it. Its prominence on the cover carries no weight either way.
+
+Trace the argument from the opening problem through its decisive turns to the conclusion. Separate the phenomenon the book seeks to explain, the claim this chapter contributes, the evidence for it and the consequences the author draws. Ask which claim makes several otherwise distinct passages intelligible together. Try removing a vivid example, a named doctrine, a contrast or a memorable closing line. If the reasoning still holds, look for the judgment that gave that detail its significance. Keep any feature whose loss would change what the author says is happening or how it happens.
+
+Three examples from Neil Postman’s *The Disappearance of Childhood* illustrate the distinction.
+
+- **Find what the examples share.** In Chapter 2, an essayist writing about himself and a reader withdrawing into private thought both illustrate a heightened sense of self. The eventual separation of children from adults gives the chapter its place in the book.
+- **Preserve the structure of the claim.** In Chapter 4, Postman uses Locke’s metaphor of the blank slate to explain a view of growth that took shape in print culture. He describes growth as a linear process constructed in distinct stages through linguistic symbols. 「逐步掌握語言」 shifts the focus from the structure of growth to the acquisition of a skill.
+- **Distinguish a practice from one possible outcome.** In Chapter 5, readers learn to weigh each sentence according to logical and rhetorical rules and revise their understanding as the text unfolds. A reader who ultimately agrees with the text can exercise the same judgment. That is why 「對文本說不」 gives too much weight to one possible response.
+
+Read the proposed titles together without the book title. If one could fit several chapters equally well, return to the passage that establishes what this chapter adds. Check that both languages express that distinctive judgment.
+
+### Finding the most productive insight
+
+**Reject truisms in editorial titles and subtitles, even when every word is accurate (「正確的廢話」).** Choose the author’s most productive insight. A reader should come away able to explain something that puzzled them, distinguish cases that looked alike or recognize the same pattern in a different setting.
+
+1. **Ask what the reader already knows.** Write down the answer a thoughtful reader could give from the topic alone. Reject a candidate that merely repeats the label, predicts a familiar reaction or states an obvious practical necessity. Adding 「竟」, 「反倒」 or “even” cannot supply the missing insight.
+2. **Find what reading the work changes.** Compare the author’s first formulation with the final one. Look for a newly introduced condition, a reversal of means and ends, or a change in what people actually do. State who does what, under which constraint, and what follows. Use only the elements that carry the discovery.
+3. **Test what the title explains.** Point to the passage that warrants the judgment and another part of the argument it helps the reader understand. An example earns the title when it reveals a relationship that recurs across the work. Preserve its limits. A surprising anecdote alone cannot establish a general rule.
+4. **Read each language on its own.** Ask what the reader can now see that the obvious answer left unexplained. If the answer appears only in the commentary, rewrite the title. Prefer the judgment with the greatest explanatory reach that the text supports. Never manufacture a paradox to sound original.
+
+Three revisions from David Graeber’s *Bullshit Jobs* illustrate the test.
+
+- **Chapter 1. Find the obligation hidden in the definition.** 「狗屁工作連做的人都覺得多餘」 stops at the employee’s opinion. Graeber’s final definition makes the pretense itself an obligation the employee feels comes with the job. **Part of a Bullshit Job Is Pretending It Serves a Purpose（假裝自己的工作有用也是狗屁工作的一部分）**
+- **Chapter 2. Follow the reason a job gets invented.** 「造出狗屁工作的老闆偏不信有這回事」 ends at a predictable denial. 「要維持狗屁工作還得有人幹正事」 still says only that every office needs maintenance. Reverse the inquiry. Why would a manager with real work to assign invent a fictitious post? In Tania’s account, a manager who leaves an ineffective employee in place must invent a vacancy to hire someone to do the work. That distinction between the post on paper and the work in practice also helps explain why a nominal flunky can be indispensable to the boss. **Managers Invent Fake Jobs to Hire People to Do Real Work（主管為了雇人幹正事竟得先編出一份狗屁工作）**
+- **Chapter 4. Identify what takes over when a shared purpose disappears.** 「狗屁工作讓人覺得自己也一文不值」 names a familiar feeling. Graeber explains why petty humiliations and rivalries loom so large when the work has no discernible effect outside the office. **When Work Loses Its Purpose Office Politics Becomes the Job（當工作失去意義時辦公室政治就成了工作本身）**
+
+**Distinguish a puzzling title (「不明就裡」) from an obvious one (「正確的廢話」).** For a puzzling title, ask what the reader would have to know to see the point. A metaphor may hide who does what to whom. A remedy may sound arbitrary until the reader knows what went wrong. Try stating the action or the failure that made the author propose the remedy. For an obvious title, ask which familiar belief the reader could keep intact after agreeing with every word. Find the passage where the author gives the reader a reason to reconsider that belief.
+
+**When successive revisions miss the point, reconsider which claim deserves the title.** Set the drafts aside. Compare the author's diagnosis, criterion, proposed remedy and consequences in plain language. Give the criterion priority when it explains why cases differ. If the criterion sounds commonplace in isolation, try the judgment the author reaches by applying it to a familiar case. Check the opening sentence again after reading the ending. The rest of the essay may explain just how much the opening claim overturns. A good title lets readers grasp the claim immediately and leaves them curious about how the author can defend it.
+
+Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distinction.
+
+- **The Three Academic Graces. Recover the comparison that explains the remedy.** 「最好的委員會只有一名委員卻讓人人都有發言權」 gives Kohr’s proposal. The puzzle that prompted it is what happens when intelligent people pool their judgment. Kohr compares their joint decision with what each of those very same people could have devised alone. Keeping both sides of that comparison explains why he wants open debate followed by individual judgment. **A Committee of Smart People Is Dumber Than Any of Its Members（聰明人組成的委員會比任何一位委員都笨）**
+- **Participation in Government. Name the act readers might mistake for something else.** Ask what readers would picture on seeing “participation in government” or 「參與政務」. Voting and public debate are plausible readings. Kohr’s satire turns on who pays, who does the work and who thinks they rule. Citizens pay the government to do a job, do it themselves for free and take the broom in their hands as proof that they are in charge. Keep the reversal clear even for readers who have never encountered the image. **Taxpayers Do the Government’s Work for Free and Think They Are in Charge（納稅人無償替政府幹活還以為自己當家作主）**
+- **The New Tyrant. Show how the same people wield power and come under it.** 「壓迫學生的暴君正是學生自己聚成的群眾」 leaves the reader to work out what the tyrant does. Follow the power students gain from their numbers to the student who disagrees with them. **The More Power Students Gain from Their Numbers the Less Dissent They Tolerate in Their Ranks（學生愈是人多勢眾就愈容不得同學唱反調）**
+- **How to Face a Bad Grade. Keep the act that gives the satire its target.** 「低分考驗的是學生入大學時就該有的成熟」 offers a familiar lesson about setbacks. Kohr asks what a diploma certifies when students pressure teachers into raising their grades. The pressure matters. Dropping it would turn a warning about a particular practice into a verdict on every graduate. **A Degree Won by Demanding Higher Grades Certifies Only a Prolonged Adolescence（靠討分數拿到的大學文憑只證明青春期延長了）**
+
+## Worked Example
+
+### Preserving allusion and irony in a shorter title
+
+**Keep the words that make the echo audible.** Identify the familiar wording the author evokes and what the author changes to make the point. Try reading the title with and without any phrase that needs the surrounding discussion to make sense. If a simpler word restores the familiar cadence and carries the same judgment, leave the fuller term and its definition in the body. Keep any qualification that determines whom the claim covers, when it holds or how strongly the author asserts it.
+
+Read each language twice. Can a reader who misses the allusion still grasp the judgment? Can a reader who recognizes it hear the author’s twist without an explanation? If either reading fails, rework the wording.
+
+In Carl Becker’s third lecture, “man in general” names an abstraction he defines in the text. In the title, “Man” and 「人」 let the reader hear the language of Genesis and notice who has taken the Creator’s place. **The Philosophes Created Man in Their Own Image（啟蒙哲人照自己的形象造出了人）**
+
+**Cut the expectation the reader can supply. Keep the discovery.** If the clearest sentence appears in the explanation of a draft, use that sentence as the starting point. Write out what people hoped to gain, what changed and what they stand to lose. Then try removing the familiar premise. Keep the condition that triggers the reversal, the people affected and the verb that shows what happens to them. Read the shorter title alone. Can a new reader recover the expectation and explain how the outcome defeats it? Restore whatever the reader would otherwise have to guess.
+
+In “II. Optimum Size” from Leopold Kohr’s *The Overdeveloped Nations*, 「社會一旦大過了頭就只為自己而存在」 hides the cost to people. A later draft used 「好處」, which can make Kohr’s account of the good life sound like a discussion of benefits. The explanation supplied a better draft. The following counts exclude punctuation.
+
+- **26 characters**　「人組成社會是為了過好日子，最後卻得犧牲好日子來維持社會」 makes the irony audible. But 「最後」 can suggest that time alone brings this about. Kohr makes the reversal depend on excessive size.
+- **21 characters**　「社會本該讓人過好日子卻能大到讓人賠上好日子」 restores the condition. The change from 「過」 to 「賠上」 shows the price people pay. Try dropping the first occurrence of 「好日子」 now that the second verb makes the loss clear.
+- **13 characters**　**An Overgrown Society Costs People the Good Life（社會太大反倒讓人賠上好生活）**. 「太大」 retains the limit. 「賠上」 turns the very purpose of society into the price of sustaining it. 「反倒」 lets readers supply the familiar hope of a better life. English conveys the reversal through “costs” without an extra adverb. The user chose 「好生活」 for Kohr’s “the good life” in the final title.
+
+**Test the cut in each language.** Temporarily remove 「反倒」 or its equivalent. The remaining words should still express a substantive claim. Restore the word if it lets a whole clause go unstated. Keep repetition when the irony would disappear with it. Treat character counts as a record of the revision, never as a target.
+
+## Decision Rules & Judgment
+
+### Defensive wording in editorial titles
+
+**Ban “many people” and 「許多人」「许多人」「很多人」 in newly written editorial titles and subtitles.** This includes “Many People Today” and 「許多現代人」「许多现代人」. Name the people whose outlook the author describes. A reference to a period, profession, class or country can identify the subject. A vague head count cannot.
+
+**Reject substitutes that do the same work.** Check for three ways of weakening a claim to forestall an objection.
+
+- **Diluting the subject.** Watch for “some people,” “a number of people,” “quite a few,” 「有些人」「不少人」「一部分人」 and vague quantities before a named group such as 「不少現代人」. If the author distinguishes groups, identify them by the difference that matters.
+- **Hedging the judgment.** Reject “seems to,” “arguably,” “to some extent,” “in a sense,” 「似乎」「或許」「可以說」「某種程度上」「在某種意義上」 when they express the editor’s caution. Check whether “often,” “tend to,” 「往往」 or 「傾向於」 has crept in to soften the same claim.
+- **Hiding the speaker.** Replace “some say,” “it is sometimes thought,” 「有人認為」「有人說」「據說」 with the actual speaker or group when the text identifies one. Keep “think” and 「認為」 when they attribute a belief the author criticizes. Removing the attribution can make the author endorse it.
+
+**Check wording and meaning separately.** Before saving and after display, check every installment in both languages, ignoring English capitalization and checking both Chinese scripts. Read each title alone. Does the disputed phrase convey evidence about who, how often or how certain, or merely ward off “not everyone” or “not always”? Remove editorial padding. If deleting a qualifier would turn a finding about a subset into a universal claim or a conjecture into a fact, name the documented group, retain a meaningful figure or condition, or choose another supported judgment. Preserve original titles, quotations and the full qualifications in the body.
+
+Test for defensive writing by setting aside the imagined objection. If all that remains is a warning against a misunderstanding or a claim that one factor falls short, return to the passage. Find what the author says actually happens, what makes it possible or what follows. Preserve the speaker, the degree of certainty and the scope of each condition. A direct negative judgment can carry the argument. Never turn a necessary condition into a guarantee.
+
+**Ban 「也許」「也许」 in every newly written editorial title and subtitle.** Avoid equivalent hedges such as “perhaps,” “maybe” or “may have” in the English title. When the author qualifies a comparison or conjecture, keep that qualification in the body and title the piece for the judgment the author makes directly. Check both languages and every installment. Preserve original source titles and quotations.
+
+**Ban 「單靠」「单靠」「不等於」「不等于」 anywhere in newly written Chinese titles and subtitles**, including 「並不等於」. Check the wording and the argument separately. Replacing 「單靠」 with 「只靠」 or 「僅憑」, or 「不等於」 with 「不代表」, leaves the same problem when the title still stops at a rebuttal. Check English for the same retreat into “X alone cannot…” or “X does not mean Y.” Preserve the source’s own titles, quotations and faithful body text. Apply these checks before saving and on the displayed titles of all installments.
+
+In Spinoza’s *Political Treatise*, Chapter X, §9, 「單靠理性守不住一國的政制」 drops the role of passion. The preceding clause gives the complete judgment. Use **A Constitution Needs Both Reason and Common Human Passion to Stand Firm（政制要立於不敗須有理性和人所共有的激情一同捍衛）**. Reason and passion are both needed. The title leaves open whether together they suffice.
+
+In Spinoza’s *Political Treatise*, Chapter V, §4, “For peace is not mere absence of war” gives the judgment that explains the preceding example. Use **Peace Is Not Mere Absence of War（和平豈止是沒有戰爭）**. Drop the connective “For” when the clause stands alone. Read the existing translation before rephrasing a passage for a title. Here 「豈止」 conveys the force of “not mere” and leads naturally into the next clause, 「和平是一種德性，出於心志的力量」. It voices a judgment the author has already made. Keep this rhetorical form without a question mark when it serves that purpose. Use the strongest faithful wording already in the translation when it reads well on its own. A title such as 「人民嚇得不敢起兵並不等於國家享有和平」 confines the argument to one example and loses the force of the definition.
+
+### Testing what survives outside the chapter
+
+**Even the author's exact words can become a truism (「正確的廢話」) when lifted out of context.** Apply the same test to a quotation, a close translation and a paraphrase proposed as an editorial title. Read each language as a reader encountering it in a table of contents for the first time. Put its ordinary meaning into plain words. Then reread the passage and identify what the surrounding argument supplied. Could a reader readily agree with the title while missing the very claim the author takes pains to establish? If so, put the missing relationship or criterion into the title, or choose a stronger passage. Keep quotations in the body and original source headings intact.
+
+**When a title is too long, reconsider which thought deserves the space.** A shorter version can still be too narrow. Check what it explains in two different parts of the chapter. Keep the fewest words that let a new reader grasp the discovery on the first reading. A repeated word earns its place when the second use changes who acts on whom.
+
+Three revisions from Oswald Spengler illustrate these choices.
+
+- **The Decline of the West, Vol. I, Chapter II. Find the connection across subjects.** The contrast between eye and intellect in Greek and Western mathematics took a full sentence to explain. Shortening it to “Each High Culture Has Its Own Mathematics” left the reader with a difference between cultures. It lost the kinship Spengler sees within each culture. He finds the idea of calculus already expressed in Gothic architecture centuries before mathematicians formulated it. He also hears the same ordering of infinite space in Baroque music that he sees in mathematical analysis. **A Culture Speaks the Same Language in Art and Mathematics（一個文化的藝術和數學說著同一種語言）**
+- **The Decline of the West, Vol. I, Chapter III. Recover the consequence hidden in a metaphor.** Spengler writes, “Cultures are organisms, and World history is their collective biography.” On its own, 「世界史是各大文化的合傳」 can mean little more than that world history recounts the histories of different cultures. Follow the claim about organisms to the point where Spengler tells us how to recognize death. The very fulfillment of a culture’s creative possibilities ends its life, even though the civilization it becomes can endure for centuries. **A Culture Dies When It Realizes Its Full Potential（文化一旦實現全部潛能就死了）**
+- **Man and Technics, Chapter V. Keep the reversal that joins the beginning to the end.** 「西方人駕馭自然的雄心會比煤礦先枯竭」 gives a memorable reply to a particular forecast about fuel supplies. The chapter traces what happens to the inventor’s ambition to command nature. The machine built to carry out human commands comes to dictate how people live. Repeating “masters” and 「駕馭」 makes the change of master visible without an explanation. **Man Masters Nature and the Machine Masters Man（人駕馭自然卻被機器駕馭）**
+
+### Choosing between competing titles
+
+**Check whether the subject can do what the predicate attributes to it.** Technology opens up possibilities. Culture shapes how people think and act. People make judgments. When a culture provides the context for a judgment, identify whose judgment it is.
+
+**Use the first-person plural sparingly in editorial titles and subtitles.** Before writing “we,” “us,” “our,” 「我們」 or 「我们」, name the group in full. Ask who holds the belief, who acts, and whether the author is describing a view or endorsing it. Use the pronoun only when the title itself makes the group clear and the speaker’s membership matters to the claim. Never assume that the reader, translator or editor shares the belief. Apply the same test to an implied subject in Chinese.
+
+When the author describes a prevailing belief, name the people who hold it. In Chapter 6 of David Graeber’s *Bullshit Jobs*, “we” in “We have come full circle” guides the reader through the argument. The phrase “a widespread feeling” identifies the belief under scrutiny. Use **People Today** and **現代人** for this historical subject. Preserve “many people” where Graeber uses it in the body.
+
+**An editorial title or subtitle may omit supporting claims but must never contradict them.** Identify the judgment the author ultimately endorses in each section. Test each language independently against the passage most likely to challenge the proposed title. Could a reader accept the title in its ordinary sense and still accept that passage? If the title reverses a claim, erases a decisive distinction or requires an unspoken exception, narrow it or choose a different judgment. A striking line from the author cannot by itself settle the choice.
+
+For historical comparisons, identify both the feature the author says recurs and the respect in which the institutions differ. Keep criticism attached to the practice the author criticizes. In Chapter 5 of David Graeber’s *Bullshit Jobs*, 「封建制度借管理之名復活了」 suggests a wholesale return. Graeber traces a recurrence of hierarchy and patronage in the distribution of wealth and positions. Yet he credits medieval craftspeople with governing their own trades and argues that modern managers have stripped producers of nearly all autonomy in the name of efficiency. The revised title **工人提高生產力反倒養出更多上司** captures where the gains went while preserving that distinction.
+
+**Choose the side of a contrast that exposes the author’s judgment most sharply.** In Chapter 6 of David Graeber’s *Bullshit Jobs*, a nurse can hate the working conditions and still take satisfaction in helping patients. 「喜歡自己的工作」 loses that distinction. 「不肯賣命就不配活著」 makes an extreme consequence stand for the whole argument and shifts attention to effort. Compare both sides of the moral judgment. The satisfaction of helping others supposedly counts as its own reward. The misery of knowingly doing useless or harmful work for money supposedly entitles the worker to more money.
+
+The user chose the second side for the title. **People Today Think You Must Endure Misery, Sadism, Emptiness and Despair at Work to Deserve High Pay（現代人竟認為在工作中感到痛苦、遭受虐待、陷入空虛與絕望才配拿高薪）**
+
+This editorial title joins the discussion of pay to the closing description of work as self-sacrifice. “People Today Think” and 「現代人竟認為」 locate the belief and preserve Graeber’s critical distance. “At work” and 「在工作中」 locate the suffering. “Deserve” and 「配」 express a judgment about entitlement. “Earn more” would turn it into a prediction about pay. Keep the four terms in order and give each a natural verb in Chinese. The enumeration punctuation follows the user’s wording for this title only.
+
+When several readings fit, draft the strongest alternatives and compare them against the passages that turn the argument. Ask what each title would lead a reader to expect and which part of the chapter that expectation would obscure. The following examples come from Alexis de Tocqueville’s *The Ancien Régime and the French Revolution*.
+
+- **Follow the change to the people who undergo it.** Trace who supplies an idea, who takes it up and what changes in their conduct or imagination. In Book III, Chapter 1, writers design the ideal city. The decisive change occurs in the public. People who have little say in their own affairs gradually lose interest in the society before them and come to inhabit another in their minds. **法國人無力改革眼前的社會便漸漸住進了想像中的理想城** keeps the political constraint, the gradual withdrawal and the force of 「住進」. A title about writing books misses the change in the readers.
+- **Let one concrete action reveal a whole relationship.** An image earns its place when the reader can infer the central judgment from the action itself. In Book II, Chapter 12, the nobles mistake precedence for leadership. **貴族仍走在最前頭卻已無人跟隨** makes the loss of authority visible in a single scene. The middle class discovers its own estrangement from the peasants only after arming them. That parallel strengthens the reading without requiring a list of classes in the title. The fall of the monarchy is a further consequence.
+- **Identify exactly what the author qualifies.** In Book II, Chapter 11, Tocqueville qualifies the ranking of the French against every other nation. The title can drop that ranking and retain the contrast between two capacities. **支離破碎的自由使法國人長於推翻專制而短於建立秩序** names the kind of liberty and what it trained people to do well and poorly. The user chose 「秩序」 (“order”) to convey the task of building a political order after despotism falls. Keep the fuller description of peaceful and free government under law in the passage. Deleting a hedge while keeping the superlative would overstate the claim.
+
+Read both titles aloud separately. Cut any explanation the verbs already convey. Restore any word whose loss changes the actor, the condition, the pace of the change or the reversal. Check that both languages end on the same judgment.
+
+## Key Takeaways
+
+Read the title as a table of contents entry. What would a reader learn from it? Check the answer against the passage that best supports it and the passage most likely to contradict it. For a bilingual title, repeat the test in the other language before comparing the two.
+
+### Source folders and selected chapters
+
+**Use the original source title for every source folder.** This rule takes precedence over editorial titles, bilingual naming and the removal of punctuation. Follow the edition being read. Keep the book title and subtitle on the book folder. For a part, chapter, essay or other selection, use its original heading in the source language, including its number, title, subtitle and punctuation. If the number and title occupy separate lines, join them in order. If the source gives only a number, keep that label. Never substitute a newly written title, add a translation or append a split suffix to a source folder unless the user explicitly requests it.
+
+For example, file the notes under `Ethics` → `Part IV. Of Human Bondage, or the Strength of the Emotions` and `Political Treatise` → `Chapter VIII. Of Aristocracy.`. Preserve the original `IV` and `VIII` even when the notes inside end in `（I）` and `（II）`. An editorial title belongs to the notes and files only. Renaming a note does not rename its source folder.
+
+For selected book chapters, give each chapter one editorial title based on the central claim of the whole chapter. If the chapter spans multiple notes or files, repeat that exact title in both languages on every part. Only the consecutive Roman numeral suffixes differ, starting with `（I）` and `（II）`. Keep the original book and chapter titles on their respective folders. On the publication line directly below the author, include the book title with its source link when available, the chapter number and original chapter title, the part if applicable, and the available publisher, place, edition and year. Omit the ISBN. Check each displayed title and publication line against the source and its folder.
+
+Keep publication information in the language of the source edition, even in bilingual notes and files. Do not translate the publication line or add translated titles in parentheses there. This applies to the book title, chapter title, chapter and part labels, and all other publication details. Keep the editorial title and body bilingual.
+
+### GPT series titles and subtitles
+
+A chapter split for length keeps one judgment across all parts. Each installment in a GPT series makes its own point. In bilingual notes, follow the language order of the body, normally the source language first. The punctuation in these templates separates the series name, subtitle and number.
+
+- Keep the main series title for GPT series notes, including ChatGPT answers. Read each installment in full and give it a distinctive subtitle that states a self-contained judgment drawn from the installment. Translate both the main title and the subtitle in full. Readers should be able to distinguish the installments without relying on their numbers.
+- Preserve each existing Roman numeral in a GPT series. For a new series, number every installment from the first onward with `（I）`, `（II）`, `（III）` and so on at the end of the full bilingual title. Use `中文主標題——中文副標題（English Title: English Subtitle）（I）` for Chinese first and `English Title: English Subtitle（中文主標題——中文副標題）（I）` for English first. Verify the meaning of each title and subtitle in both languages and check the sequence before delivery.

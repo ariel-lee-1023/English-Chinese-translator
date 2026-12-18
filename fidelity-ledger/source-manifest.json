@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "distinct_sources": 8,
+  "date": "2026-12-18",
+  "distinct_sources": 9,
   "sources": [
     {
       "file": "translation/Thinking Chinese Translation A Course in Translation Method Chinese to English (Valerie Pellatt  Eric T.Liu).md",
@@ -102,6 +102,17 @@
         "role": "English text used for bilingual spot checks of speakers, connectives, logic, and the scope of claims in the four lectures. The second-edition foreword is excluded.",
         "language": "en"
       }
+    },
+    {
+      "file": "AGENTS.md",
+      "reference": "references/reference-ariel-editorial-titles.md",
+      "role": "Ariel Lee’s editorial practice. The fingerprint covers the pre-migration local Editorial titles section and the two GPT series bullets (lines 38–195 and 265–266, UTF-8 with LF).",
+      "bytes": 37061,
+      "sha256": "2b9bcd21b39e3c0ecdf2afbf82980c9411dd094111619f61a151433434001845",
+      "lines": 160,
+      "minimum_estimated_tokens": 7800,
+      "source_language": "en",
+      "reference_language": "en"
     }
   ],
   "previous_snapshot": {
