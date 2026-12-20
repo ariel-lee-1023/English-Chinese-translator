@@ -1,12 +1,12 @@
-# Ariel’s Guide to Writing Editorial Titles
+# Ariel’s Guide to Writing Your Own Titles
 
 **Format**: md | **Sections**: 12 | **Depth**: study | **Direction**: Both
 
-**Source**: Ariel Lee, *Ariel 自擬標題的經驗*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
+**Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
 ## Mental Model (read first)
 
-This guide covers the wording and review of an editorial title or subtitle once the assignment and its scope are settled. A published heading identifies the source. An editorial title expresses a reading of its argument.
+This guide covers the wording and review of an editorial title or subtitle once the assignment and its scope are settled. The author’s heading identifies the work. When you write your own title, you put your reading of the author’s argument into words.
 
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
@@ -56,7 +56,7 @@ Read the proposed titles together without the book title. If one could fit sever
 
 ### Finding the most productive insight
 
-**Reject truisms in editorial titles and subtitles, even when every word is accurate (「正確的廢話」).** Choose the author’s most productive insight. A reader should come away able to explain something that puzzled them, distinguish cases that looked alike or recognize the same pattern in a different setting.
+**Reject truisms in editorial titles and subtitles, even when every word is accurate.** Choose the author’s most productive insight. A reader should come away able to explain something that puzzled them, distinguish cases that looked alike or recognize the same pattern in a different setting.
 
 1. **Ask what the reader already knows.** Write down the answer a thoughtful reader could give from the topic alone. Reject a candidate that merely repeats the label, predicts a familiar reaction or states an obvious practical necessity. Adding 「竟」, 「反倒」 or “even” cannot supply the missing insight.
 2. **Find what reading the work changes.** Compare the author’s first formulation with the final one. Look for a newly introduced condition, a reversal of means and ends, or a change in what people actually do. State who does what, under which constraint, and what follows. Use only the elements that carry the discovery.
@@ -69,7 +69,7 @@ Three revisions from David Graeber’s *Bullshit Jobs* illustrate the test.
 - **Chapter 2. Follow the reason a job gets invented.** 「造出狗屁工作的老闆偏不信有這回事」 ends at a predictable denial. 「要維持狗屁工作還得有人幹正事」 still says only that every office needs maintenance. Reverse the inquiry. Why would a manager with real work to assign invent a fictitious post? In Tania’s account, a manager who leaves an ineffective employee in place must invent a vacancy to hire someone to do the work. That distinction between the post on paper and the work in practice also helps explain why a nominal flunky can be indispensable to the boss. **Managers Invent Fake Jobs to Hire People to Do Real Work（主管為了雇人幹正事竟得先編出一份狗屁工作）**
 - **Chapter 4. Identify what takes over when a shared purpose disappears.** 「狗屁工作讓人覺得自己也一文不值」 names a familiar feeling. Graeber explains why petty humiliations and rivalries loom so large when the work has no discernible effect outside the office. **When Work Loses Its Purpose Office Politics Becomes the Job（當工作失去意義時辦公室政治就成了工作本身）**
 
-**Distinguish a puzzling title (「不明就裡」) from an obvious one (「正確的廢話」).** For a puzzling title, ask what the reader would have to know to see the point. A metaphor may hide who does what to whom. A remedy may sound arbitrary until the reader knows what went wrong. Try stating the action or the failure that made the author propose the remedy. For an obvious title, ask which familiar belief the reader could keep intact after agreeing with every word. Find the passage where the author gives the reader a reason to reconsider that belief.
+**Distinguish a puzzling title from an obvious one.** For a puzzling title, ask what the reader would have to know to see the point. A metaphor may hide who does what to whom. A remedy may sound arbitrary until the reader knows what went wrong. Try stating the action or the failure that made the author propose the remedy. For an obvious title, ask which familiar belief the reader could keep intact after agreeing with every word. Find the passage where the author gives the reader a reason to reconsider that belief.
 
 **Check for a familiar reading that reverses the argument.** Write down the most likely reason a reader would agree with the title. Find the passage where the author tests that reason. If a reader could endorse the title precisely because they believe what the author disputes, change the claim. See [the Oakeshott revisions](#thirteen-title-revisions-from-michael-oakeshott).
 
@@ -84,7 +84,7 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 - **The New Tyrant. Show how the same people wield power and come under it.** 「壓迫學生的暴君正是學生自己聚成的群眾」 leaves the reader to work out what the tyrant does. Follow the power students gain from their numbers to the student who disagrees with them. **The More Power Students Gain from Their Numbers the Less Dissent They Tolerate in Their Ranks（學生愈是人多勢眾就愈容不得同學唱反調）**
 - **How to Face a Bad Grade. Keep the act that gives the satire its target.** 「低分考驗的是學生入大學時就該有的成熟」 offers a familiar lesson about setbacks. Kohr asks what a diploma certifies when students pressure teachers into raising their grades. The pressure matters. Dropping it would turn a warning about a particular practice into a verdict on every graduate. **A Degree Won by Demanding Higher Grades Certifies Only a Prolonged Adolescence（靠討分數拿到的大學文憑只證明青春期延長了）**
 
-**When a title states a familiar problem, find the institution or practice that unexpectedly solves it and name the beneficiary.** Ariel described the original titles for four chapters of George J. Stigler’s *The Essence of Stigler* as 「正確的廢話」. Two revisions illustrate the test.
+**When a title states a familiar problem, find the institution or practice that unexpectedly solves it and name the beneficiary.** Ariel found that the original titles for four chapters of George J. Stigler’s *The Essence of Stigler* stated the obvious. Two revisions illustrate the test.
 
 - **A Theory of Oligopoly.** 「價格協議能否維持取決於能否揪出偷偷削價的廠商」 tells readers that an agreement needs policing. Stigler points out that the buyer can do the policing for the sellers. Publishing every bid gives the cartel a record of who broke ranks. **Publishing All Bids Helps Cartels Catch Members Who Undercut Them（政府公布各家投標價也替圍標者查出了誰在暗中削價）**
 - **The Economics of Information.** 「廣告列出價格就能替買主省下四處詢價的功夫」 gives a familiar reason to read an ad. Stigler asks what a reader would pay for the same paper with and without advertising. The two payments reveal who values the information. **Readers Will Pay for the Ads That Merchants Pay to Run（商家付錢登的廣告讀者也肯花錢買）**
@@ -95,16 +95,16 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 
 Ariel accepted all six Havel titles after one round of revision. Each draft had a passage to support it. The decisive question was how much of the chapter that passage could explain. **Before polishing the wording, decide whether to keep the claim, make the relationship explicit or choose a different claim.**
 
-**Too long (「太囉嗦」). Try two cuts.** First express the same judgment in fewer words. Then put the whole episode aside and ask what the author discovered through it. Compare the two versions against the rest of the chapter. Sometimes the extra words are doing the work of explaining why a minor incident matters.
+**Too long. Try two cuts.** First express the same judgment in fewer words. Then put the whole episode aside and ask what the author discovered through it. Compare the two versions against the rest of the chapter. Sometimes the extra words are doing the work of explaining why a minor incident matters.
 
 - **The Power of the Powerless, XVII. Keep the claim.** In 「政權得裝作守法，異議者就能拿法律約束它」 the need to keep up appearances already explains why the regime is vulnerable. Let 「裝點門面」 describe the laws and give those same laws the unexpected power to restrain. Keep “can” and 「能」. Havel saw officials grow more careful under scrutiny without mistaking procedural compliance for justice. **Even Laws Kept for Show Can Restrain a Regime（裝點門面的法律也能約束政權）**
 - **Disturbing the Peace, II. Writing for the Stage. Change the claim.** Shortening 「小劇場不理會意識形態之爭反倒顯出了論戰的可笑」 would still leave one performance at Semafor speaking for the chapter. Follow Havel from his discovery that a society can recognize itself in the theatre to his account of what spectators recognize in the wildest antics. The new title keeps the stage and changes the subject to the audience. **Audiences Recognized Themselves in the Absurdity on Stage（觀眾在臺上的胡鬧裡認出了自己）**
 
-**Unclear (「不明就裡」). Find the missing step.** Imagine a reader who has never seen the example. What would you have to explain for the two halves of the title to fit together? If the explanation makes a stronger title, keep the relationship and leave the example in the text.
+**Unclear. Find the missing step.** Imagine a reader who has never seen the example. What would you have to explain for the two halves of the title to fit together? If the explanation makes a stronger title, keep the relationship and leave the example in the text.
 
 - **The Power of the Powerless, VI.** 「標語誰也不讀，卻人人都在逼別人服從」 leaves the reader wondering how an unread slogan compels anyone. Each person who puts one up helps set the standard everyone else feels obliged to meet. By complying, each helps enforce the rule on the other. **Totalitarian Rule Relies on the Ruled to Police Each Other（極權統治靠被統治者彼此管束）**
 
-**Too narrow (「話題太窄」). Change the scale while keeping the discovery specific.** Try removing the most vivid example. Which judgment still explains the other episodes? In a historical account, check who set events in motion. In an argument, check what the example threatens, enables or explains. Sometimes the smallest actor is indispensable.
+**Too narrow. Change the scale while keeping the discovery specific.** Try removing the most vivid example. Which judgment still explains the other episodes? In a historical account, check who set events in motion. In an argument, check what the example threatens, enables or explains. Sometimes the smallest actor is indispensable.
 
 - **Disturbing the Peace, III. Facing the Establishment.** 「要求審判叛國賊比信守承諾容易」 rests on a single confrontation. Trace who moved whom across the chapter. The editors who fought to save *Tvář* emboldened reformers in the Writers’ Union. In 1968 the party leaders who drew strength from popular demands scrambled to keep up with them. **The People Led the Reformers in the Prague Spring（布拉格之春是民眾推著改革派往前走）**
 - **The Power of the Powerless, II.** 「統治你的國家也是你唯一的雇主」 isolates one means of control. Read the opening comparison with classical dictatorship alongside the closing account of life in the Soviet bloc. Revolutionary fervor had vanished and Western consumer values had taken hold. Ask what kind of power remained secure through both changes. **Totalitarian Rule Can Hold Firm in a Consumer Society（極權統治在消費社會照樣穩固）**
@@ -134,7 +134,7 @@ In “II. Optimum Size” from Leopold Kohr’s *The Overdeveloped Nations*, 「
 
 ### Nine title revisions from George J. Stigler’s *The Intellectual and the Marketplace*
 
-Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow (「不明就裡」) and those for 2, 8, 12 and 13 obvious (「正確的廢話」). Essay 8 belongs to both groups. Test the two faults separately. What must a reader supply to make sense of the title? Once the reader supplies it, what remains worth discovering?
+Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow. Those for essays 2, 8, 12 and 13 struck her as truisms. Essay 8 belongs to both groups. Test the two faults separately. What must a reader supply to make sense of the title? Once the reader supplies it, what remains worth discovering?
 
 **1. An Academic Episode**
 
@@ -384,7 +384,7 @@ In Spinoza’s *Political Treatise*, Chapter V, §4, “For peace is not mere ab
 
 ### Testing what survives outside the chapter
 
-**Even the author's exact words can become a truism (「正確的廢話」) when lifted out of context.** Apply the same test to a quotation, a close translation and a paraphrase proposed as an editorial title. Read each language as a reader encountering it in a table of contents for the first time. Put its ordinary meaning into plain words. Then reread the passage and identify what the surrounding argument supplied. Could a reader readily agree with the title while missing the very claim the author takes pains to establish? If so, put the missing relationship or criterion into the title, or choose a stronger passage. Keep quotations in the body and original source headings intact.
+**Even the author's exact words can become a truism when lifted out of context.** Apply the same test to a quotation, a close translation and a paraphrase proposed as an editorial title. Read each language as a reader encountering it in a table of contents for the first time. Put its ordinary meaning into plain words. Then reread the passage and identify what the surrounding argument supplied. Could a reader readily agree with the title while missing the very claim the author takes pains to establish? If so, put the missing relationship or criterion into the title, or choose a stronger passage. Keep quotations in the body and original source headings intact.
 
 **When a title is too long, reconsider which thought deserves the space.** A shorter version can still be too narrow. Check what it explains in two different parts of the chapter. Keep the fewest words that let a new reader grasp the discovery on the first reading. A repeated word earns its place when the second use changes who acts on whom.
 
@@ -411,7 +411,7 @@ Three revisions from Hannah Arendt’s *The Jewish Writings* show how to decide 
 - **The Enlightenment and the Jewish Question. Keep the premise both sides share.** 「猶太人要做歐洲人，得先認領別人的過去」 compresses Herder’s account of historical understanding until the reader has to guess what “adopting” a past involves. When a conclusion needs a paragraph of explanation, look earlier in the essay for two people putting the same idea to different uses. Friedländer drew on his teacher’s distinction between reason and history to recommend baptism as a means of entering society. Repeating 「以理性」 makes their agreement audible just where their conclusions part company. Keep 「主張受洗」 distinct from undergoing baptism. **Mendelssohn Used Reason to Defend Judaism and His Pupil Used It to Argue for Baptism（孟德爾頌以理性捍衛猶太教而他的學生以理性主張受洗）**
 - **Some Young People Are Going Home. Put a vast question beside a small act.** In the essay, being needed answers a fifteen-year-old’s shame at his family’s misfortunes. On its own, 「這些孩子去巴勒斯坦，因為巴勒斯坦需要他們」 says little more than that people go where they are needed. Follow the next boy. At fourteen he arranges his own departure, and Arendt gives him the verb “solve.” His age, the political question and the ordinary work together convey her dry humor and her respect for his initiative. “Begins” and 「開始」 keep the claim exact. **A Fourteen-Year-Old Begins Solving the Jewish Question by Learning to Farm（十四歲的少年從學種田開始解決猶太人問題）**
 
-**Try cutting one detail at a time.** Without the fathers’ aim, the daughters are simply trying to assimilate. Without the shared appeal to reason, a pupil merely disagrees with his teacher. Without the Jewish question, a boy learns a trade. Restore the words whose absence makes the point obscure (「不明就裡」) or leaves only an everyday observation (「正確的廢話」). Run the test in each language with the other title and the commentary covered.
+**Try cutting one detail at a time.** Without the fathers’ aim, the daughters are simply trying to assimilate. Without the shared appeal to reason, a pupil merely disagrees with his teacher. Without the Jewish question, a boy learns a trade. Restore the words whose absence makes the point obscure or leaves only an everyday observation. Run the test in each language with the other title and the commentary covered.
 
 ### Writing a title in the narrator’s voice
 
@@ -421,13 +421,13 @@ Keep track of who knows what. A cat can tell us what it did when a hand reached 
 
 Five title revisions for the first-person adaptations of John Gray’s *Feline Philosophy* illustrate two different problems. These are editorial titles for the adaptations, distinct from Gray’s chapter headings and the titles of the bilingual translations.
 
-**When the judgment sounds too human (「太人不貓」), find the experience that gives the narrator grounds to say it.**
+**When the narrator sounds more human than feline, ground the judgment in the cat’s own experience.**
 
 - **Chapter 1.** 「你愛上了我就以為馴服了我」 diagnoses the human’s mistake from the outside. The cat knows exactly what it will accept from the hand that feeds it. One verb, “take,” brings out the difference between dependence and obedience. **I Take Tuna from You but Never Orders（我吃你餵的鮪魚可不聽你使喚）**
 - **Chapter 4.** 「我愛你也能獨自過得快活」 could come from a human lover. The cat exposes its most vulnerable spot to someone it trusts and chooses several homes for itself. Those two acts let the reader see how readily a human mistakes trust for exclusivity. **I Let You Rub My Belly but I Never Said This Was My Only Home（我讓你摸肚皮可沒說我只有這一個家）**
 - **Chapter 6.** 「我嘗盡了苦卻不知悲劇為何物」 gives the cat a human critic’s vocabulary. Return to Mèo on the window ledge. Gray’s closing thought is that meaning comes by chance and vanishes almost before we notice it. “Just” and 「剛剛」 catch the instant as it passes. The whiskers tell us whose instant it was. **The Meaning of Life Just Brushed My Whiskers（生命的意義剛剛拂過我的鬍鬚）**
 
-**When the title puzzles the reader (「不明就裡」), recover the missing action or distinction.**
+**When the title puzzles the reader, recover the missing action or distinction.**
 
 - **Chapter 2.** 「你找我作伴是為了躲開自己」 leaves “yourself” unexplained. Give the cat a quarry and name what pursues the human. The repeated verb changes direction. **I Chase Mice and Your Worries Chase You（我追著老鼠跑你被心事追著跑）**
 - **Chapter 3.** 「我用不著活成自己心目中的樣子」 leaves the reader guessing which ideal the cat rejects. English uses “good” twice to distinguish flourishing from meeting a standard of conduct. Chinese makes the distinction audible in 「乖」 and 「過得很好」. **I Can Lead a Good Life Without Being a Good Cat（我不當乖貓也能過得很好）**

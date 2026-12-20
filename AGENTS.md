@@ -12,7 +12,7 @@ This folder and its descendants default to the translation workflow defined in t
 
 ## Editorial titles
 
-When a task calls for writing, revising or reviewing editorial titles or subtitles, follow [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md). This includes selected chapter notes and GPT series subtitles. Keep future title decisions and examples in that guide. For ordinary translation, translate the supplied heading faithfully.
+When a task calls for writing, revising or reviewing editorial titles or subtitles, follow [Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md). This includes selected chapter notes and GPT series subtitles. Keep future title decisions and examples in that guide. For ordinary translation, translate the supplied heading faithfully.
 
 ## Translation
 

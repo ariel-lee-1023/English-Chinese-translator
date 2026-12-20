@@ -23,7 +23,7 @@ Read the full source, including headings, notes, captions and the end of the arg
 
 **Zionism.** Translate the movement or doctrine as `錫安主義` in Traditional Chinese and `锡安主义` in Simplified Chinese. Do not substitute `猶太復國主義` or `犹太复国主义`. Use `錫安主義者` or `锡安主义者` for a Zionist, `錫安主義運動` or `锡安主义运动` for the Zionist movement, and `反錫安主義` or `反锡安主义` for anti-Zionism. Keep Zion, Jewish nationalism and a call to establish or restore a state distinct when the author distinguishes them.
 
-For an editorial title or subtitle assigned by the user or applicable project instructions, read [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) before drafting or evaluating the wording. Read the full text covered by the assignment and choose the judgment that best explains it. Apply the same process to title-only tasks, including the separate review in stage 4. Translating an existing heading preserves its meaning and form.
+For an editorial title or subtitle assigned by the user or applicable project instructions, read [Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md) before drafting or evaluating the wording. Read the full text covered by the assignment and choose the judgment that best explains it. Apply the same process to title-only tasks, including the separate review in stage 4. Translating an existing heading preserves its meaning and form.
 
 When asked to write, revise or review a first-person adaptation, read [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Identify every direct judgment in scope before choosing scenes. If a thought sounds wrong in the narrator’s voice, change how the narrator expresses it. Preserve the thought and its reasoning. Ordinary translation keeps the original point of view.
 
@@ -94,7 +94,7 @@ For each specified term, search both languages for variant spellings, derivative
 
 After polishing a first-person adaptation, locate each of the author’s judgments in the finished body. Check each language independently against the source for omissions, changes of speaker and shifts in certainty.
 
-**Review every editorial title and subtitle yourself before delivery.** Once the text and the full set of titles are ready, reopen [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) and carry out its **Final review before delivery** as a separate pass before saving or presenting the result. This applies even to a single title, a revision or a title-only task. Drafting, spot checks and another reviewer’s comments cannot substitute for this pass.
+**Review every editorial title and subtitle yourself before delivery.** Once the text and the full set of titles are ready, reopen [Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md) and carry out its **Final review before delivery** as a separate pass before saving or presenting the result. This applies even to a single title, a revision or a title-only task. Drafting, spot checks and another reviewer’s comments cannot substitute for this pass.
 
 Read each title in isolation and compare the claim a reader would infer with the author’s argument. Test each language separately, then compare the two. Read the complete set together and check the final presentation. Rewrite any title that fails and repeat the review on the revised wording. If the text or section boundaries change, recheck every affected title. Keep the review private unless the user asks to see it.
 

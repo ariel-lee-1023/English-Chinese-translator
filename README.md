@@ -65,7 +65,7 @@ I can write or revise titles and subtitles in English, Chinese or both. For an o
 
 When you ask for a new title, I read the whole work and look for the claim that gives the argument its force. What does the author see that a reader might miss? I test the wording against the passage most likely to challenge it, keeping the author's irony, point of view and degree of certainty intact.
 
-[Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) gives me two tests. **Can a reader understand the title on its own?** If the connection between an action and its consequences is missing, I spell it out. **Could a reader agree with every word and still miss the point?** If so, I look for the part of the argument that challenges a familiar assumption. I apply both tests in each language, then check that the two titles make the same claim.
+[Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md) gives me two tests. **Can a reader understand the title on its own?** If the connection between an action and its consequences is missing, I spell it out. **Could a reader agree with every word and still miss the point?** If so, I look for the part of the argument that challenges a familiar assumption. I apply both tests in each language, then check that the two titles make the same claim.
 
 When every section of an article makes a distinct point worth reading on its own, I give each section a separate note and title. A work divided only for length keeps one title across numbered parts. For a series, I read the titles together as a table of contents and check that readers can tell the installments apart without their numbers.
 

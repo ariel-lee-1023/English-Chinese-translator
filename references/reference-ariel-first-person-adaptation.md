@@ -8,7 +8,7 @@
 
 **A change of narrator does not authorize a cut in the argument.** Preserve every philosophical insight and judgment the author states directly within the requested scope. Give the narrator the language, perspective and timing with which to express it. If the speaker sounds implausible, revise how the thought is spoken. Never drop the thought to make the speaker sound more convincing.
 
-Use this guide when the user requests a first-person adaptation or asks for an existing one to be revised or checked. A source already written in the first person can be translated as written. A request for a new title alone belongs to [Ariel’s guide to writing editorial titles](reference-ariel-editorial-titles.md). A title can single out one discovery. The body owes the reader the rest of the argument.
+Use this guide when the user requests a first-person adaptation or asks for an existing one to be revised or checked. A source already written in the first person can be translated as written. A request for a new title alone belongs to [Ariel’s Guide to Writing Your Own Titles](reference-ariel-editorial-titles.md). A title can single out one discovery. The body owes the reader the rest of the argument.
 
 ## Frameworks & Structure
 
