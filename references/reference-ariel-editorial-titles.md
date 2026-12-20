@@ -331,6 +331,33 @@ A joke about background noise invites the conclusion that the BBC had little inf
 
 “The German problem” assumes that readers already know the question. Bring the two decisions into the open. A court judges the guilt of individuals. The peace settlement must guard against a renewed threat to Europe. Oakeshott explicitly allows punishment and reparations.
 
+### Three title revisions from Václav Havel’s *Dear Dr. Husák*
+
+**Read past the line that first caught your attention.** Follow the same action, comparison or event through the rest of the argument. Ask what the author can explain by the end that a reader could not have guessed from the opening scene. Try that discovery as the title. The three pairs below record the actual revisions.
+
+**1. What a vote conceals**
+
+- Before — Fear Can Bring Voters to the Polls and Even Make Them Pretend They Have a Choice（恐懼能把人趕到投票所還能讓人假裝自己真有得選）
+- After — **Many People Vote Precisely to Stay Out of Politics（許多人去投票正是為了不沾政治）**
+
+**Compare what an act means to the person performing it with what an observer takes it to prove.** Havel first describes the fear that brings voters to the polls. Later he asks why anyone who has given up on politics would bother to stay home. Going through the motions buys a quiet life. The authorities can then count that very indifference as evidence of political participation.
+
+The recorded revision still uses “Many People” and 「許多人」. Apply the guide’s rule against vague head counts in a fresh draft. Keep the scope by naming the circumstances in which the reversal holds. **Under Husák Voting Was a Way to Stay Out of Politics（在胡薩克治下投票是避開政治的一種辦法）**
+
+**2. What the authorities want from art**
+
+- Before — A Regime That Mistakes Life for Disorder Can Make a Country as Quiet as a Morgue（把一切生機都當成亂象的政權能讓全國安靜得像太平間）
+- After — **The Aesthetics of Banality Serves the Regime Better Than Political Propaganda（平庸美學比政治宣傳更能替政權效勞）**
+
+**Test a memorable image against the comparison that explains who benefits and why.** The morgue conveys the stillness of the country. Havel’s sharper discovery comes earlier. Even a skillful defense of official doctrine might reopen a political argument. A thoroughly entertaining play can leave the audience perfectly content with what it already believes. Keep an author’s distinctive term when the title itself shows what the term helps explain. Here the comparison with propaganda gives readers a reason to remember the aesthetics of banality.
+
+**3. What survives a long silence**
+
+- Before — After Years of Humiliation the Surprise Was How Calmly People Rose Up（人們忍受多年屈辱後起而反抗最出人意料的竟是他們的冷靜）
+- After — **The Longer People Endure Humiliation in Silence the Longer They Remember It（人們默默忍受屈辱愈久就把這筆帳記得愈久）**
+
+**Ask which part of the explanation still holds if the next event turns out differently.** Havel marvels at the restraint people showed on one occasion and fears what might happen the next time. People who can resist humiliation may soon forget it. Those forced to swallow it carry the memory for years. The repeated “longer” and 「愈久」 connect the duration of silence to the persistence of memory without predicting how the grievance will surface.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
