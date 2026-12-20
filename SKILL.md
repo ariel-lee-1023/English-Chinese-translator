@@ -1,6 +1,6 @@
 ---
 name: chinese-english-master-translator
-description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. An explicit mainland Chinese brief selects He Zhaowu for the Chinese editing pass. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Use Ariel’s guides for editorial titles and explicitly requested first-person adaptations. Return the finished translation by default."
+description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. An explicit mainland Chinese brief selects He Zhaowu for the Chinese editing pass. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Use Ariel’s guides for assigned editorial titles and explicitly requested first-person adaptations. Return the finished translation by default."
 ---
 
 # Chinese↔English Master Translator
@@ -23,7 +23,7 @@ Read the full source, including headings, notes, captions and the end of the arg
 
 **Zionism.** Translate the movement or doctrine as `錫安主義` in Traditional Chinese and `锡安主义` in Simplified Chinese. Do not substitute `猶太復國主義` or `犹太复国主义`. Use `錫安主義者` or `锡安主义者` for a Zionist, `錫安主義運動` or `锡安主义运动` for the Zionist movement, and `反錫安主義` or `反锡安主义` for anti-Zionism. Keep Zion, Jewish nationalism and a call to establish or restore a state distinct when the author distinguishes them.
 
-When the brief calls for an editorial title or subtitle, read [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) before proposing or reviewing wording. This includes selected chapter notes and GPT series installments. Read the whole work or installment first. Choose the judgment that best explains its argument. For a title-only task, apply the same guide and final checks. In ordinary translation, translate the original heading and preserve its form.
+For an editorial title or subtitle assigned by the user or applicable project instructions, read [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) before drafting or evaluating the wording. Read the full text covered by the assignment and choose the judgment that best explains it. Apply the same process to title-only tasks, including the separate review in stage 4. Translating an existing heading preserves its meaning and form.
 
 When asked to write, revise or review a first-person adaptation, read [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Identify every direct judgment in scope before choosing scenes. If a thought sounds wrong in the narrator’s voice, change how the narrator expresses it. Preserve the thought and its reasoning. Ordinary translation keeps the original point of view.
 

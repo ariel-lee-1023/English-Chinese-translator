@@ -6,15 +6,15 @@
 
 ## Mental Model (read first)
 
-Use this guide when writing, revising or evaluating a new title or subtitle. When translating a published heading, follow its wording and form. A chapter can have both an original heading in the publication line and an editorial title on the note.
+This guide covers the wording and review of an editorial title or subtitle once the assignment and its scope are settled. A published heading identifies the source. An editorial title expresses a reading of its argument.
 
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
 
-Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Check the displayed title of the note, each part and its folder after renaming.
+Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Read the final wording in its intended format.
 
-Read the whole work and identify the judgment that best explains its argument. Keep the author's degree of certainty. Review a series as a table of contents so each title distinguishes its subject from the others. Avoid abstract labels, isolated anecdotes and questions with the question mark removed. Use examples as guidance without copying them. When assigning a new title, keep the original in the publication line and match the meaning across languages.
+Read the whole work and identify the judgment that best explains its argument. Keep the author's degree of certainty. Review a series as a table of contents so each title distinguishes its subject from the others. Avoid abstract labels, isolated anecdotes and questions with the question mark removed. Use examples as guidance without copying them. Match the meaning across languages.
 
 ## Frameworks & Structure
 
@@ -442,32 +442,17 @@ Once the full draft is ready, reopen this guide and review every editorial title
 1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
 2. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
 3. **Check both languages and the whole set.** Repeat the first two tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
-4. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation, language order and the numbering rules below. Distinguish independently titled sections from parts that share a title because of a length limit. Check GPT series against their own format.
+4. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
-### Articles with independently interesting sections
+### Distinguishing related arguments
 
-**Read the article in full, then try giving each section a title that could stand on its own.** If every section makes a distinct claim worth remembering, give each its own note and editorial title, even when the article would fit in one note. Read the titles together. Omit added Roman numeral suffixes from independently titled sections, even when replacing a numbered set. Preserve the original section numbers in the body. Each should tell the reader something the others leave out. If the proposed titles merely announce the next example or step in one argument, keep the article together and use one title across any parts required by length.
+When separate titles have been requested for closely related passages, look for the different questions each passage answers. A recurring image can clarify both arguments even when it belongs in only one title.
 
-Michael Oakeshott's *Rationalism in Politics* originally occupied three notes. Its five sections each earned a note. Two of them draw on the same kitchen analogy, yet they answer different questions.
+Two sections of Michael Oakeshott’s *Rationalism in Politics* draw on the same kitchen analogy.
 
 - **The Rationalist Mistakes the Cookbook for the Art of Cooking（理性主義者錯把菜譜當成了廚藝）** captures what the Rationalist mistakes for the whole of practical skill.
 - **Those Who Come to Power Before They Learn to Govern Are Most Eager for a Manual of Government（還沒學會治國就掌了權的人最想要一本治國手冊）** explains who has the strongest reason to believe that a book can supply the experience they lack.
 
-### Source folders and selected chapters
-
-**Use the original source title for every source folder.** This rule takes precedence over editorial titles, bilingual naming and the removal of punctuation. Follow the edition being read. Keep the book title and subtitle on the book folder. For a part, chapter, essay or other selection, use its original heading in the source language, including its number, title, subtitle and punctuation. If the number and title occupy separate lines, join them in order. If the source gives only a number, keep that label. Never substitute a newly written title, add a translation or append a split suffix to a source folder unless the user explicitly requests it.
-
-For example, file the notes under `Ethics` → `Part IV. Of Human Bondage, or the Strength of the Emotions` and `Political Treatise` → `Chapter VIII. Of Aristocracy.`. Preserve the original `IV` and `VIII` even when the notes inside end in `（I）` and `（II）`. An editorial title belongs to the notes and files only. Renaming a note does not rename its source folder.
-
-For selected book chapters, give each chapter one editorial title based on the central claim of the whole chapter. If the chapter spans multiple notes or files, repeat that exact title in both languages on every part. Only the consecutive Roman numeral suffixes differ, starting with `（I）` and `（II）`. Keep the original book and chapter titles on their respective folders. On the publication line directly below the author, include the book title with its source link when available, the chapter number and original chapter title, the part if applicable, and the available publisher, place, edition and year. Omit the ISBN. Check each displayed title and publication line against the source and its folder.
-
-Keep publication information in the language of the source edition, even in bilingual notes and files. Do not translate the publication line or add translated titles in parentheses there. This applies to the book title, chapter title, chapter and part labels, and all other publication details. Keep the editorial title and body bilingual.
-
-### GPT series titles and subtitles
-
-A chapter split for length keeps one judgment across all parts. Each installment in a GPT series makes its own point. In bilingual notes, follow the language order of the body, normally the source language first. The punctuation in these templates separates the series name, subtitle and number.
-
-- Keep the main series title for GPT series notes, including ChatGPT answers. Read each installment in full and give it a distinctive subtitle that states a self-contained judgment drawn from the installment. Translate both the main title and the subtitle in full. Readers should be able to distinguish the installments without relying on their numbers.
-- Preserve each existing Roman numeral in a GPT series. For a new series, number every installment from the first onward with `（I）`, `（II）`, `（III）` and so on at the end of the full bilingual title. Use `中文主標題——中文副標題（English Title: English Subtitle）（I）` for Chinese first and `English Title: English Subtitle（中文主標題——中文副標題）（I）` for English first. Verify the meaning of each title and subtitle in both languages and check the sequence before delivery.
+The first title identifies an intellectual mistake. The second explains the political appeal of that mistake. Read them side by side and ask what a reader would lose if either title were used for both passages.
