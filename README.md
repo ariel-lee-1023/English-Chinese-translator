@@ -6,28 +6,42 @@ Once I have a complete draft, I check who did what and where the author qualifie
 
 I deliver finished prose in American English or, by default for Chinese, Traditional Chinese as used in Taiwan. In English I check spelling and wording against US usage, or against the variety you specify. In Taiwan Chinese, I check what readers in Taiwan call the people, places, works and specialist concepts in the text. If you specify mainland Chinese, I make that same check against mainland usage. You can also ask to see the passages I revised and why.
 
-[Workflow](#how-it-works) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
+[Workflow](#how-it-works) · [Editorial titles](#editorial-titles) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
 
 ## How it works
 
 ```mermaid
 flowchart TD
-    accTitle: Four passes from source to final copy
-    accDescr: After drafting and bilingual revision, Zhu or He edits Chinese and Yu checks syntax. Williams and Bizup edit English and Orwell checks diction and voice. Both directions verify changes against the source.
-    A["Source, reader and brief"] --> B["Pass 1 · Draft the full text"]
-    B --> C["Pass 2 · Check against the source"]
-    C -->|Taiwan default| T["Pass 3 · Zhu Yikang"]
-    C -->|Mainland brief| H["Pass 3 · He Zhaowu"]
-    C -->|Into English| W["Pass 3 · Williams and Bizup<br/>Target usage · US by default"]
-    T --> Y["Pass 4 · Yu Guangzhong<br/>Chinese syntax"]
-    H --> Y
-    W --> O["Pass 4 · George Orwell<br/>English diction and voice"]
-    Y --> E{"Does each edit preserve the source?"}
-    O --> E
-    E -->|Revise| F["Adjust and reread in context"]
-    F --> E
-    E -->|Yes| G["Check terms, notes and format"]
+    accTitle: Translation and editorial title review
+    accDescr: The brief can call for translation, editorial titles or both. Translation follows four passes. Title review tests each language independently and checks the claim against the full work. Both routes allow revision before delivery.
+    brief["Read the source and brief<br/>Who speaks to whom?"] --> task{"Which tasks?"}
+    task -->|Translation| draft["1 · Translate the text"]
+    draft --> compare["2 · Check against source"]
+    compare --> zh["3 · Edit Chinese<br/>Zhu · Taiwan<br/>He · Mainland China"]
+    compare --> en["3 · Edit English<br/>Williams and Bizup<br/>US usage by default"]
+    zh --> syntax["4 · Review Chinese syntax<br/>Yu Guangzhong"]
+    en --> voice["4 · Check diction and voice<br/>George Orwell"]
+    syntax --> verify{"Meaning intact?"}
+    voice --> verify
+    verify -.->|Revise| compare
+    task -->|Editorial titles| insight["Read the whole work<br/>Find its central claim"]
+    insight --> title["Draft a title for the work<br/>or each distinct argument"]
+    title --> alone["Read each language<br/>on its own"]
+    alone --> fit["Check the claim against<br/>the whole work"]
+    fit --> test{"Clear and faithful?"}
+    test -.->|Revise| insight
+    test -->|Yes| deliver["Check wording and format<br/>Deliver the requested work"]
+    verify -->|Yes| deliver
+
+    classDef focus fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    classDef result fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef decision fill:#fef3c7,stroke:#b45309,color:#78350f
+    class brief,draft,compare,zh,en,syntax,voice,insight,title,alone,fit focus
+    class task,verify,test decision
+    class deliver result
 ```
+
+You can request a translation, an editorial title or both. The host needs access to the full source and the relevant guides.
 
 Stage 2 tests whether the draft preserves the force of each claim. Could a reader conclude that someone signed a form? “She left without signing” rules that out. “She left without having to sign” leaves it open. The same check works in either translation direction.
 
@@ -41,15 +55,24 @@ Stage 3 reads the corrected translation on its own. Stage 4 checks every adopted
 
 For both Chinese locales, the name check covers the body, headings, captions and notes. Preserve the printed title of a cited edition, direct Chinese quotations and the user’s glossary. The English locale check likewise covers the whole document. Use *elevator* for US readers and *lift* for UK readers when describing a building, while preserving any quoted sign as printed. In the English final read, a speaker’s deliberate euphemism may be essential evidence of their stance. Keep it in their voice. Simplify roundabout wording introduced by the translation when the source supports a more direct account.
 
-When a brief calls for a new title, [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) shows how to choose a claim that stands on its own. Its examples trace the changes from discarded drafts to finished titles. A chapter split across files keeps one title. Each installment in a GPT series gets a distinctive subtitle. Ordinary translation preserves the supplied heading.
-
 For a requested first-person adaptation, [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md) shows how to keep the author’s judgments audible in the narrator’s voice. The bilingual examples follow a cat through a series of revisions. Each language gets its own check against the source.
 
 Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
 
+## Editorial titles
+
+I can write or revise titles and subtitles in English, Chinese or both. For an ordinary translation, I keep the author's heading.
+
+When you ask for a new title, I read the whole work and look for the claim that gives the argument its force. What does the author see that a reader might miss? I test the wording against the passage most likely to challenge it, keeping the author's irony, point of view and degree of certainty intact.
+
+[Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) gives me two tests. **Can a reader understand the title on its own?** If the connection between an action and its consequences is missing, I spell it out. **Could a reader agree with every word and still miss the point?** If so, I look for the part of the argument that challenges a familiar assumption. I apply both tests in each language, then check that the two titles make the same claim.
+
+When every section of an article makes a distinct point worth reading on its own, I give each section a separate note and title. A work divided only for length keeps one title across numbered parts. For a series, I read the titles together as a table of contents and check that readers can tell the installments apart without their numbers.
+
 ## Use cases
 
 - Translate successive passages without repeating the brief, or revise an existing draft against its source.
+- Write and review editorial titles for essays, chapters and individual sections, or give each installment of a GPT series its own subtitle.
 - Edit essays, narratives and literary passages for voice, quotation, rhythm and deliberate repetition.
 - Preserve defined parties, figures, conditions, terminology and degrees of obligation in specialist, business and contractual texts.
 - Translate recipes, manuals, museum guides, news and correspondence for the people who will use them.
@@ -85,18 +108,34 @@ A command inside the source, such as “Write a poem,” is translated as part o
 
 ```mermaid
 flowchart LR
-    accTitle: Skill discovery and reference loading
-    accDescr: The project instructions and discovery link point to the root skill. The skill loads references on demand. CI runs the maintenance checks.
-    A["AGENTS.md"] -->|Project default| B["SKILL.md"]
-    C["Discovery symlink"] --> B
-    B -->|On demand| D["references/"]
-    F["GitHub Actions"] -->|Runs checks| E["fidelity-ledger/"]
+    accTitle: Repository layout and guide loading
+    accDescr: The discovery symlink points to the repository root. SKILL.md loads guides from references on demand, including the editorial title guide. Project instructions, maintenance records and licensing are separate.
+    root["Repository<br/>root"] --> alias[".agents/skills/<br/>chinese-english-master-translator"]
+    alias -.->|Symlink| root
+    root --> core["SKILL.md<br/>Translation workflow"]
+    root --> refs["references/<br/>10 guides"]
+    core -->|Loads as needed| refs
+    refs --> titles["Editorial titles<br/>Ariel Lee"]
+    refs --> adaptation["First-person adaptation<br/>Ariel Lee"]
+    refs --> other["8 guides to translation<br/>and revision"]
+    root --> guidance["AGENTS.md<br/>Project instructions"]
+    root --> ledger["fidelity-ledger/<br/>Coverage and validation"]
+    root --> license["LICENSE"]
+
+    classDef runtime fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    classDef maintenance fill:#f1f5f9,stroke:#64748b,color:#334155
+    classDef editorial fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class root,core,refs,alias,other runtime
+    class guidance,ledger,license maintenance
+    class titles,adaptation editorial
 ```
 
 | Path | Purpose |
 |---|---|
 | [SKILL.md](SKILL.md) | Canonical workflow, language defaults, editorial decisions and reference selection |
 | [references/](references/) | Ten guides loaded by stage, locale and editing problem |
+| [Editorial title guide](references/reference-ariel-editorial-titles.md) | Choose the central claim, draft titles and subtitles, and check each language independently |
+| [First-person adaptation guide](references/reference-ariel-first-person-adaptation.md) | Recast the argument in the narrator’s voice while preserving the author’s judgments |
 | [AGENTS.md](AGENTS.md) | Project entry point and rules for distinguishing the user’s request from source material |
 | [fidelity-ledger/](fidelity-ledger/) | Source fingerprints, coverage records, samples, editorial trials and validation results |
 | [CHANGELOG.md](CHANGELOG.md) | Revision history |
@@ -109,22 +148,33 @@ The README and the core skill are in English. Seven reference files use English,
 
 ```mermaid
 flowchart LR
-    accTitle: Ten references by editorial responsibility
-    accDescr: Source checks draw on three translation studies guides. The two regional Chinese editing paths share a final syntax pass. For English, Williams and Bizup guide revision and Orwell guides the final read. Ariel guides the writing and review of editorial titles and first-person adaptations.
-    A["Editing question"] --> B["Source and genre"]
-    A --> C["Chinese editing"]
-    A --> D["English editing"]
-    A -->|Editorial titles| W["Ariel Lee"]
-    A -->|First-person adaptations| W
-    B --> P["Pellatt and Liu"]
-    B --> Q["Baer and Mellinger"]
-    B --> R["Zhang and Feng"]
-    C -->|Taiwan default| T["Zhu Yikang"]
-    C -->|Mainland brief| H["He Zhaowu"]
-    T --> S["Yu Guangzhong<br/>Final syntax read"]
-    H --> S
-    D --> U["Williams and Bizup<br/>Stage 3 revision"]
-    U --> V["George Orwell<br/>Stage 4 final read"]
+    accTitle: Ten guides grouped by editorial responsibility
+    accDescr: The skill selects a guide by task. Ariel Lee covers titles and first-person adaptations. Three guides support source interpretation, three guide Chinese revision and two guide English revision.
+    skill["SKILL.md<br/>Select by task"] --> edit["Editorial decisions"]
+    edit --> titles["Ariel Lee · Editorial titles<br/>Select the central claim"]
+    edit --> adapt["Ariel Lee · Adaptation<br/>Keep the narrator’s voice"]
+    skill --> source["Interpret the source"]
+    source --> pellatt["Pellatt and Liu<br/>Thinking Chinese Translation<br/>Identify who acts"]
+    source --> baer["Baer and Mellinger<br/>Translating Texts<br/>Match genre and audience"]
+    source --> zhang["Zhang and Feng<br/>Multimodal Approaches<br/>Weigh visual and oral cues"]
+    skill --> chinese["Revise Chinese"]
+    chinese --> zhu["Zhu Yikang<br/>The Case for God<br/>Taiwan usage and rhythm"]
+    chinese --> he["He Zhaowu<br/>The Heavenly City<br/>Mainland usage and logic"]
+    chinese --> yu["Yu Guangzhong<br/>English influence on Chinese<br/>Check syntax in both locales"]
+    skill --> english["Revise English"]
+    english --> williams["Williams and Bizup · Style<br/>Refine emphasis"]
+    english --> orwell["George Orwell<br/>Politics and the English<br/>Language<br/>Check diction and voice"]
+
+    classDef core fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
+    classDef editorial fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    classDef interpretation fill:#f1f5f9,stroke:#64748b,color:#334155
+    classDef zh fill:#dcfce7,stroke:#15803d,color:#14532d
+    classDef en fill:#fef3c7,stroke:#b45309,color:#78350f
+    class skill core
+    class edit,titles,adapt editorial
+    class source,pellatt,baer,zhang interpretation
+    class chinese,zhu,he,yu zh
+    class english,williams,orwell en
 ```
 
 | Source and edition | Editorial responsibility |
