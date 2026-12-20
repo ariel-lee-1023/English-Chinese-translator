@@ -28,14 +28,12 @@ BOURGEOIS_EXAMPLE = re.compile(
 
 
 def first_unexpected_han(filename, content):
-    glossary = {
-        '**Zionism.** ': ZIONISM_EXAMPLE,
-        '**Bourgeois and bourgeoisie.** ': BOURGEOIS_EXAMPLE,
-    } if filename == 'SKILL.md' else {}
+    allow_examples = filename == 'SKILL.md'
     for number, line in enumerate(content.splitlines(), 1):
-        prefix = next((key for key in glossary if line.startswith(key)), None)
-        if prefix:
-            line = glossary.pop(prefix).sub('', line)
+        if allow_examples and line.startswith('**Zionism.** '):
+            zionism, marker, bourgeois = line.partition(' **Bourgeois and bourgeoisie.** ')
+            line = ZIONISM_EXAMPLE.sub('', zionism) + marker + BOURGEOIS_EXAMPLE.sub('', bourgeois)
+            allow_examples = False
         if HAN_CHARACTERS.search(line):
             return number
     return None
