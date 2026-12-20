@@ -15,6 +15,23 @@ HAN_CHARACTERS = re.compile(
     r"\U00020000-\U0002fa1f\U00030000-\U0003347f]"
 )
 
+# The glossary shows the approved forms and the translations to avoid.
+ZIONISM_EXAMPLE = re.compile(
+    r"(?<![`\\])`(?:錫安主義|锡安主义|猶太復國主義|犹太复国主义|錫安主義者|锡安主义者|"
+    r"錫安主義運動|锡安主义运动|反錫安主義|反锡安主义)`(?!`)"
+)
+
+
+def first_unexpected_han(filename, content):
+    allow_glossary = filename == 'SKILL.md'
+    for number, line in enumerate(content.splitlines(), 1):
+        if allow_glossary and line.startswith('**Zionism.** '):
+            line = ZIONISM_EXAMPLE.sub('', line)
+            allow_glossary = False
+        if HAN_CHARACTERS.search(line):
+            return number
+    return None
+
 
 def estimated_tokens(text):
     dense = sum(1 for _ in DENSE_CHARACTERS.finditer(text))
@@ -42,10 +59,9 @@ def check(root):
     errors=[]; checked=0
     text=(root/'SKILL.md').read_text(); m=re.match(r'---\nname: ([a-z0-9-]+)\ndescription: .+\n---\n',text)
     for filename, content in [('SKILL.md', text), ('README.md', (root/'README.md').read_text())]:
-        match = HAN_CHARACTERS.search(content)
-        if match:
-            line = content.count('\n', 0, match.start()) + 1
-            errors.append(f'{filename}: English-only file contains a Han character at line {line}')
+        line = first_unexpected_han(filename, content)
+        if line is not None:
+            errors.append(f'{filename}: unexpected Han character at line {line}')
     if not m:errors.append('Missing/invalid skill frontmatter')
     else:
         aliases=list((root/'.agents/skills').iterdir())
@@ -154,7 +170,7 @@ def check(root):
             if p.is_file() and p.suffix.lower() in {'.pdf','.epub','.docx','.zip'}:forbidden.append(str(p.relative_to(root)))
     if forbidden:errors.append(f'Raw/packaged material in deliverable: {forbidden}')
     runtime=[root/'SKILL.md',*refs]
-    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Whole-file and prose lengths, predominant script, Han-character checks in the English-only README and SKILL, stage and locale routing, section order, links, discovery, and raw-material exclusion.'}
+    return {'status':'pass' if not errors else 'fail','errors':errors,'relative_links_checked':checked,'canonical_references':len(refs),'estimated_reference_tokens': sizes, 'runtime_sha256':{str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in runtime},'scope':'Whole-file and prose lengths, predominant script, Han-character checks in README and SKILL with a limited SKILL glossary exception, stage and locale routing, section order, links, discovery, and raw-material exclusion.'}
 if __name__=='__main__':
     ap=argparse.ArgumentParser();ap.add_argument('root',nargs='?',default=str(Path(__file__).resolve().parents[1]));ap.add_argument('--out');a=ap.parse_args();r=check(Path(a.root));s=json.dumps(r,ensure_ascii=False,indent=2)
     if a.out:Path(a.out).write_text(s+'\n')

@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Editorial Titles
 
-**Format**: md | **Sections**: 11 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 12 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel 自擬標題的經驗*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -120,6 +120,82 @@ In “II. Optimum Size” from Leopold Kohr’s *The Overdeveloped Nations*, 「
 - **13 characters**　**An Overgrown Society Costs People the Good Life（社會太大反倒讓人賠上好生活）**. 「太大」 retains the limit. 「賠上」 turns the very purpose of society into the price of sustaining it. 「反倒」 lets readers supply the familiar hope of a better life. English conveys the reversal through “costs” without an extra adverb. The user chose 「好生活」 for Kohr’s “the good life” in the final title.
 
 **Test the cut in each language.** Temporarily remove 「反倒」 or its equivalent. The remaining words should still express a substantive claim. Restore the word if it lets a whole clause go unstated. Keep repetition when the irony would disappear with it. Treat character counts as a record of the revision, never as a target.
+
+### Nine title revisions from George J. Stigler’s *The Intellectual and the Marketplace*
+
+Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow (「不明就裡」) and those for 2, 8, 12 and 13 obvious (「正確的廢話」). Essay 8 belongs to both groups. Test the two faults separately. What must a reader supply to make sense of the title? Once the reader supplies it, what remains worth discovering?
+
+**1. An Academic Episode**
+
+- Before — Promotion Exams Got Professors Reading More and Discovering Less（升等靠考試以後教授書讀得多了新發現卻少了）
+- After — **Teachers Have Reason to Hold Back When Students Can Win Their Jobs on an Exam（讓師生靠考試爭教職等於鼓勵老師對學生藏私）**
+
+**Show what good teaching costs the teacher.** The first title reports two effects of the exam. The rule that a student can win a teacher’s job explains why a conscientious teacher might start giving useless lectures. Every good lesson helps train a rival.
+
+**2. Specialism: A Dissenting Opinion**
+
+- Before — Specialization Keeps Experts Where They Know What They Are Doing（分工讓專家守在自己真正內行的地方）
+- After — **Successful Research Across Disciplines Can Create Yet Another Specialty（跨學科研究做得好反倒能自成一科）**
+
+**Follow the proposed cure to its surprising result.** Readers already expect specialists to know their fields. Stigler asks what happens when scholars succeed in crossing the boundaries between fields. They may have founded one more specialty. Keep “can” and 「能」.
+
+**3. The National Commission as an Instrument of Controlled Impartiality**
+
+- Before — You Can Pick an Impartial Commission for Either Conclusion（結論先有了照樣能挑出公正的委員來）
+- After — **You Can Get Impartial Experts to Back Your Policy by Choosing the Right Ones（只要會挑委員就能讓公正無私的人替自己的政策背書）**
+
+**Give the power to the person who makes the appointments.** The first title leaves readers to guess how a commission can be both impartial and predictable. The sponsor knows which experts already share the sponsor’s views. They can endorse the policy in good conscience.
+
+**4. The Economics of Conflict of Interest**
+
+- Before — A Favor Can Pay an Official More in Salary Than in Dividends（官員替企業賣個人情日後領薪水比拿股息更划算）
+- After — **A Company Can Repay an Official for Past Favors with a Lucrative Job（企業可以等官員卸任後再用高薪酬謝他任內的關照）**
+
+**Name both parties to the favor and show when it is repaid.** The comparison of salary and dividends sounds like investment advice. A company can wait until an official leaves office and then offer a handsome salary for services already rendered. Keep “can” and 「可以」.
+
+**6. Festschriften**
+
+- Before — A Poor Festschrift Makes the Scholar It Honors Look Even Better（祝壽論文集寫得愈差愈顯得壽星學問好）
+- After — **A Few Citations of the Guest of Honor Turn an Old Paper into a New Tribute（舊論文多引幾次教授的大作就成了給他祝壽的新文章）**
+
+**Let the contributor demonstrate how the tribute gets written.** The first title repeats a character’s consolation to the reluctant author. The closing lines give the better joke. The narrator dusts off an old paper on Pascal and indifference curves and works the professor he must honor into the opening paragraph.
+
+**8. A Sketch of the History of Truth in Teaching**
+
+- Before — Liability for Teaching Errors Discouraged New Ideas Along with Old Nonsense（教錯了要賠償讓教授少講了陳年謬論也少講了新見解）
+- After — **Protecting Students Like Car Owners Would Mean Recalling Faulty Lessons（照保護車主的辦法保護學生就得把教錯的知識也召回）**
+
+**A title can be both opaque and obvious.** Readers have to guess why liability would discourage both errors and discoveries. Once they supply the premise, all they learn is that the threat of a lawsuit makes people cautious. In Stigler’s imagined history a professor sends a retraction to ten years of graduates. Carry the familiar product recall from the car industry into the classroom and let “would” preserve the fiction.
+
+**12. On Scientific Writing**
+
+- Before — Scholars Might Cite More Carefully If Anyone Checked Their Sources（真有人查出處學者引證起來或許就會仔細些）
+- After — **The Most Common Mistake Economists Make May Be Believing Other Economists（經濟學家最常犯的錯或許就是相信別的經濟學家）**
+
+**Ask whom the scholar was too ready to believe.** Anyone might take more care if someone checked. Stigler checks published quotations himself and suggests that professional trust may be the profession’s commonest mistake. Preserve the force of his “Perhaps” with “may” and 「或許」.
+
+**13. How to Pass Examinations in Economics**
+
+- Before — Passing an Economics Exam Takes a Theory of the Answer Key（要考過經濟學得先摸清標準答案的道理）
+- After — **The Economics Answer Key Requires Two Contradictory Rules of Logic（要讓經濟學是非題的標準答案都說得通就得用兩套相反的邏輯）**
+
+**Put the reader in the predicament of the person following the advice.** Anyone taking an exam would like to know how the answers are chosen. To justify one answer Stigler teaches that whatever can be false is false. To justify another he teaches that whatever can be true is true. The shift in logic makes the joke.
+
+**16. The Case, if Any, for Economic Literacy**
+
+- Before — The Public Already Votes on Economic Issues and Only Its Judgment Is in Doubt（經濟問題大家早就在投票了就看這一票投得有多少見識）
+- After — **If Economists Spoke Only in Algebra Fewer People Would Think They Understood（經濟學要是全用代數來講就沒那麼多人自以為懂了）**
+
+**Keep the thought experiment that explains the misplaced confidence.** The first title leaves the reader hoping for better judgment at the polls. Readers can recognize every word in an economic argument and mistake that familiarity for understanding. Algebra would make ignorance easier to recognize. Keep the conditional so the title cannot be mistaken for a recommendation to teach economics in symbols.
+
+#### A follow-up on the humor in the conference handbook
+
+**7. The Conference Handbook**
+
+- Before — Economists Could Raise Most Objections by Number（經濟學家開會要提異議多半報個號碼就行了）
+- After — **Economists Have Thirty-Two Comments Ready Before They Even See the Paper（經濟學家還沒拿到論文就有三十二條現成的評語）**
+
+**Let the reader hear the joke before explaining the device.** The number in the first title means little to anyone who has yet to hear the story about traveling salesmen numbering their jokes. In opening remark H the discussant has only just received the paper at the door. Thirty-two stock comments follow. Put the late arrival of the paper beside the abundance of ready-made judgments. Then test the joke against the list itself. Comment 4 calls for case studies because it is too early to theorize. Comment 5 says case studies will get us nowhere without a model. Whatever the author did, the discussant is ready.
 
 ## Decision Rules & Judgment
 

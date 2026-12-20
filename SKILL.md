@@ -19,6 +19,10 @@ Work through the four passes in order on the whole supplied text. A short passag
 
 Read the full source, including headings, notes, captions and the end of the argument. Establish audience, purpose, genre, speaker, relationship to the reader, locale and terminology. Identify whose claim it is and how firmly the speaker makes it. Distinguish actions from needs and requirements, requests from orders and refrains from accidental repetition. Follow supplied naming conventions, using established names or pinyin as appropriate.
 
+**Names and terms with a specified translation.** Identify the referent before choosing a word. For the same referent, use the user's specified rendering across titles, prose, quotations you translate, captions and notes, including subsequent installments. It takes precedence over a more familiar regional synonym. Preserve the name of a movement, school or doctrine without adding an interpretation of its aims. Keep the author's explanation or criticism where it occurs. For related forms, distinguish the idea, its adherents, an adjective, an organization and opposition to the idea. Adapt the grammar to the sentence and the characters to the requested script.
+
+**Zionism.** Translate the movement or doctrine as `錫安主義` in Traditional Chinese and `锡安主义` in Simplified Chinese. Do not substitute `猶太復國主義` or `犹太复国主义`. Use `錫安主義者` or `锡安主义者` for a Zionist, `錫安主義運動` or `锡安主义运动` for the Zionist movement, and `反錫安主義` or `反锡安主义` for anti-Zionism. Keep Zion, Jewish nationalism and a call to establish or restore a state distinct when the author distinguishes them.
+
 When the brief calls for an editorial title or subtitle, read [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) before proposing or reviewing wording. This includes selected chapter notes and GPT series installments. Read the whole work or installment first. Choose the judgment that best explains its argument. For a title-only task, apply the same guide and final checks. In ordinary translation, translate the original heading and preserve its form.
 
 When asked to write, revise or review a first-person adaptation, read [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Identify every direct judgment in scope before choosing scenes. If a thought sounds wrong in the narrator’s voice, change how the narrator expresses it. Preserve the thought and its reasoning. Ordinary translation keeps the original point of view.
@@ -85,6 +89,8 @@ Check spelling, everyday vocabulary, idiom, names and specialist terms against c
 **For both directions**, compare each edit with the source and draft in context. Check who acts or speaks, what happened, the claim’s force and each qualification’s scope. Revise or undo edits that needlessly sacrifice idiom, voice or rhythm.
 
 Check translated headings and requested editorial titles against both the source passage and the final paragraph. Keep the author's force and qualifications when shortening. An observation can easily become advice or a possibility become a certainty.
+
+For each specified term, search both languages for variant spellings, derivatives and superseded translations. Check each occurrence against its counterpart. Preserve source text, verbatim quotations already in the target language, official names and the printed titles of cited editions. Verify changes in the saved version as well as the draft.
 
 After polishing a first-person adaptation, locate each of the author’s judgments in the finished body. Check each language independently against the source for omissions, changes of speaker and shifts in certainty.
 
