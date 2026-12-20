@@ -206,6 +206,15 @@ Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow (「不明
 
 **Show what happens if the reader ignores the advice.** The first title asks trustees to choose and leaves them wondering why. Stigler asks them to reckon what their vote buys. Paying high salaries to two scholars who rank twentieth in their fields can cost the university a scholar who ranks first. Carry that choice across the whole university. Repeating 「一流」 lets readers hear how the ambition can defeat itself. Keep “may” and 「可能」 because general mediocrity is one end of the range Stigler describes.
 
+#### A follow-up on the economist who supplies his own counterexample
+
+**11. Stigler’s Law of Demand and Supply Elasticities**
+
+- Before — My Law of Elasticities May Prove the Price System Out of Existence（我的彈性定律說不定能證明價格制度根本不存在）
+- After — **When My Own Research Contradicts My Law I Blame Sampling Fluctuations（我自己的研究跟我的定律不合當然得怪抽樣波動）**
+
+**Find the moment when the author performs the very trick he is satirizing.** Stigler promises in his last sentence to prove another time that the price system does not exist. Readers of the first title have to guess how he could possibly do it. Earlier he offers two counterexamples to his law. The second comes from his own study of domestic servants. He disposes of both with a capitalized “Sampling Fluctuations.” Keep “my” twice. The same economist gets to decide which of his two incompatible findings survives.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
