@@ -197,6 +197,15 @@ Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow (「不明
 
 **Let the reader hear the joke before explaining the device.** The number in the first title means little to anyone who has yet to hear the story about traveling salesmen numbering their jokes. In opening remark H the discussant has only just received the paper at the door. Thirty-two stock comments follow. Put the late arrival of the paper beside the abundance of ready-made judgments. Then test the joke against the list itself. Comment 4 calls for case studies because it is too early to theorize. Comment 5 says case studies will get us nowhere without a model. Whatever the author did, the discussant is ready.
 
+#### A follow-up on what a university risks by trying to excel everywhere
+
+**9. Meager Means and Noble Ends**
+
+- Before — Even the Richest University Must Choose Where to Excel（再有錢的大學也得挑幾門學問拔尖）
+- After — **A University That Tries to Excel in Every Field May Excel in None（大學想把每個系都辦成一流反倒可能連一個一流的系都沒有）**
+
+**Show what happens if the reader ignores the advice.** The first title asks trustees to choose and leaves them wondering why. Stigler asks them to reckon what their vote buys. Paying high salaries to two scholars who rank twentieth in their fields can cost the university a scholar who ranks first. Carry that choice across the whole university. Repeating 「一流」 lets readers hear how the ambition can defeat itself. Keep “may” and 「可能」 because general mediocrity is one end of the range Stigler describes.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
