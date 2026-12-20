@@ -15,24 +15,17 @@ HAN_CHARACTERS = re.compile(
     r"\U00020000-\U0002fa1f\U00030000-\U0003347f]"
 )
 
-# The glossary shows the approved forms and the translations to avoid.
-ZIONISM_EXAMPLE = re.compile(
-    r"(?<![`\\])`(?:錫安主義|锡安主义|猶太復國主義|犹太复国主义|錫安主義者|锡安主义者|"
-    r"錫安主義運動|锡安主义运动|反錫安主義|反锡安主义)`(?!`)"
-)
-
-
-BOURGEOIS_EXAMPLE = re.compile(
-    r"(?<![`\\])`(?:布爾喬亞|布尔乔亚|資產階級|资产阶级|中產階級|中产阶级)`(?!`)"
+TRANSLITERATION_EXAMPLES = (
+    "(e.g., *Zionism* as `錫安主義`/`锡安主义` and "
+    "*bourgeois* or *bourgeoisie* as `布爾喬亞`/`布尔乔亚`)"
 )
 
 
 def first_unexpected_han(filename, content):
     allow_examples = filename == 'SKILL.md'
     for number, line in enumerate(content.splitlines(), 1):
-        if allow_examples and line.startswith('**Zionism.** '):
-            zionism, marker, bourgeois = line.partition(' **Bourgeois and bourgeoisie.** ')
-            line = ZIONISM_EXAMPLE.sub('', zionism) + marker + BOURGEOIS_EXAMPLE.sub('', bourgeois)
+        if allow_examples and line.startswith('**Transliteration and accuracy.** '):
+            line = line.replace(TRANSLITERATION_EXAMPLES, '', 1)
             allow_examples = False
         if HAN_CHARACTERS.search(line):
             return number
