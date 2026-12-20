@@ -71,6 +71,10 @@ Three revisions from David Graeber’s *Bullshit Jobs* illustrate the test.
 
 **Distinguish a puzzling title (「不明就裡」) from an obvious one (「正確的廢話」).** For a puzzling title, ask what the reader would have to know to see the point. A metaphor may hide who does what to whom. A remedy may sound arbitrary until the reader knows what went wrong. Try stating the action or the failure that made the author propose the remedy. For an obvious title, ask which familiar belief the reader could keep intact after agreeing with every word. Find the passage where the author gives the reader a reason to reconsider that belief.
 
+**Check for a familiar reading that reverses the argument.** Write down the most likely reason a reader would agree with the title. Find the passage where the author tests that reason. If a reader could endorse the title precisely because they believe what the author disputes, change the claim. See [the Oakeshott revisions](#thirteen-title-revisions-from-michael-oakeshott).
+
+**Check whether the choice of subject makes the title defensive.** The safest sentence in a provocative essay may be a perfectly accurate description of one illustration. Set the illustration aside. State what the author is willing to dispute about the larger subject. Bring the detail back only if it lets a reader grasp that judgment. Removing a hedge alone will leave a timid choice of subject intact.
+
 **When successive revisions miss the point, reconsider which claim deserves the title.** Set the drafts aside. Compare the author's diagnosis, criterion, proposed remedy and consequences in plain language. Give the criterion priority when it explains why cases differ. If the criterion sounds commonplace in isolation, try the judgment the author reaches by applying it to a familiar case. Check the opening sentence again after reading the ending. The rest of the essay may explain just how much the opening claim overturns. A good title lets readers grasp the claim immediately and leaves them curious about how the author can defend it.
 
 Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distinction.
@@ -79,6 +83,13 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 - **Participation in Government. Name the act readers might mistake for something else.** Ask what readers would picture on seeing “participation in government” or 「參與政務」. Voting and public debate are plausible readings. Kohr’s satire turns on who pays, who does the work and who thinks they rule. Citizens pay the government to do a job, do it themselves for free and take the broom in their hands as proof that they are in charge. Keep the reversal clear even for readers who have never encountered the image. **Taxpayers Do the Government’s Work for Free and Think They Are in Charge（納稅人無償替政府幹活還以為自己當家作主）**
 - **The New Tyrant. Show how the same people wield power and come under it.** 「壓迫學生的暴君正是學生自己聚成的群眾」 leaves the reader to work out what the tyrant does. Follow the power students gain from their numbers to the student who disagrees with them. **The More Power Students Gain from Their Numbers the Less Dissent They Tolerate in Their Ranks（學生愈是人多勢眾就愈容不得同學唱反調）**
 - **How to Face a Bad Grade. Keep the act that gives the satire its target.** 「低分考驗的是學生入大學時就該有的成熟」 offers a familiar lesson about setbacks. Kohr asks what a diploma certifies when students pressure teachers into raising their grades. The pressure matters. Dropping it would turn a warning about a particular practice into a verdict on every graduate. **A Degree Won by Demanding Higher Grades Certifies Only a Prolonged Adolescence（靠討分數拿到的大學文憑只證明青春期延長了）**
+
+**When a title states a familiar problem, find the institution or practice that unexpectedly solves it and name the beneficiary.** Ariel described the original titles for four chapters of George J. Stigler’s *The Essence of Stigler* as 「正確的廢話」. Two revisions illustrate the test.
+
+- **A Theory of Oligopoly.** 「價格協議能否維持取決於能否揪出偷偷削價的廠商」 tells readers that an agreement needs policing. Stigler points out that the buyer can do the policing for the sellers. Publishing every bid gives the cartel a record of who broke ranks. **Publishing All Bids Helps Cartels Catch Members Who Undercut Them（政府公布各家投標價也替圍標者查出了誰在暗中削價）**
+- **The Economics of Information.** 「廣告列出價格就能替買主省下四處詢價的功夫」 gives a familiar reason to read an ad. Stigler asks what a reader would pay for the same paper with and without advertising. The two payments reveal who values the information. **Readers Will Pay for the Ads That Merchants Pay to Run（商家付錢登的廣告讀者也肯花錢買）**
+
+**Check what survives when the author uses survival as a test.** In *The Economies of Scale*, Stigler follows the share of output produced by firms of a given size. A small company can leave that group by thriving and expanding. The company survives while its former way of operating loses ground. This distinction also explains why the most successful firms can supply evidence against the size at which they started. **Small Firms Can Show They Are Too Small by Growing as Well as by Going Under（小公司紛紛擴張和紛紛倒閉都可能是規模太小的證據）**
 
 ### Revising a group of titles in one pass
 
@@ -215,6 +226,111 @@ Ariel found the titles for essays 1, 3, 4, 6, 8 and 16 hard to follow (「不明
 
 **Find the moment when the author performs the very trick he is satirizing.** Stigler promises in his last sentence to prove another time that the price system does not exist. Readers of the first title have to guess how he could possibly do it. Earlier he offers two counterexamples to his law. The second comes from his own study of domestic servants. He disposes of both with a capitalized “Sampling Fluctuations.” Keep “my” twice. The same economist gets to decide which of his two incompatible findings survives.
 
+### Thirteen title revisions from Michael Oakeshott
+
+Ariel distinguished two failures in twelve titles. A thirteenth left the reader guessing about the problem at stake. The examples below record the revisions made in response. Section numbers and descriptions identify the passages in this guide and stay out of the editorial titles.
+
+#### A familiar truth can lead the reader to the wrong argument
+
+An obvious title leaves the reader where they started. A misleading one gives them a reason to go on believing something the author has just called into question. Imagine someone explaining the title to a friend. Which view would they attribute to the author? Check that explanation against the passage where the author draws the sharpest distinction.
+
+**A Place of Learning, section 2**
+
+- Before — A School Can Teach Us How to Get What We Want Without Teaching Us What Is Worth Wanting（學校能教人怎樣得到想要的東西卻未必教人什麼值得追求）
+- After — **Anyone Who Argues That We Live Only to Satisfy Our Wants Expects Us to Care Whether That Is True（主張人只求滿足欲望的人卻指望我們在乎這話是真是假）**
+
+The old title invites a complaint about schools neglecting values. Oakeshott catches a theorist in the act of refuting himself. The theorist needs an audience capable of judging the truth of his account of human beings. His account has left that relationship out.
+
+**Learning and Teaching, opening section**
+
+- Before — You Can Buy a Painting but You Cannot Buy the Eye to Appreciate It（花錢買得到一幅畫卻買不到欣賞這幅畫的眼光）
+- After — **We Are Born Heirs to a Civilization We Can Inherit Only by Learning（文明這份遺產人人生來有份卻沒有誰能不學而得）**
+
+A reader can agree that money cannot buy taste while assuming that children acquire a civilization automatically as they grow up. Keep the two senses of inheritance together. Birth makes the child an heir. Taking possession requires the child to learn.
+
+**Learning and Teaching, section 2**
+
+- Before — The Best of a Civilization Is No More Likely to Survive Than the Worst（一個文明裡最好的東西未必比最壞的更容易流傳下來）
+- After — **Teachers Free Students from the Prejudices of Their Age by Teaching What It Has Forgotten（老師把這個時代遺忘的東西教給學生好讓他們擺脫時代的偏見）**
+
+The old title sounds like a prediction about which works will survive. The teacher can change what the pupil encounters. Giving pupils access to neglected possibilities loosens the hold of what happens to be fashionable.
+
+**The Political Economy of Freedom, first part**
+
+- Before — The Freedom to Change Jobs Depends on How Many Employers Can Hire You（你有沒有換工作的自由得看有多少雇主能僱你）
+- After — **Workers Can Control Their Own Labor Only If Many Employers Independently Own the Means of Production（工人要能支配自己的勞力就得有眾多各自擁有生產資料的雇主）**
+
+Try the old title with twenty firms under a single owner. The head count rises while control stays in the same hands. Oakeshott connects two property rights that a reader might think opposed. One concerns the worker’s own labor and the other concerns the resources that let independent employers hire that worker.
+
+**The Rule of Law, section 1**
+
+- Before — What Makes Two People Husband and Wife in Law Cannot Tell Us Whether They Love Each Other（法律說得清兩個人是不是夫妻卻說不出他們相不相愛）
+- After — **People Can Be Bound Together by the Laws They Recognize Without Sharing a Purpose（人與人即使沒有共同目的也能因承認同一套法律而結合）**
+
+The old title suggests a limit on what a court can know about a marriage. The spouses, like the teacher and pupil, already stand in several relationships. Isolate the one that recognizing the same laws can establish on its own.
+
+**The Rule of Law, section 4**
+
+- Before — Being Willing to Pay the Penalty Does Not Discharge the Duty to Obey the Rule（甘願受罰也抵不了守規矩的義務）
+- After — **A Command Binds Us Only Because Rules Already Say Who May Command Whom（命令之所以有約束力是因為先有規則定下誰有權命令誰）**
+
+A warning to respect the rules turns a question of authority into a lesson in good behavior. Ask how an order can bind someone in the first place. The answer explains why even a commander depends on rules.
+
+**The Rule of Law, section 5**
+
+- Before — In Morals We Easily Mistake the Rules We Approve of for the Rules That Bind Us（談道德時我們容易把自己贊成的規矩當成自己有義務遵守的規矩）
+- After — **Under the Rule of Law Finding a Law Unjust Does Not Make It Invalid（在法治之下認定一條法律不義並不使它失效）**
+
+A warning against confusing taste with duty makes this sound like a personal failing. The passage asks how to distinguish a rule’s authority from the justice of what it prescribes. Say what keeping those questions separate allows a person to conclude.
+
+#### A narrow example can spare the editor from stating the disputed claim
+
+A title can sound bold and still be defensive in its choice of subject. A joke about background noise or a remark about a cricket bat is easy to defend by pointing to one sentence. Ask what the author would keep, change or abolish, and why. Test the new title against a second example and the conclusion. Keep a vivid example when the reader can see the full argument in it.
+
+**Education: The Engagement and Its Frustration, opening discussion**
+
+- Before — Treating Language as a Means of Communication Alone Is Like Inheriting a Palace and Seeing Only a Roof（只把母語當傳話工具就像繼承了一座宮殿卻只看見遮雨的屋頂）
+- After — **School Frees Children from the Limits of Their Own Interests（學校讓孩子從自己原有的興趣中解放出來）**
+
+The palace illustrates a loss in the study of language. The argument runs through the account of study, discipline and choice. A child can gain freedom when a teacher directs attention away from the very interests that appear to express that freedom.
+
+**Education: The Engagement and Its Frustration, critique of discovery**
+
+- Before — Some Educators Would Rather Children Discover Nothing Than Be Told Anything（有些教育家寧可讓孩子白摸索一場也不肯讓老師直接告訴他答案）
+- After — **Making Children Discover Everything for Themselves Robs Them of Their Cultural Inheritance（凡事都要孩子自己去發現等於剝奪他們繼承文明的機會）**
+
+Removing “some” would turn a criticism of a doctrine into a charge against educators at large. Name the demand the doctrine makes and the inheritance it costs the child. The word “everything” matters. Oakeshott leaves ample room for discoveries.
+
+**Political Education, The Pursuit of Intimations**
+
+- Before — No Appeal to Natural Rights Can Settle Whether a Bowler May Throw the Ball（板球投手能不能甩球搬出天賦人權也說不清）
+- After — **The Principles We Use to Judge Political Traditions Are Abridgments of Those Very Traditions（我們拿來裁判政治傳統的原則正是從傳統裡摘出來的）**
+
+A defender and an opponent of the proposed change to cricket can trace the same history and argue for opposite conclusions. What would a principle supposedly independent of that history add? Oakeshott asks where the principle itself came from. The answer also explains his examples from law and design.
+
+**The Rule of Law, section 3**
+
+- Before — A Straight Bat Helps a Cricketer Win but a Crooked Stroke Breaks No Rule（打板球時把球棒拿直有助於贏球可拿歪了也不算犯規）
+- After — **The Rules That Make a Game Possible Tell Neither Player How to Win（規則讓兩個人得以同場較量卻不教任何一方怎麼贏）**
+
+A tip about the angle of a bat can be true of a single stroke. The distinction must also work for chess and tennis. Keep the game in view because it makes the two roles of a player visible. Rivals use their skills to win and acknowledge the rules that make them participants in the same contest.
+
+**The B.B.C.**
+
+- Before — The BBC Set Out to Educate a Nation and Gave It Background Noise（BBC 立志教育全國百姓卻成了背景雜音的獨家供應商）
+- After — **The BBC Can Keep Its Broadcasting Monopoly Without Presuming to Set the Taste of a Nation（BBC 大可獨占廣播卻不該連全國聽眾的品味也由它一家說了算）**
+
+A joke about background noise invites the conclusion that the BBC had little influence. Test that reading against the remedy in the last paragraph. Oakeshott would countenance a broadcasting monopoly shorn of its ambition to shape the public’s judgment.
+
+#### An unclear title leaves the decisive question unnamed
+
+**On Peace with Germany, section 3**
+
+- Before — Punishing the Last War Criminal Will Leave the German Problem Untouched（懲辦完最後一個戰犯也還沒碰到德國問題）
+- After — **Using a Peace Treaty to Punish Germany Will Not Keep Europe Safe（拿和約給德國量刑保障不了歐洲日後的安全）**
+
+“The German problem” assumes that readers already know the question. Bring the two decisions into the open. A court judges the guilt of individuals. The peace settlement must guard against a renewed threat to Europe. Oakeshott explicitly allows punishment and reparations.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
@@ -319,7 +435,25 @@ Read both titles aloud separately. Cut any explanation the verbs already convey.
 
 ## Key Takeaways
 
-Read the title as a table of contents entry. What would a reader learn from it? Check the answer against the passage that best supports it and the passage most likely to contradict it. For a bilingual title, repeat the test in the other language before comparing the two.
+### Final review before delivery
+
+Once the full draft is ready, reopen this guide and review every editorial title and subtitle yourself, including those that seemed right on the first try. Complete this separate pass before saving or presenting the titles.
+
+1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
+2. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
+3. **Check both languages and the whole set.** Repeat the first two tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
+4. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation, language order and the numbering rules below. Distinguish independently titled sections from parts that share a title because of a length limit. Check GPT series against their own format.
+
+Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
+
+### Articles with independently interesting sections
+
+**Read the article in full, then try giving each section a title that could stand on its own.** If every section makes a distinct claim worth remembering, give each its own note and editorial title, even when the article would fit in one note. Read the titles together. Omit added Roman numeral suffixes from independently titled sections, even when replacing a numbered set. Preserve the original section numbers in the body. Each should tell the reader something the others leave out. If the proposed titles merely announce the next example or step in one argument, keep the article together and use one title across any parts required by length.
+
+Michael Oakeshott's *Rationalism in Politics* originally occupied three notes. Its five sections each earned a note. Two of them draw on the same kitchen analogy, yet they answer different questions.
+
+- **The Rationalist Mistakes the Cookbook for the Art of Cooking（理性主義者錯把菜譜當成了廚藝）** captures what the Rationalist mistakes for the whole of practical skill.
+- **Those Who Come to Power Before They Learn to Govern Are Most Eager for a Manual of Government（還沒學會治國就掌了權的人最想要一本治國手冊）** explains who has the strongest reason to believe that a book can supply the experience they lack.
 
 ### Source folders and selected chapters
 

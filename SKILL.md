@@ -94,7 +94,9 @@ For each specified term, search both languages for variant spellings, derivative
 
 After polishing a first-person adaptation, locate each of the author’s judgments in the finished body. Check each language independently against the source for omissions, changes of speaker and shifts in certainty.
 
-Read each editorial title or subtitle on its own. Can a reader identify the claim without the body? Check the passage most likely to challenge that reading. For bilingual titles, test each version independently, then compare their meaning. For a series, read the titles together as a table of contents. Verify the displayed wording and numbering against Ariel’s guide.
+**Review every editorial title and subtitle yourself before delivery.** Once the text and the full set of titles are ready, reopen [Ariel’s guide to writing editorial titles](references/reference-ariel-editorial-titles.md) and carry out its **Final review before delivery** as a separate pass before saving or presenting the result. This applies even to a single title, a revision or a title-only task. Drafting, spot checks and another reviewer’s comments cannot substitute for this pass.
+
+Read each title in isolation and compare the claim a reader would infer with the author’s argument. Test each language separately, then compare the two. Read the complete set together and check the final presentation. Rewrite any title that fails and repeat the review on the revised wording. If the text or section boundaries change, recheck every affected title. Keep the review private unless the user asks to see it.
 
 Trace recurring images from the title to the conclusion. When a metaphor carries the author's judgment, preserve the connection and let readers draw the implications the source leaves unstated.
 
@@ -112,7 +114,7 @@ Use the **default** guide for the current stage and direction. Consult a **condi
 
 | Stage | Direction | When to use it | Reference and decision |
 |---|---|---|---|
-| 1 · Draft | Both | Conditional. Write, revise or evaluate an editorial title or subtitle. | [Ariel Lee](references/reference-ariel-editorial-titles.md) — choose a claim that stands on its own. Reuse the guide in stage 4 to verify wording, scope and presentation. |
+| 1 · Draft | Both | Conditional. Write, revise or evaluate an editorial title or subtitle. | [Ariel Lee](references/reference-ariel-editorial-titles.md) — choose a claim that stands on its own. Reserve a separate review for stage 4. |
 | 1 · Draft | Both | Conditional. Write, revise or review a requested first-person adaptation. | [Ariel Lee](references/reference-ariel-first-person-adaptation.md) — preserve the argument in the narrator’s voice. Recheck the body against the source in stage 4. |
 | 1 · Draft | Both | Conditional. Genre or audience affects wording or information order, as in a recipe, museum guide or business letter. | [Baer & Mellinger](references/reference-baer-text-formation.md) — identify the reader’s task and choose a register and information order suited to the genre. |
 | 1 · Draft | Chinese → English | Conditional. The Chinese omits a subject or leaves a specialist term open to several readings. | [Pellatt & Liu](references/reference-pellatt-schema.md) — use the surrounding text to decide what the English needs to make explicit and where uncertainty should remain. |
@@ -126,6 +128,7 @@ Use the **default** guide for the current stage and direction. Consult a **condi
 | 3 · Target-only revision | Both | Conditional. A sentence reads smoothly but its register or collocation feels out of place in the target genre. | [Baer & Mellinger](references/reference-baer-text-formation.md) — compare how the same task is expressed in target-language texts of that genre. |
 | 4 · Final verification | English → Chinese | Default. Read the entire final Chinese text for grammar and syntax. | [Yu Guangzhong](references/reference-yu-chinese.md) — check verbs, noun clusters, modifier placement and links between clauses. Verify each adopted correction against the English source. |
 | 4 · Final verification | Chinese → English | Default. Read the entire final English text for precision and voice. | [George Orwell](references/reference-orwell-english.md) — check diction and voice, retain the selected English locale, and verify every adopted edit against the Chinese. |
+| 4 · Final verification | Both | Required whenever the task involves editorial titles or subtitles. | [Ariel Lee](references/reference-ariel-editorial-titles.md) — reopen the guide and personally review every title and subtitle before delivery. Revise and retest any that fail. |
 | 4 · Final verification | Both | Conditional. The final delivery depends on cue boundaries, timing, caption placement or visible labels. | [Zhang & Feng](references/reference-zhang-multimodal.md) — check the wording against the available final medium and its constraints. |
 
 Follow the brief for genre and any other requested Chinese locale. Specialist examples illustrate translation choices. Take legal and medical details from the current source and brief.
