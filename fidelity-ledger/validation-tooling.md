@@ -4,7 +4,7 @@
 
 2026-12-06。第三階段的兩份英譯中參照分別對應預設台灣用語與明確指定的內地用語，第四階段的全篇句法檢查仍由余光中參照負責。CI 查核工作流程中的階段及載入表所列方向、觸發條件與唯一指派，也查核兩個第三階段地區條目各自在編輯任務欄明列該地區的名稱與術語。何譯正文下限為 6,300 估算 tokens，全檔上限為 6,930。主要文字的計數只辨別中文與英文。地區名稱、慣用術語、繁簡字及引語的實際處理另有[地區用語驗收題](locale-routing-cases.md)。
 
-The December 6 check required English throughout `README.md` and `SKILL.md`. As of December 20, 2026, the first line beginning with `**Zionism.** ` in `SKILL.md` may quote the specified Chinese glossary examples in single backticks. CI still reports the file and line of the first unexpected Han character in each file, including any other Chinese text on that line. It scans raw Markdown, including frontmatter, tables, code blocks and diagram labels. References and maintenance records retain their own writing languages.
+The December 6 check required English throughout `README.md` and `SKILL.md`. In `SKILL.md`, the first line of each glossary entry headed `**Zionism.**` or `**Bourgeois and bourgeoisie.**` may quote its own specified Chinese examples in single backticks. The exception applies once per heading. CI still reports the file and line of the first unexpected Han character in each file, including any other Chinese text on those lines. It scans raw Markdown, including frontmatter, tables, code blocks and diagram labels. References and maintenance records retain their own writing languages.
 
 在發布用暫存目錄執行本機檢查，八份參照通過。上游標準計數器與本機檢查均量得何譯全檔 6,775，去除標題與書目列的正文為 6,405。在獨立暫存副本逐次只改一處，共十項變異，檢查程式均如預期報錯。兩次在技能前置資料或 README 的 Mermaid 標籤各插入一個漢字，四次分別把何譯設為預設、把朱譯指派給明確指定內地的委託、重複何譯路由、將余光中移到第三階段。兩次保留原訂地區的載入條件，但從朱譯或何譯的任務欄各刪去名稱及術語核查。最後兩次把何譯正文加長到超出上限，或只以標題湊足最低字數。每次檢查後均先還原再作下一次變動。
 

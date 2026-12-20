@@ -22,12 +22,20 @@ ZIONISM_EXAMPLE = re.compile(
 )
 
 
+BOURGEOIS_EXAMPLE = re.compile(
+    r"(?<![`\\])`(?:布爾喬亞|布尔乔亚|資產階級|资产阶级|中產階級|中产阶级)`(?!`)"
+)
+
+
 def first_unexpected_han(filename, content):
-    allow_glossary = filename == 'SKILL.md'
+    glossary = {
+        '**Zionism.** ': ZIONISM_EXAMPLE,
+        '**Bourgeois and bourgeoisie.** ': BOURGEOIS_EXAMPLE,
+    } if filename == 'SKILL.md' else {}
     for number, line in enumerate(content.splitlines(), 1):
-        if allow_glossary and line.startswith('**Zionism.** '):
-            line = ZIONISM_EXAMPLE.sub('', line)
-            allow_glossary = False
+        prefix = next((key for key in glossary if line.startswith(key)), None)
+        if prefix:
+            line = glossary.pop(prefix).sub('', line)
         if HAN_CHARACTERS.search(line):
             return number
     return None

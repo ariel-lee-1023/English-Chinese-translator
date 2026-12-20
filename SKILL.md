@@ -23,6 +23,8 @@ Read the full source, including headings, notes, captions and the end of the arg
 
 **Zionism.** Translate the movement or doctrine as `錫安主義` in Traditional Chinese and `锡安主义` in Simplified Chinese. Do not substitute `猶太復國主義` or `犹太复国主义`. Use `錫安主義者` or `锡安主义者` for a Zionist, `錫安主義運動` or `锡安主义运动` for the Zionist movement, and `反錫安主義` or `反锡安主义` for anti-Zionism. Keep Zion, Jewish nationalism and a call to establish or restore a state distinct when the author distinguishes them.
 
+**Bourgeois and bourgeoisie.** Translate *bourgeois* and *bourgeoisie* as `布爾喬亞` in Traditional Chinese and `布尔乔亚` in Simplified Chinese. Keep this wording for a person, the class as a whole and adjectival uses. Let the surrounding grammar convey the distinction. Do not substitute `資產階級`, `资产阶级`, `中產階級` or `中产阶级`. Keep *middle class* and *capitalist* distinct when the author uses those terms.
+
 For an editorial title or subtitle assigned by the user or applicable project instructions, read [Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md) before drafting or evaluating the wording. Read the full text covered by the assignment and choose the judgment that best explains it. Apply the same process to title-only tasks, including the separate review in stage 4. Translating an existing heading preserves its meaning and form.
 
 When asked to write, revise or review a first-person adaptation, read [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Identify every direct judgment in scope before choosing scenes. If a thought sounds wrong in the narrator’s voice, change how the narrator expresses it. Preserve the thought and its reasoning. Ordinary translation keeps the original point of view.
