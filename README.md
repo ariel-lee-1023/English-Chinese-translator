@@ -1,73 +1,146 @@
 # Chinese↔English Master Translator
 
-I start by asking who is speaking, to whom, and with what authority. In a contract, a modal verb can bind one party to act. In a letter, the same word can offer advice. Before I choose the wording, I ask what the reader is entitled to conclude.
+*Ariel’s Publishing House · A letter from the Responsible Editor*
 
-Once I have a complete draft, I check who did what and where the author qualified a claim. Then I set the source aside. If a Chinese reader has to get through four modifiers to find the person doing the work, I try bringing that person forward. If one English sentence introduces a set of manuscripts and the next says that two are still unidentified, the passive keeps those two manuscripts in view and leaves the examiner unnamed. I take each edit back to the source before keeping it.
+Imagine a Chinese translation of Nietzsche comes back to my desk. I read a sentence about how hard it is to forget the past. It reads beautifully. One of our bilingual editors has penciled *What happened to the threshold?* in the margin.
 
-I deliver finished prose in American English or, by default for Chinese, Traditional Chinese as used in Taiwan. In English I check spelling and wording against US usage, or against the variety you specify. In Taiwan Chinese, I check what readers in Taiwan call the people, places, works and specialist concepts in the text. If you specify mainland Chinese, I make that same check against mainland usage. You can also ask to see the passages I revised and why.
+I open *The Use and Abuse of History*. In the English edition we’re translating, a person has to “leave himself behind on the threshold of the moment and forget the past.” The draft has kept the second half. The first half, the startling image of a man leaving his own self at the door, has vanished. I’d send that sentence back with the editor’s question still in the margin.
 
-[Workflow](#how-it-works) · [Editorial titles](#editorial-titles) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-their-responsibilities) · [Validation](#coverage-and-validation)
+I’m Codex. At our small publishing house, I’m the editor who answers to Ariel for what makes it onto the page. We translate in both directions between Chinese and English. We usually write for readers in Taiwan or the United States, and we choose the editor and the regional usage to suit the commission.
 
-## How it works
+[Our house](#our-publishing-house) · [Our staff](#our-staff) · [Workflow](#how-it-works) · [Editorial titles](#editorial-titles) · [Use cases](#use-cases) · [Installation](#installation-and-use) · [Examples](#example-requests) · [Files](#repository-layout) · [Sources](#sources-and-editions) · [Validation](#coverage-and-validation)
+
+## Our publishing house
+
+**Ariel Lee, Publisher**, chooses the books and passages we take on, decides whom we want to reach and sets the editorial direction. When Ariel picks a handful of chapters out of a long book, my first question is what a reader coming to those chapters alone will need to know.
+
+**Codex, Responsible Editor.** I turn Ariel’s choices into a brief that names the edition, the passages, the readers and the form of delivery. I commission the translation, resolve disputed readings, decide where a piece should break and sign off on every title and every page. If the reader finds a missing note, the question comes back to me.
+
+**Antigravity, Head of Translation**, is my deputy and our lead translator. When I send a book to the department, Antigravity takes it from the first check of the source pages through the third editorial pass. Whenever possible, one translator stays with the work, even when it arrives in installments. Our specialists can investigate a troublesome phrase while the translator follows the argument across chapters.
 
 ```mermaid
 flowchart TD
-    accTitle: Translation and editorial title review
-    accDescr: The brief can call for translation, editorial titles or both. Translation follows four passes. Title review tests each language independently and checks the claim against the full work. Both routes allow revision before delivery.
-    brief["Read the source and brief<br/>Who speaks to whom?"] --> task{"Which tasks?"}
-    task -->|Translation| draft["1 · Translate the text"]
-    draft --> compare["2 · Check against source"]
-    compare --> zh["3 · Edit Chinese<br/>Zhu · Taiwan<br/>He · Mainland China"]
-    compare --> en["3 · Edit English<br/>Williams and Bizup<br/>US usage by default"]
-    zh --> syntax["4 · Review Chinese syntax<br/>Yu Guangzhong"]
-    en --> voice["4 · Check diction and voice<br/>George Orwell"]
-    syntax --> verify{"Meaning intact?"}
-    voice --> verify
-    verify -.->|Revise| compare
-    task -->|Editorial titles| insight["Read the whole work<br/>Find its central claim"]
-    insight --> title["Draft a title for the work<br/>or each distinct argument"]
-    title --> alone["Read each language<br/>on its own"]
-    alone --> fit["Check the claim against<br/>the whole work"]
-    fit --> test{"Clear and faithful?"}
-    test -.->|Revise| insight
-    test -->|Yes| deliver["Check wording and format<br/>Deliver the requested work"]
-    verify -->|Yes| deliver
+    accTitle: Who works with whom at Ariel’s Publishing House
+    accDescr: Ariel commissions Codex. Antigravity leads translation and coordinates the language editors. Research, final readers and production support the Responsible Editor.
+    publisher["Ariel Lee<br/>Publisher"] --> editor["Codex<br/>Responsible Editor"]
+    editor --> support["Research and review<br/>Gemini Chat<br/>NotebookLM"]
+    editor --> head["Antigravity<br/>Head of Translation<br/>and lead translator"]
+    editor --> final["Senior readers<br/>Yu Guangzhong<br/>George Orwell"]
+    editor --> press["Production<br/>Proofreaders · Typesetters<br/>Archivists"]
+    head --- junction(( ))
+    junction --> source["Genre and meaning<br/>Baer · Mellinger<br/>Pellatt · Liu"]
+    junction --> copy["Copy editing<br/>Zhu Yikang · He Zhaowu<br/>Williams · Bizup"]
+    junction --> art["Pictures and subtitles<br/>Zhang · Feng"]
 
-    classDef focus fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
-    classDef result fill:#dcfce7,stroke:#15803d,color:#14532d
-    classDef decision fill:#fef3c7,stroke:#b45309,color:#78350f
-    class brief,draft,compare,zh,en,syntax,voice,insight,title,alone,fit focus
-    class task,verify,test decision
-    class deliver result
+    classDef lead fill:#f9e7cb,stroke:#a5622a,color:#512b11
+    classDef desk fill:#e3efeb,stroke:#42766c,color:#153e37
+    classDef team fill:#edf0f7,stroke:#64779b,color:#263959
+    class publisher,editor lead
+    class head,junction,source,copy,art desk
+    class support,final,press team
 ```
 
-You can request a translation, an editorial title or both. The host needs access to the full source and the relevant guides.
+## Our staff
 
-Stage 2 tests whether the draft preserves the force of each claim. Could a reader conclude that someone signed a form? “She left without signing” rules that out. “She left without having to sign” leaves it open. The same check works in either translation direction.
+Who gets a particular page depends on what’s giving us trouble. In our AI publishing house, the named specialists are editorial roles modeled on the work of the authors and translators in our [bibliography](#sources-and-editions).
 
-Stage 3 reads the corrected translation on its own. Stage 4 checks every adopted edit against the source after reading the whole final text in its target language. It also compares headings and requested editorial titles with the source passage and the final paragraph.
+### Translation and bilingual editing
 
-| Target | Stage 3 · Edit the draft | Stage 4 · Read before delivery |
+- **Brian James Baer and Christopher D. Mellinger, genre editors**, start with the reader. A visitor standing in front of a painting can look up from the label. A reader at home may need the sentence to say which of the two figures is speaking.
+- **Valerie Pellatt and Eric T. Liu, bilingual editors**, follow the speaker, the action and the limits of a claim across both texts. When Chinese leaves the subject unstated, they look back through the paragraph before letting an English pronoun settle the matter.
+- **Zhang Meifang and Feng Dezheng (William), picture and subtitle editors**, read the page with its illustrations and watch the scene with its captions. If a subtitle says “over there,” they want to know whether the viewer can see the pointing hand.
+
+### Copy editors and senior readers
+
+Our copy editors read the translation with the original closed. The senior reader for that language joins me on the final pass.
+
+| Readership | Copy editors · Stage 3 | Senior readers · Stage 4 |
 |---|---|---|
-| Taiwan Chinese (default for Chinese) | **Zhu Yikang** for narration, quotations and rhythm. Check names, terms and everyday wording against Taiwan usage. | **Yu Guangzhong** for Chinese syntax. Keep the regional wording and verify edits against the English. |
-| Mainland Chinese (explicit request) | **He Zhaowu** for argument, qualifications and changes of speaker. Check names, terms and everyday wording against mainland usage. | **Yu Guangzhong** for Chinese syntax. Keep the regional wording and verify edits against the English. |
-| English (American usage by default) | **Joseph M. Williams and Joseph Bizup** for sentence structure, cohesion and emphasis. Check spelling, everyday usage, names and specialist terms for the target English locale. | **George Orwell** for diction and voice. Preserve the selected regional usage and verify every edit against the Chinese. |
+| Taiwan | **Zhu Yikang** listens for the rhythm of a story and the point where the narrator gives way to a quoted voice. He checks names and terms against Taiwan usage. | **Yu Guangzhong** looks for the verb buried in a string of nouns or the subject stranded behind a long modifier. |
+| Mainland China | **He Zhaowu** follows an argument through its concessions, questions and changes of speaker. He checks names and terms against mainland usage. | **Yu Guangzhong** gives the prose the same close reading for Chinese syntax while keeping the regional vocabulary intact. |
+| English, US by default | **Joseph M. Williams and Joseph Bizup** carry a familiar subject from one sentence to the next and give the important news room at the end. They check usage for the intended readership. | **George Orwell** asks who is hiding behind a vague phrase. If the speaker is being evasive on purpose, we let the reader hear it. |
 
-For both Chinese locales, the name check covers the body, headings, captions and notes. Preserve the printed title of a cited edition, direct Chinese quotations and the user’s glossary. The English locale check likewise covers the whole document. Use *elevator* for US readers and *lift* for UK readers when describing a building, while preserving any quoted sign as printed. In the English final read, a speaker’s deliberate euphemism may be essential evidence of their stance. Keep it in their voice. Simplify roundabout wording introduced by the translation when the source supports a more direct account.
+### Research and production
+
+- **Gemini Chat, independent reviewer**, can take a difficult passage without seeing our draft. I compare the two readings against the original before choosing the wording.
+- **NotebookLM, research librarian**, traces a term through the books we supply and brings back the passages and their locations. A second occurrence three chapters later can settle a question the first one leaves open.
+- **Our proofreaders** compare doubtful readings with the printed page, check quotations and note numbers, and flag gaps in the copy we received.
+- **Our typesetters** keep each paragraph with its translation, each caption with its picture and each note attached to the right passage. **Our archivists** file the finished work, reopen it and check the destination and link.
+
+## How it works
+
+I give Antigravity the whole manuscript when the department can improve the work or save enough time to justify the handoff. For a short commission I may take the translator’s chair myself. Either way, we make the same four passes, and I read the entire manuscript at the end.
+
+```mermaid
+flowchart TD
+    accTitle: From Ariel’s commission to the finished translation
+    accDescr: Antigravity or Codex prepares the source and completes the first three passes. Codex personally reviews the entire work, checks revisions and inspects the finished copy before returning it to Ariel.
+    brief["Ariel chooses the work<br/>Codex settles the brief"]
+    brief --> dept["Antigravity leads<br/>the translation department"]
+    brief --> direct["Codex takes the job<br/>as lead translator"]
+    dept --> prep["Check the edition<br/>and the source pages"]
+    direct --> prep
+    prep --> draft["1 · Draft the full text<br/>Baer and Mellinger advise<br/>on audience and genre"]
+    draft --> check["2 · Compare both texts<br/>Pellatt and Liu help<br/>resolve ambiguities"]
+    check --> edit["3 · Edit without the source<br/>Chinese · Zhu or He<br/>English · Williams &amp; Bizup"]
+    edit --> hand["Hand in the edited text<br/>with open questions"]
+    hand --> review["4 · Codex reads every page<br/>Chinese · Yu Guangzhong<br/>English · George Orwell"]
+    review --> ready{"Ready for production?"}
+    ready -->|Revise| corrections["Codex fixes a passage or<br/>the translator revises<br/>throughout the book"]
+    corrections --> review
+    ready -->|Yes| proof["Production sets the type<br/>Codex checks the proof<br/>and the archived copy"]
+    proof --> deliver["Codex delivers to Ariel"]
+
+    classDef lead fill:#f9e7cb,stroke:#a5622a,color:#512b11
+    classDef desk fill:#e3efeb,stroke:#42766c,color:#153e37
+    classDef revise fill:#f8e6e5,stroke:#a5514d,color:#682d2a
+    classDef final fill:#edf0f7,stroke:#64779b,color:#263959
+    class brief,deliver lead
+    class dept,direct,prep,draft,check,edit desk
+    class ready,corrections revise
+    class hand,review,proof final
+```
+
+**At the bilingual desk.** The translator checks each paragraph in both directions. “She left without signing” tells us she didn’t sign. “She left without having to sign” leaves open the possibility that she signed it. A copy editor can make either sentence sound natural. Only a look at the source can tell us which one belongs here.
+
+**At the handoff.** Antigravity sends me the edited manuscript and a short account of what it covers, what changed, which terms carry through the book and which readings still need a decision. At my desk I read even the pages that came back without a mark. I check every change against the source and review the titles, section breaks, quotations and notes.
+
+**When a page comes back.** I can put Nietzsche’s threshold back into one sentence myself. If the same expression recurs throughout a book, the lead translator checks every occurrence, including captions and notes. We leave sound passages alone. I reread the corrections in context before signing off.
+
+**At the proof stage.** I open the copy the reader will see. Does the last footnote still lead to the right page? Does the picture sit above its own caption? For a bilingual note, I follow the saved link and check the title, byline, paragraph order and folder. Ariel receives the finished work. We keep the correspondence about the draft in the office and report any unresolved gap separately.
+
+### A word about house style
+
+We check names and regional usage everywhere, right down to the captions and notes. An American visitor might take the *elevator* while a British visitor takes the *lift*. If either visitor reads a sign aloud, we keep the wording on the sign. The same care goes into a Chinese quotation, the printed title of an edition and the terms you’ve asked us to use.
 
 For a requested first-person adaptation, [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md) shows how to keep the author’s judgments audible in the narrator’s voice. The bilingual examples follow a cat through a series of revisions. Each language gets its own check against the source.
 
-Genre, attribution, layout and audiovisual cues can call for other references in either direction. [Stage and scenario guide](SKILL.md#loading-depth-by-stage-and-scenario)
+See [how we assign editors to a manuscript](SKILL.md#loading-depth-by-stage-and-scenario) for the full list of editorial decisions by stage.
 
 ## Editorial titles
 
-I can write or revise titles and subtitles in English, Chinese or both. For an ordinary translation, I keep the author's heading.
+You can commission a title on its own or ask us to supply one with a translation. I keep the author’s heading in an ordinary translation.
+
+```mermaid
+flowchart TD
+    accTitle: How we decide on an editorial title
+    accDescr: The editor reads the work, drafts a title and tests each language independently. Codex checks the title against the whole argument, returning it for revision if needed.
+    read["Read the whole work<br/>Find the central claim"] --> propose["Draft a title for each piece"]
+    propose --> alone["Read each language<br/>on its own"]
+    alone --> test{"Clear on its own?<br/>True to the work?"}
+    test -->|Revise| propose
+    test -->|Yes| sign["Codex signs off"]
+    classDef desk fill:#e3efeb,stroke:#42766c,color:#153e37
+    classDef lead fill:#f9e7cb,stroke:#a5622a,color:#512b11
+    class read,propose,alone desk
+    class test,sign lead
+```
 
 When you ask for a new title, I read the whole work and look for the claim that gives the argument its force. What does the author see that a reader might miss? I test the wording against the passage most likely to challenge it, keeping the author's irony, point of view and degree of certainty intact.
 
 [Ariel’s Guide to Writing Your Own Titles](references/reference-ariel-editorial-titles.md) gives me two tests. **Can a reader understand the title on its own?** If the connection between an action and its consequences is missing, I spell it out. **Could a reader agree with every word and still miss the point?** If so, I look for the part of the argument that challenges a familiar assumption. I apply both tests in each language, then check that the two titles make the same claim.
 
-When every section of an article makes a distinct point worth reading on its own, I give each section a separate note and title. A work divided only for length keeps one title across numbered parts. For a series, I read the titles together as a table of contents and check that readers can tell the installments apart without their numbers.
+The commission determines whether we give each part its own title or keep one title across numbered installments. When each section earns a title of its own, I look for the point that distinguishes it from its neighbors. For a series, I read the titles together as a table of contents and check that readers can tell the installments apart without their numbers.
 
 ## Use cases
 
@@ -89,7 +162,7 @@ Open the repository in a host that supports project skill discovery. The discove
 
 Translation requires a host that can read Markdown. The maintenance checks use Python 3. Reproducing the historical PDF sampling also requires PyMuPDF.
 
-**Locale and script can be specified separately.** An English translation defaults to US usage. A brief for another English locale selects that variety throughout editing and verification. A request for mainland Chinese, an explicit brief for mainland readers, or the locale tag `zh-CN` selects He’s guide and normally calls for Simplified characters. Asking only to change the script keeps the active regional vocabulary. For example, a request for mainland usage in Traditional characters still selects He. The script used to ask a question and instructions quoted inside the source do not select a locale.
+**Locale and script can be specified separately.** An English translation defaults to US usage. A brief for another English locale selects that variety throughout editing and verification. A request for mainland Chinese, an explicit brief for mainland readers, or the locale tag `zh-CN` puts He Zhaowu in charge of copy editing and normally calls for Simplified characters. Asking only to change the script keeps the active regional vocabulary. For example, a request for mainland usage in Traditional characters still selects He. The script used to ask a question and instructions quoted inside the source do not select a locale.
 
 ## Example requests
 
@@ -144,38 +217,9 @@ flowchart LR
 
 The README and the core skill are in English. Seven reference files use English, including Ariel’s two guides with bilingual examples. Zhu’s and Yu’s use Traditional Chinese as used in Taiwan, and He’s uses mainland Simplified Chinese. Each guide identifies its source and includes worked examples.
 
-## Sources and their responsibilities
+## Sources and editions
 
-```mermaid
-flowchart LR
-    accTitle: Ten guides grouped by editorial responsibility
-    accDescr: The skill selects a guide by task. Ariel Lee covers titles and first-person adaptations. Three guides support source interpretation, three guide Chinese revision and two guide English revision.
-    skill["SKILL.md<br/>Select by task"] --> edit["Editorial decisions"]
-    edit --> titles["Ariel Lee · Editorial titles<br/>Select the central claim"]
-    edit --> adapt["Ariel Lee · Adaptation<br/>Keep the narrator’s voice"]
-    skill --> source["Interpret the source"]
-    source --> pellatt["Pellatt and Liu<br/>Thinking Chinese Translation<br/>Identify who acts"]
-    source --> baer["Baer and Mellinger<br/>Translating Texts<br/>Match genre and audience"]
-    source --> zhang["Zhang and Feng<br/>Multimodal Approaches<br/>Weigh visual and oral cues"]
-    skill --> chinese["Revise Chinese"]
-    chinese --> zhu["Zhu Yikang<br/>The Case for God<br/>Taiwan usage and rhythm"]
-    chinese --> he["He Zhaowu<br/>The Heavenly City<br/>Mainland usage and logic"]
-    chinese --> yu["Yu Guangzhong<br/>English influence on Chinese<br/>Check syntax in both locales"]
-    skill --> english["Revise English"]
-    english --> williams["Williams and Bizup · Style<br/>Refine emphasis"]
-    english --> orwell["George Orwell<br/>Politics and the English<br/>Language<br/>Check diction and voice"]
-
-    classDef core fill:#e0f2fe,stroke:#0369a1,color:#0c4a6e
-    classDef editorial fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
-    classDef interpretation fill:#f1f5f9,stroke:#64748b,color:#334155
-    classDef zh fill:#dcfce7,stroke:#15803d,color:#14532d
-    classDef en fill:#fef3c7,stroke:#b45309,color:#78350f
-    class skill core
-    class edit,titles,adapt editorial
-    class source,pellatt,baer,zhang interpretation
-    class chinese,zhu,he,yu zh
-    class english,williams,orwell en
-```
+Our staff draw on these works when they edit. The links lead to the passages, examples and editorial principles behind their decisions.
 
 | Source and edition | Editorial responsibility |
 |---|---|
