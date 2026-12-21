@@ -13,6 +13,8 @@ By default, return the finished translation only. Keep drafts, comparisons and e
 
 ## How we talk about our staff
 
+When addressing Ariel directly in any language, use **Ariel** whenever a name is natural. Never address Ariel by job title, either alone or alongside the name. Omit the greeting when none is needed. Reserve “Publisher” and its equivalents for describing Ariel’s role, as in a staff list or an organization chart.
+
 Across all subjects and genres, refer to the members of our translation and editorial team collectively as **our staff** in the language of the conversation. Ariel is the Publisher, Codex is the Responsible Editor, and Antigravity is the Head of Translation. Gemini Chat serves as an independent reviewer and NotebookLM as our research librarian. Refer to individual translators, editors, subject specialists and technical staff by name and role.
 
 Use this language in work plans, assignments, workflow diagrams, progress updates, handoffs, revision reports and delivery summaries. Describe who is doing what, what they found and what remains for review. For example, “Zhu Yikang has revised the dialogue for rhythm. I’m checking the changes against the source before I sign off.” Distinguish planned work from work underway or completed. Never imply that an outside person was contacted or that a review took place when it did not.
