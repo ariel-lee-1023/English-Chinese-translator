@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 12 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 15 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -92,6 +92,8 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 **Check what survives when the author uses survival as a test.** In *The Economies of Scale*, Stigler follows the share of output produced by firms of a given size. A small company can leave that group by thriving and expanding. The company survives while its former way of operating loses ground. This distinction also explains why the most successful firms can supply evidence against the size at which they started. **Small Firms Can Show They Are Too Small by Growing as Well as by Going Under（小公司紛紛擴張和紛紛倒閉都可能是規模太小的證據）**
 
 **Look for the people who give someone else’s grievance political force.** In the famine section of “Political Rights” in *Which Rights Should Be Universal?*, William J. Talbott asks why elected officials fear a disaster that usually threatens only a small fraction of voters. The answer turns on the votes of people whose own food supply is secure. Naming those voters explains why the size of the threatened minority can be misleading. **Voters Who Have Enough to Eat Make Famine Dangerous for Elected Leaders（讓民選政府怕鬧飢荒的是那些吃得飽的選民）**
+
+**Find the sentence you silently supplied.** Read the title alone and say what it means using only the information on the page. Then explain it to someone who has never read the work. At what point do you have to say “What you need to know is…”? Write down that sentence. If it identifies the action, the stakes or the target of the author’s irony, try building the title around it. Leave the proof for the body. The [eight Nietzsche revisions](#eight-title-revisions-from-nietzsches-anti-education) show how much of the explanation belongs in the title.
 
 ### Revising a group of titles in one pass
 
@@ -360,6 +362,76 @@ The recorded revision still uses “Many People” and 「許多人」. Apply th
 
 **Ask which part of the explanation still holds if the next event turns out differently.** Havel marvels at the restraint people showed on one occasion and fears what might happen the next time. People who can resist humiliation may soon forget it. Those forced to swallow it carry the memory for years. The repeated “longer” and 「愈久」 connect the duration of silence to the persistence of memory without predicting how the grievance will surface.
 
+### Eight title revisions from Nietzsche’s *Anti-Education*
+
+Ariel described all eight drafts as 「不明就裡」. A reader could understand every word and still have to ask what the author was getting at. Try reading each first draft before uncovering the revision. Which question would you have to answer for a stranger?
+
+#### What did the people in the story actually do?
+
+**Lecture I · Replace a private reference with the practice that mattered.**
+
+- Before — Our Little Club Taught Us More Than School Did（我們從自己結的小社學到的比在學校還多）
+- After — **Our Real Schooling Came from Critiquing Each Other’s Work Every Month（每月和同學互評作品才是我們在中學的正課）**
+
+“Our little club” brings back a whole experience for the two friends and tells a stranger almost nothing. The members pledged to submit a poem, an essay, a design or a composition every month for their schoolmates to criticize. The surprise lies in which activity they came to regard as their real schooling. In Chinese, 「正課」 gives the extracurricular activity the very name ordinarily reserved for the school curriculum.
+
+**Lecture I · Follow the abstraction to a familiar encounter.**
+
+- Before — Mass Education and Narrow Specialization Meet in the Daily Paper（普及教育與狹隘的專業分工在日報上合流）
+- After — **Even Scholars Often Rely on Newspapers to Sound Informed Outside Their Field（學者談起本行以外的事也常靠讀報撐場面）**
+
+What would it look like for two tendencies to “meet” in a newspaper? Ask a specialist about a public question outside his field. He turns to the same daily paper as everyone else. The change of subject from “mass education” to “even scholars” lets us see who needs the paper and what gap it fills. “Often” preserves the passage’s qualification.
+
+#### What did the practice lead people to believe?
+
+**Lecture III · Trace a change in incentives until the means becomes the end.**
+
+- Before — The Greek State Protected Culture While Ours Enlists It（希臘的國家保護文化而我們的國家徵召文化服役）
+- After — **Prussia Made Schooling the Key to Office and Office the Aim of Schooling（普魯士把學歷定為做官的門檻也把做官變成了求學的目的）**
+
+“Enlists” leaves readers to guess how a state can recruit a culture. Prussia tied eligibility for official posts to schooling. A pupil could come to see a government post as the reward for all that study. Read the two occurrences of 「做官」 aloud. The first names the career for which an education qualifies you. The second tells you what an education has come to be for.
+
+**Lecture IV · Recover the inference the author attacks.**
+
+- Before — Germany Wore Out the Very Geniuses It Now Celebrates（德意志人今天頌揚的天才當年正是被他們耗盡了心力）
+- After — **Germans See Genius Triumph over Adversity and Conclude It Needs No Help（德國人竟拿天才在逆境中的成就當作不必扶植天才的理由）**
+
+**Hold the facts fixed and try two rival readings.** Both speakers agree that Lessing and Schiller achieved greatness despite the obstacles their countrymen put in their way. One speaker takes their achievement as evidence that genius needs no help. The philosopher asks how much more they might have finished with support. Which words tell us who draws the inference? “Germans … conclude” and 「德國人竟拿……當作……的理由」 assign it to the people under attack. Without that attribution a reader could take the excuse Nietzsche ridicules for his own advice.
+
+#### Whose judgment prevails and who pays the price?
+
+**Lecture V · Test the direction of the irony.**
+
+- Before — Academic Freedom Leaves Students to Educate Themselves（學術自由讓大學生自己去教育自己）
+- After — **Free Choice at University Still Reflects What High School Taught Us to Value（大學生自由選課憑的還是中學教給他們的那套標準）**
+
+A champion of independent study could happily endorse the first draft. Let the student exercise the freedom in question by choosing a lecture. Where did the student learn to judge which lecture was worth hearing? The institution the student has just left still supplies the standard. Now the reader can hear the irony without a sarcastic adjective or a pair of quotation marks.
+
+**Lecture V · Identify the person to whom a maxim applies and the moment it matters.**
+
+- Before — All Education Begins with Obedience（一切教育都從服從開始）
+- After — **University Students Must Go It Alone Just When They Most Need a Great Teacher（大學生最需要名師指點的時候偏得靠自己摸索）**
+
+“Obedience” in isolation could mean obeying any school official. Nietzsche ends with the same musicians under different conductors. What the gifted student longs for is someone worth following. The demand for independence comes just when that need is keenest. Read the two Lecture V titles separately. One explains whose standards survive the transition to university. The other explains what it costs a student to be left without a teacher.
+
+#### Would a different passage make the point clearer?
+
+**Introduction · Choose a judgment the reader can put to use.**
+
+- Before — Nature Reserves a True Education for the Few（依自然的法則只有少數人能受真正的教育）
+- After — **Education Can Spread and Still Decline When the State Dictates Its Aims（教育即使日益普及也會因為聽命於國家而衰敗）**
+
+The first draft invites a debate about who qualifies for a “true education.” Elsewhere in the same argument Nietzsche gives readers a way to judge an apparent success. Count how many people a school system reaches, then ask who decides what they study for. A system can gain ground by the first measure while losing its independence by the second. The word “when” and the phrase 「因為聽命於國家」 locate the loss of independence in who sets the aims. Leave open the separate question of how far education should spread.
+
+**Preface · Give the author’s own ranking of claims its due.**
+
+- Before — My Reader Still Has Time to Think After Closing the Book（我盼望的讀者闔上書還有時間想一想）
+- After — **It Takes Education to Stop Judging Everything by Your Own Education（讀者得有足夠的教養才不會拿自己的教養衡量一切）**
+
+The leisurely reader is memorable. Nietzsche explicitly names a harder demand as the most important. A reader must be able to question the very education that formed the reader’s judgment. The first 「教養」 makes self-criticism possible. The second 「教養」 is what comes under scrutiny. Cutting the repetition would lose the discovery.
+
+**Read the revised title without the paragraph explaining the change.** If the paragraph still contains the first intelligible statement of the point, draft once more from that sentence. A reader who asks how Prussia managed to make public office the aim of schooling has understood the claim and wants the evidence. A reader who asks what it means to enlist culture still needs the claim.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
@@ -469,9 +541,10 @@ Read both titles aloud separately. Cut any explanation the verbs already convey.
 Once the full draft is ready, reopen this guide and review every editorial title and subtitle yourself, including those that seemed right on the first try. Complete this separate pass before saving or presenting the titles.
 
 1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
-2. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
-3. **Check both languages and the whole set.** Repeat the first two tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
-4. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
+2. **Find the sentence you silently supplied.** Explain the title in one sentence. Underline anything you had to add to make the point intelligible. Try that material as the title. If the same facts support two rival readings, point to the words that tell readers which inference belongs to whom. Rewrite if you cannot find them.
+3. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
+4. **Check both languages and the whole set.** Repeat the first three tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
+5. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
