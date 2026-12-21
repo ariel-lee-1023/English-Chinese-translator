@@ -91,6 +91,8 @@ Four revisions from Leopold Kohr’s *The Academic Inn* illustrate the distincti
 
 **Check what survives when the author uses survival as a test.** In *The Economies of Scale*, Stigler follows the share of output produced by firms of a given size. A small company can leave that group by thriving and expanding. The company survives while its former way of operating loses ground. This distinction also explains why the most successful firms can supply evidence against the size at which they started. **Small Firms Can Show They Are Too Small by Growing as Well as by Going Under（小公司紛紛擴張和紛紛倒閉都可能是規模太小的證據）**
 
+**Look for the people who give someone else’s grievance political force.** In the famine section of “Political Rights” in *Which Rights Should Be Universal?*, William J. Talbott asks why elected officials fear a disaster that usually threatens only a small fraction of voters. The answer turns on the votes of people whose own food supply is secure. Naming those voters explains why the size of the threatened minority can be misleading. **Voters Who Have Enough to Eat Make Famine Dangerous for Elected Leaders（讓民選政府怕鬧飢荒的是那些吃得飽的選民）**
+
 ### Revising a group of titles in one pass
 
 Ariel accepted all six Havel titles after one round of revision. Each draft had a passage to support it. The decisive question was how much of the chapter that passage could explain. **Before polishing the wording, decide whether to keep the claim, make the relationship explicit or choose a different claim.**
