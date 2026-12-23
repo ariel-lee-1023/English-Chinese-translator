@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 17 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 18 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -13,6 +13,8 @@ Favor clarity on the first reading over brevity. Read each title without the bod
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
 
 **Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title).
+
+**Never simplify away the reasoning behind a historical judgment or move it into a different debate.** [Keep the author’s historical question in view](#preserving-a-historical-judgment) when shortening the argument in either language.
 
 Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Read the final wording in its intended format.
 
@@ -41,6 +43,20 @@ Avoid relying on an unfamiliar name, allusion or technical term to carry an edit
 When a work turns on irony, identify the ordinary expectation, who acts, and what the action actually achieves. Give the reader enough of that relationship to feel the reversal in the title itself. Preserve a condition or an agent whose omission would turn a social relation into a private feeling. Keep a repeated verb when its second use changes the force of the first. Let the outcome carry the irony without editorial labels.
 
 The approved editorial title for Rancière’s first chapter is **學生學到的第一課是離了老師就學不會**. The phrase 第一課 locates the lesson at the very start of schooling. The opening 學到 promises learning. The closing 學不會 reveals that the lesson successfully taught dependence. The words 離了老師 identify whom the student has learned to depend on. Saying only that students doubt their intelligence would lose both the irony and the teacher’s role. Apply this reading of the source to future titles without copying the sentence or imposing irony where none exists.
+
+### Preserving a historical judgment
+
+Before drafting, state the question the author is answering and the distinction that makes the answer matter. Identify whose view is under discussion, which institutions or practices the author compares, and what changed or persisted across places and periods. Keep the details on which the inference depends. If the title could describe either continuity or rupture and the author argues for one, restore the words that settle the issue.
+
+Do not recast a claim about the history of an institution as a philosophical thesis, a political slogan or a present-day moral verdict. A term may appear in the very next sentence and still answer a different question. Check what the term does in the passage chosen for the title. Follow the author into a broader argument only where the text makes that move.
+
+In 〈誰之現代？誰之世界？〉, Liu Zhongjing discusses Alan Macfarlane’s argument that features other societies call modern were already present in medieval England. He links individualism, private property and markets to English customary law. 「現代社會的核心特徵」 names the features at issue. The later phrase 「引進業已成熟的現代性」 helps explain why other societies call them modern.
+
+- **Too general.** 「現代社會也有古老的根源」 leaves readers free to assume that England first had to abolish feudal liberties to acquire those features.
+- **A shift of question.** “What Other Societies Imported as Modernity Was the Feudal Liberty of Medieval England” compresses two claims into an equation. Readers can take it as a definition of modernity and miss what persisted in England.
+- **Revised.** **現代社會的核心特徵本就寓於英格蘭的封建自由（The Hallmarks of Modern Society Were Built into England’s Feudal Liberties）**. The words 本就寓於 and *were built into* tell the reader how the two fit together.
+
+Apply the same distinction in the body. In this review, 現代化 describes a process (*modernization*), 現代社會 names a social order (*modern society*), and 現代世界 denotes *the modern world*. Keep *modernity* where the author discusses 現代性. Neither the editor’s associations with the word nor its presence elsewhere in the text decides which term belongs in the title.
 
 ### Finding the chapter’s own claim
 
@@ -570,9 +586,10 @@ Once the full draft is ready, reopen this guide and review every editorial title
 1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
 2. **Find the sentence you silently supplied.** Explain the title in one sentence. Underline anything you had to add to make the point intelligible. Try that material as the title. If the same facts support two rival readings, point to the words that tell readers which inference belongs to whom. Rewrite if you cannot find them.
 3. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
-4. **Check both languages and the whole set.** Repeat the first three tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
-5. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
-6. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
+4. **Check the historical context.** What question would a reader think the title answers? Compare it with the question the passage answers. If shortening erased a decisive distinction or introduced a different debate, rewrite the title and test it again.
+5. **Check both languages and the whole set.** Repeat the preceding tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
+6. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
+7. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
