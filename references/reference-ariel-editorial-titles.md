@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 15 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 17 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -11,6 +11,8 @@ This guide covers the wording and review of an editorial title or subtitle once 
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
+
+**Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title).
 
 Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Read the final wording in its intended format.
 
@@ -34,7 +36,7 @@ Distinguish a person's need, a requirement and a judgment of necessity. Translat
 
 Read the passage in context to make sure the author endorses the claim. Check for an opponent's words, irony, provisional assumptions and later qualifications. A cutting aside can overshadow the argument. When the author deliberately leaves a question open, name the dilemma and leave it open.
 
-Avoid relying on an unfamiliar name, allusion or technical term to carry an editorial title. If a person is an example, title the piece for the insight the example reveals and leave the name in the text. Use a name only when the person is the subject or the user requests it. Make the person’s role clear. Preserve original titles, bylines and quotations.
+Avoid relying on an unfamiliar name, allusion or technical term to carry an editorial title. If a person is an example, title the piece for the insight the example reveals and leave the name in the text. A person other than the author may be named when that person is the subject or the user requests it. Make the person’s role clear. Preserve original titles, bylines and quotations.
 
 When a work turns on irony, identify the ordinary expectation, who acts, and what the action actually achieves. Give the reader enough of that relationship to feel the reversal in the title itself. Preserve a condition or an agent whose omission would turn a social relation into a private feeling. Keep a repeated verb when its second use changes the force of the first. Let the outcome carry the irony without editorial labels.
 
@@ -449,6 +451,16 @@ The revision changes the subject from the philosophers Nietzsche ranks to the go
 
 ## Decision Rules & Judgment
 
+### Keeping the author’s name out of the title
+
+Check the entire editorial title and subtitle, including recurring series wording and any phrase borrowed from the source. Reject an author’s full name, surname, initials, pen name or other identifying form wherever it occurs. Check possessives, translated names, transliterations, variant spellings and both Chinese scripts. Ignore capitalization when checking names. A source heading reproduced as such, the byline, publication details, quotations in the body and references retain their original wording.
+
+**Replace the attribution with the argument.** Strike out “For Nietzsche” or 「在尼采眼中」 and read what remains. Does it tell the reader what changes, who brings it about and why? If it still needs an explanation, look for the passage that supplies it. Substituting “the author” or 「這位哲學家」 leaves the same work for the reader. When the author makes a personal avowal, keep the first person if the passage warrants it. Turning a personal wish into advice for everyone changes the claim.
+
+In *The Will to Power*, Book Four, §§854–885, “For Nietzsche Power Alone Determines Rank” and 「在尼采眼中唯有權力的大小決定人的等級」 both fail. Simply cutting the opening words leaves a reader wondering how the weak ever prevail. Section 863 gives the strong a part in that very outcome. **The Values of the Weak Prevail Because the Strong Use Them to Lead the Masses（弱者的價值觀之所以占上風是因為強者用它來領導群眾）**. Section 864 shows what the powerful do to keep the crowd on their side.
+
+Check whose name it is. In Nietzsche’s *The Case of Wagner*, Wagner is the subject of the criticism and may appear in the editorial title. In a title for Wagner’s own essay, the same name would fail the check.
+
 ### Defensive wording in editorial titles
 
 **Ban “many people” and 「許多人」「许多人」「很多人」 in newly written editorial titles and subtitles.** This includes “Many People Today” and 「許多現代人」「许多现代人」. Name the people whose outlook the author describes. A reference to a period, profession, class or country can identify the subject. A vague head count cannot.
@@ -457,7 +469,7 @@ The revision changes the subject from the philosophers Nietzsche ranks to the go
 
 - **Diluting the subject.** Watch for “some people,” “a number of people,” “quite a few,” 「有些人」「不少人」「一部分人」 and vague quantities before a named group such as 「不少現代人」. If the author distinguishes groups, identify them by the difference that matters.
 - **Hedging the judgment.** Reject “seems to,” “arguably,” “to some extent,” “in a sense,” 「似乎」「或許」「可以說」「某種程度上」「在某種意義上」 when they express the editor’s caution. Check whether “often,” “tend to,” 「往往」 or 「傾向於」 has crept in to soften the same claim.
-- **Hiding the speaker.** Replace “some say,” “it is sometimes thought,” 「有人認為」「有人說」「據說」 with the actual speaker or group when the text identifies one. Keep “think” and 「認為」 when they attribute a belief the author criticizes. Removing the attribution can make the author endorse it.
+- **Hiding the speaker.** State the author’s own judgment directly. When the author reports someone else’s view, replace “some say,” “it is sometimes thought,” 「有人認為」「有人說」「據說」 with the speaker or group the text identifies. Keep “think” and 「認為」 when they attribute a belief the author criticizes. Removing the attribution can make the author endorse it.
 
 **Check wording and meaning separately.** Before saving and after display, check every installment in both languages, ignoring English capitalization and checking both Chinese scripts. Read each title alone. Does the disputed phrase convey evidence about who, how often or how certain, or merely ward off “not everyone” or “not always”? Remove editorial padding. If deleting a qualifier would turn a finding about a subset into a universal claim or a conjecture into a fact, name the documented group, retain a meaningful figure or condition, or choose another supported judgment. Preserve original titles, quotations and the full qualifications in the body.
 
@@ -560,6 +572,7 @@ Once the full draft is ready, reopen this guide and review every editorial title
 3. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
 4. **Check both languages and the whole set.** Repeat the first three tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
 5. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
+6. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
