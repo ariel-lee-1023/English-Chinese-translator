@@ -432,6 +432,21 @@ The leisurely reader is memorable. Nietzsche explicitly names a harder demand as
 
 **Read the revised title without the paragraph explaining the change.** If the paragraph still contains the first intelligible statement of the point, draft once more from that sentence. A reader who asks how Prussia managed to make public office the aim of schooling has understood the claim and wants the evidence. A reader who asks what it means to enlist culture still needs the claim.
 
+### Nietzsche’s *Beyond Good and Evil* · What kind of laughter earns first place?
+
+**Part Nine, §§294–296 · Follow the comparison to the scene that makes it intelligible.**
+
+- Before — Nietzsche Would Rank Philosophers by Their Laughter（尼采願憑笑聲給哲學家排座次）
+- After — **When the Gods Philosophize They Laugh at Everything We Take Seriously（諸神談起哲學來就拿人間一切嚴肅的事開玩笑）**
+
+Ariel found the first title 「不明就裡」. Try using it to seat two philosophers at the table. Does the place of honor go to the one who laughs more often, the one who laughs louder or the one who can laugh at something the other holds sacred? “By their laughter” leaves all three readings open. 「憑笑聲」 even invites us to listen for a difference in sound. Calling the finest laughter “golden,” as Nietzsche does in §294, would give the prize a name and still leave us guessing who wins.
+
+Read on to see **what the gods laugh at**. Nietzsche imagines them doing philosophy and making fun of everything solemn. Even during sacred rites they can barely keep a straight face. In §295 Dionysus proposes making human beings stronger, more evil and more profound. Startled, Nietzsche repeats the whole list as a question. The god adds that he would make us more beautiful too and smiles as though he had just paid us a compliment.
+
+The revision changes the subject from the philosophers Nietzsche ranks to the gods he imagines philosophizing. Keep that distinction. “The greatest philosophers laugh at everything we take seriously” would turn the gods’ conduct into a rule about human philosophers. The English title lets us hear how differently “they” and “we” react to the same things. In Chinese, 「諸神」 and 「人間」 bring the two sides together before 「開玩笑」 lands the joke.
+
+**Test a ranking by trying to use it.** What would put one person ahead of another? If the author answers with a scene, try building the title around what happens there. Preserve who does what and leave the reader enough to see why it matters.
+
 ## Decision Rules & Judgment
 
 ### Defensive wording in editorial titles
