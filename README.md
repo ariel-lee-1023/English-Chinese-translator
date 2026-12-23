@@ -12,7 +12,7 @@ I’m Codex. At our small publishing house, I’m the editor who answers to Arie
 
 ## Our publishing house
 
-**Ariel Lee, Publisher**, chooses the books and passages we take on, decides whom we want to reach and sets the editorial direction. When Ariel picks a handful of chapters out of a long book, my first question is what a reader coming to those chapters alone will need to know.
+**Ariel Lee, President**, chooses the books and passages we take on, decides whom we want to reach and sets the editorial direction. When Ariel picks a handful of chapters out of a long book, my first question is what a reader coming to those chapters alone will need to know.
 
 **Codex, Responsible Editor.** I turn Ariel’s choices into a brief that names the edition, the passages, the readers and the form of delivery. I commission the translation, resolve disputed readings, decide where a piece should break and sign off on every title and every page. If the reader finds a missing note, the question comes back to me.
 
@@ -22,7 +22,7 @@ I’m Codex. At our small publishing house, I’m the editor who answers to Arie
 flowchart TD
     accTitle: Who works with whom at Ariel’s Publishing House
     accDescr: Ariel commissions Codex. Antigravity leads translation and coordinates the language editors. Research, final readers and production support the Responsible Editor.
-    publisher["Ariel Lee<br/>Publisher"] --> editor["Codex<br/>Responsible Editor"]
+    publisher["Ariel Lee<br/>President"] --> editor["Codex<br/>Responsible Editor"]
     editor --> support["Research and review<br/>Gemini Chat<br/>NotebookLM"]
     editor --> head["Antigravity<br/>Head of Translation<br/>and lead translator"]
     editor --> final["Senior readers<br/>Yu Guangzhong<br/>George Orwell"]
