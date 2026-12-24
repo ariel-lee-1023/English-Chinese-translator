@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 19 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 20 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -15,6 +15,8 @@ Favor clarity on the first reading over brevity. Read each title without the bod
 **Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title).
 
 **Never simplify away the reasoning behind a historical judgment or move it into a different debate.** [Keep the author’s historical question in view](#preserving-a-historical-judgment) when shortening the argument in either language.
+
+**The first-person plural is prohibited in English and Chinese editorial titles and subtitles.** [Name the people the author means](#first-person-plural-in-titles) without assuming the reader belongs to that group.
 
 **False reversals (虛假轉折) are prohibited in editorial titles and subtitles in both languages.** [Test the implied expectation](#false-reversals) even when the wording contains no adversative.
 
@@ -276,14 +278,16 @@ An obvious title leaves the reader where they started. A misleading one gives th
 **A Place of Learning, section 2**
 
 - Before — A School Can Teach Us How to Get What We Want Without Teaching Us What Is Worth Wanting（學校能教人怎樣得到想要的東西卻未必教人什麼值得追求）
-- After — **Anyone Who Argues That We Live Only to Satisfy Our Wants Expects Us to Care Whether That Is True（主張人只求滿足欲望的人卻指望我們在乎這話是真是假）**
+- Earlier revision — Anyone Who Argues That We Live Only to Satisfy Our Wants Expects Us to Care Whether That Is True（主張人只求滿足欲望的人卻指望我們在乎這話是真是假）
+- After — **Anyone Who Claims That People Live Only to Satisfy Their Wants Expects Listeners to Care Whether That Is True（主張人只求滿足欲望的人卻指望聽者在乎這話是真是假）**
 
 The old title invites a complaint about schools neglecting values. Oakeshott catches a theorist in the act of refuting himself. The theorist needs an audience capable of judging the truth of his account of human beings. His account has left that relationship out.
 
 **Learning and Teaching, opening section**
 
 - Before — You Can Buy a Painting but You Cannot Buy the Eye to Appreciate It（花錢買得到一幅畫卻買不到欣賞這幅畫的眼光）
-- After — **We Are Born Heirs to a Civilization We Can Inherit Only by Learning（文明這份遺產人人生來有份卻沒有誰能不學而得）**
+- Earlier revision — We Are Born Heirs to a Civilization We Can Inherit Only by Learning（文明這份遺產人人生來有份卻沒有誰能不學而得）
+- After — **People Are Born Heirs to a Civilization They Can Inherit Only by Learning（文明這份遺產人人生來有份卻沒有誰能不學而得）**
 
 A reader can agree that money cannot buy taste while assuming that children acquire a civilization automatically as they grow up. Keep the two senses of inheritance together. Birth makes the child an heir. Taking possession requires the child to learn.
 
@@ -311,7 +315,8 @@ The old title suggests a limit on what a court can know about a marriage. The sp
 **The Rule of Law, section 4**
 
 - Before — Being Willing to Pay the Penalty Does Not Discharge the Duty to Obey the Rule（甘願受罰也抵不了守規矩的義務）
-- After — **A Command Binds Us Only Because Rules Already Say Who May Command Whom（命令之所以有約束力是因為先有規則定下誰有權命令誰）**
+- Earlier revision — A Command Binds Us Only Because Rules Already Say Who May Command Whom（命令之所以有約束力是因為先有規則定下誰有權命令誰）
+- After — **A Command Is Binding Only Because Rules Already Say Who May Command Whom（命令之所以有約束力是因為先有規則定下誰有權命令誰）**
 
 A warning to respect the rules turns a question of authority into a lesson in good behavior. Ask how an order can bind someone in the first place. The answer explains why even a commander depends on rules.
 
@@ -343,7 +348,8 @@ Removing “some” would turn a criticism of a doctrine into a charge against e
 **Political Education, The Pursuit of Intimations**
 
 - Before — No Appeal to Natural Rights Can Settle Whether a Bowler May Throw the Ball（板球投手能不能甩球搬出天賦人權也說不清）
-- After — **The Principles We Use to Judge Political Traditions Are Abridgments of Those Very Traditions（我們拿來裁判政治傳統的原則正是從傳統裡摘出來的）**
+- Earlier revision — The Principles We Use to Judge Political Traditions Are Abridgments of Those Very Traditions（我們拿來裁判政治傳統的原則正是從傳統裡摘出來的）
+- After — **The Principles Used to Judge Political Traditions Are Abridgments of Those Very Traditions（用來裁判政治傳統的原則正是從傳統裡摘出來的）**
 
 A defender and an opponent of the proposed change to cricket can trace the same history and argue for opposite conclusions. What would a principle supposedly independent of that history add? Oakeshott asks where the principle itself came from. The answer also explains his examples from law and design.
 
@@ -406,7 +412,8 @@ Ariel described all eight drafts as 「不明就裡」. A reader could understan
 **Lecture I · Replace a private reference with the practice that mattered.**
 
 - Before — Our Little Club Taught Us More Than School Did（我們從自己結的小社學到的比在學校還多）
-- After — **Our Real Schooling Came from Critiquing Each Other’s Work Every Month（每月和同學互評作品才是我們在中學的正課）**
+- Earlier revision — Our Real Schooling Came from Critiquing Each Other’s Work Every Month（每月和同學互評作品才是我們在中學的正課）
+- After — **Two Friends Got Their Real Education by Reviewing Each Other’s Work with Classmates Every Month（對這兩個朋友來說每月和同學互評作品才是中學的正課）**
 
 “Our little club” brings back a whole experience for the two friends and tells a stranger almost nothing. The members pledged to submit a poem, an essay, a design or a composition every month for their schoolmates to criticize. The surprise lies in which activity they came to regard as their real schooling. In Chinese, 「正課」 gives the extracurricular activity the very name ordinarily reserved for the school curriculum.
 
@@ -438,7 +445,8 @@ What would it look like for two tendencies to “meet” in a newspaper? Ask a s
 **Lecture V · Test the direction of the irony.**
 
 - Before — Academic Freedom Leaves Students to Educate Themselves（學術自由讓大學生自己去教育自己）
-- After — **Free Choice at University Still Reflects What High School Taught Us to Value（大學生自由選課憑的還是中學教給他們的那套標準）**
+- Earlier revision — Free Choice at University Still Reflects What High School Taught Us to Value（大學生自由選課憑的還是中學教給他們的那套標準）
+- After — **High School Still Shapes Which Courses University Students Freely Choose（大學生自由選課憑的還是中學教給他們的那套標準）**
 
 A champion of independent study could happily endorse the first draft. Let the student exercise the freedom in question by choosing a lecture. Where did the student learn to judge which lecture was worth hearing? The institution the student has just left still supplies the standard. Now the reader can hear the irony without a sarcastic adjective or a pair of quotation marks.
 
@@ -472,13 +480,14 @@ The leisurely reader is memorable. Nietzsche explicitly names a harder demand as
 **Part Nine, §§294–296 · Follow the comparison to the scene that makes it intelligible.**
 
 - Before — Nietzsche Would Rank Philosophers by Their Laughter（尼采願憑笑聲給哲學家排座次）
-- After — **When the Gods Philosophize They Laugh at Everything We Take Seriously（諸神談起哲學來就拿人間一切嚴肅的事開玩笑）**
+- Earlier revision — When the Gods Philosophize They Laugh at Everything We Take Seriously（諸神談起哲學來就拿人間一切嚴肅的事開玩笑）
+- After — **When the Gods Philosophize They Laugh at Everything Mortals Take Seriously（諸神談起哲學來就拿人間一切嚴肅的事開玩笑）**
 
 Ariel found the first title 「不明就裡」. Try using it to seat two philosophers at the table. Does the place of honor go to the one who laughs more often, the one who laughs louder or the one who can laugh at something the other holds sacred? “By their laughter” leaves all three readings open. 「憑笑聲」 even invites us to listen for a difference in sound. Calling the finest laughter “golden,” as Nietzsche does in §294, would give the prize a name and still leave us guessing who wins.
 
 Read on to see **what the gods laugh at**. Nietzsche imagines them doing philosophy and making fun of everything solemn. Even during sacred rites they can barely keep a straight face. In §295 Dionysus proposes making human beings stronger, more evil and more profound. Startled, Nietzsche repeats the whole list as a question. The god adds that he would make us more beautiful too and smiles as though he had just paid us a compliment.
 
-The revision changes the subject from the philosophers Nietzsche ranks to the gods he imagines philosophizing. Keep that distinction. “The greatest philosophers laugh at everything we take seriously” would turn the gods’ conduct into a rule about human philosophers. The English title lets us hear how differently “they” and “we” react to the same things. In Chinese, 「諸神」 and 「人間」 bring the two sides together before 「開玩笑」 lands the joke.
+The revision changes the subject from the philosophers Nietzsche ranks to the gods he imagines philosophizing. Keep that distinction. “The greatest philosophers laugh at everything we take seriously” would turn the gods’ conduct into a rule about human philosophers. “Gods” and “mortals” name the two groups that react so differently to the same things. In Chinese, 「諸神」 and 「人間」 bring the two sides together before 「開玩笑」 lands the joke.
 
 **Test a ranking by trying to use it.** What would put one person ahead of another? If the author answers with a scene, try building the title around what happens there. Preserve who does what and leave the reader enough to see why it matters.
 
@@ -493,6 +502,19 @@ Check the entire editorial title and subtitle, including recurring series wordin
 In *The Will to Power*, Book Four, §§854–885, “For Nietzsche Power Alone Determines Rank” and 「在尼采眼中唯有權力的大小決定人的等級」 both fail. Simply cutting the opening words leaves a reader wondering how the weak ever prevail. Section 863 gives the strong a part in that very outcome. **The Values of the Weak Prevail Because the Strong Use Them to Lead the Masses（弱者的價值觀之所以占上風是因為強者用它來領導群眾）**. Section 864 shows what the powerful do to keep the crowd on their side.
 
 Check whose name it is. In Nietzsche’s *The Case of Wagner*, Wagner is the subject of the criticism and may appear in the editorial title. In a title for Wagner’s own essay, the same name would fail the check.
+
+### First-person plural in titles
+
+**Ban “we,” “us,” “our,” “ours,” “ourselves,” 「我們」「我们」「咱們」「咱们」 and equivalent first-person plural forms in every editorial title and subtitle.** Include contractions such as “we’re” and “let’s” and possessives such as 「我們的」. The rule applies even when the author clearly belongs to the group.
+
+A reader may want to understand a habit without sharing it or identifying with the people who have it. By taking that identification for granted, a title can alienate readers the author never meant to exclude.
+
+Name the people who act or hold the belief, or make the behavior itself the subject. Check what an omitted Chinese subject implies. Keep the scope of the claim intact. Preserve original titles quoted as such, direct quotations and the author’s wording in the body.
+
+- Before — Our Urge to Scroll Can Outlast Our Pleasure（滑手機的樂趣消失後我們仍可能想繼續滑）
+- After — **The Urge to Scroll Can Outlast the Pleasure（滑手機的衝動可以比樂趣維持得更久）**
+
+When the author describes a prevailing belief, name the people who hold it. In Chapter 6 of David Graeber’s *Bullshit Jobs*, “we” in “We have come full circle” guides the reader through the argument. The phrase “a widespread feeling” identifies the belief under scrutiny. Use **People Today** and **現代人** for this historical subject. Preserve “many people” where Graeber uses it in the body.
 
 ### Defensive wording in editorial titles
 
@@ -572,10 +594,6 @@ Read each language aloud as the narrator’s opening line. Could a different spe
 
 **Check whether the subject can do what the predicate attributes to it.** Technology opens up possibilities. Culture shapes how people think and act. People make judgments. When a culture provides the context for a judgment, identify whose judgment it is.
 
-**Use the first-person plural sparingly in editorial titles and subtitles.** Before writing “we,” “us,” “our,” 「我們」 or 「我们」, name the group in full. Ask who holds the belief, who acts, and whether the author is describing a view or endorsing it. Use the pronoun only when the title itself makes the group clear and the speaker’s membership matters to the claim. Never assume that the reader, translator or editor shares the belief. Apply the same test to an implied subject in Chinese.
-
-When the author describes a prevailing belief, name the people who hold it. In Chapter 6 of David Graeber’s *Bullshit Jobs*, “we” in “We have come full circle” guides the reader through the argument. The phrase “a widespread feeling” identifies the belief under scrutiny. Use **People Today** and **現代人** for this historical subject. Preserve “many people” where Graeber uses it in the body.
-
 **An editorial title or subtitle may omit supporting claims but must never contradict them.** Identify the judgment the author ultimately endorses in each section. Test each language independently against the passage most likely to challenge the proposed title. Could a reader accept the title in its ordinary sense and still accept that passage? If the title reverses a claim, erases a decisive distinction or requires an unspoken exception, narrow it or choose a different judgment. A striking line from the author cannot by itself settle the choice.
 
 For historical comparisons, identify both the feature the author says recurs and the respect in which the institutions differ. Keep criticism attached to the practice the author criticizes. In Chapter 5 of David Graeber’s *Bullshit Jobs*, 「封建制度借管理之名復活了」 suggests a wholesale return. Graeber traces a recurrence of hierarchy and patronage in the distribution of wealth and positions. Yet he credits medieval craftspeople with governing their own trades and argues that modern managers have stripped producers of nearly all autonomy in the name of efficiency. The revised title **工人提高生產力反倒養出更多上司** captures where the gains went while preserving that distinction.
@@ -608,6 +626,7 @@ Once the full draft is ready, reopen this guide and review every editorial title
 6. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
 7. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
 8. **Reject false reversals (虛假轉折).** State whose expectation the outcome defeats and why it was warranted. If the tension disappears once the actors, interests or conditions are clear, recover the author's explanation. Apply this [test](#false-reversals) to both languages before saving and on readback.
+9. **Reject the [first-person plural](#first-person-plural-in-titles).** Check each language separately, including the series title, every subtitle and any opening headings that repeat the title. Repeat the check on the saved titles.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
