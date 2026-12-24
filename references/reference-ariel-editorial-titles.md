@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 18 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 19 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -15,6 +15,8 @@ Favor clarity on the first reading over brevity. Read each title without the bod
 **Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title).
 
 **Never simplify away the reasoning behind a historical judgment or move it into a different debate.** [Keep the author’s historical question in view](#preserving-a-historical-judgment) when shortening the argument in either language.
+
+**False reversals (虛假轉折) are prohibited in editorial titles and subtitles in both languages.** [Test the implied expectation](#false-reversals) even when the wording contains no adversative.
 
 Omit punctuation, including quotation marks, book title marks and final punctuation, as well as decorative symbols. Recast clauses as one clear thought instead of linking fragments with commas, colons, dashes, slashes or vertical bars. Preserve original titles, proper spellings, required bilingual parentheses, established series formats and volume numbers. Apply the same rule to new subtitles within a series. Read the final wording in its intended format.
 
@@ -43,6 +45,21 @@ Avoid relying on an unfamiliar name, allusion or technical term to carry an edit
 When a work turns on irony, identify the ordinary expectation, who acts, and what the action actually achieves. Give the reader enough of that relationship to feel the reversal in the title itself. Preserve a condition or an agent whose omission would turn a social relation into a private feeling. Keep a repeated verb when its second use changes the force of the first. Let the outcome carry the irony without editorial labels.
 
 The approved editorial title for Rancière’s first chapter is **學生學到的第一課是離了老師就學不會**. The phrase 第一課 locates the lesson at the very start of schooling. The opening 學到 promises learning. The closing 學不會 reveals that the lesson successfully taught dependence. The words 離了老師 identify whom the student has learned to depend on. Saying only that students doubt their intelligence would lose both the irony and the teacher’s role. Apply this reading of the source to future titles without copying the sentence or imposing irony where none exists.
+
+### False reversals
+
+**虛假轉折** occurs when a title presents two true statements as a surprise by supplying an expectation the argument does not warrant. Watch for 「卻」「反倒」「竟」「偏偏」「居然」「反而」 and *but*, *yet*, *even*, *instead* and *despite*. Juxtaposition and a pointed choice of verb can suggest the same false opposition. These words prompt review. The unsupported relationship is the error.
+
+1. Supply the missing premise in plain language. Whose purpose, prediction or reasonable expectation would the second fact defeat? What in the text or in the ordinary meaning of that purpose gives the reader grounds to expect the opposite?
+2. Check the actors, dates and interests. Two parties can want opposite outcomes for perfectly consistent reasons. Two acts can serve one interest. A restriction can define the very right being granted. A sequence can conceal the author's explanation of how one change produced the next.
+3. Drop the dramatic cue and try to explain both facts together. If a common motive, a condition, a distinction or a causal link carries the argument, give it the title. Merely dropping 「卻」 or translating it as *and* can leave the invented premise intact. Test each language independently.
+
+Ariel flagged these two titles from Liu Zhongjing’s lectures on Yan. The revisions below illustrate the editorial test.
+
+- **A common interest.** 「河朔人給安祿山立廟卻不願子弟替他打長安」 assumes that honoring a leader commits people to his imperial ambitions. The shrines commemorated him after his death. The local families wanted control of their own affairs and opposed campaigns that would take their sons away. The terms they would accept make the political point. **河朔人肯向唐廷稱臣的條件是地方自治（Heshuo Would Pledge Allegiance to the Tang Court on Condition of Local Self-Rule）**
+- **An omitted cause.** 「燕京成了帝都燕人反倒更難自保」 assumes that proximity to the court should strengthen the inhabitants’ ability to organize their own defense. Protection by the court and the capacity for local self-defense are different things. Liu explains how dependence on imperial wages loosened the ties that let local families mobilize their neighbors. **朝廷的公共工程拆散了燕京人賴以自保的鄉里組織（Imperial Public Works Broke the Ties That Enabled Yanjing’s Communities to Defend Themselves）**
+
+Keep a genuine reversal when the reader can see what defeats the original aim. In Kohr’s example below, the growth of society costs people the good life they formed it to secure. Test the purpose and the outcome again after shortening either version.
 
 ### Preserving a historical judgment
 
@@ -152,7 +169,7 @@ In “II. Optimum Size” from Leopold Kohr’s *The Overdeveloped Nations*, 「
 - **21 characters**　「社會本該讓人過好日子卻能大到讓人賠上好日子」 restores the condition. The change from 「過」 to 「賠上」 shows the price people pay. Try dropping the first occurrence of 「好日子」 now that the second verb makes the loss clear.
 - **13 characters**　**An Overgrown Society Costs People the Good Life（社會太大反倒讓人賠上好生活）**. 「太大」 retains the limit. 「賠上」 turns the very purpose of society into the price of sustaining it. 「反倒」 lets readers supply the familiar hope of a better life. English conveys the reversal through “costs” without an extra adverb. The user chose 「好生活」 for Kohr’s “the good life” in the final title.
 
-**Test the cut in each language.** Temporarily remove 「反倒」 or its equivalent. The remaining words should still express a substantive claim. Restore the word if it lets a whole clause go unstated. Keep repetition when the irony would disappear with it. Treat character counts as a record of the revision, never as a target.
+**Test the cut in each language.** Temporarily remove 「反倒」 or its equivalent. The remaining words should still express a substantive claim. Restore the word only if the implied premise passes the [false reversal test](#false-reversals) and the shorter title conveys the same insight. Keep repetition when the irony would disappear with it. Treat character counts as a record of the revision, never as a target.
 
 ### Nine title revisions from George J. Stigler’s *The Intellectual and the Marketplace*
 
@@ -590,6 +607,7 @@ Once the full draft is ready, reopen this guide and review every editorial title
 5. **Check both languages and the whole set.** Repeat the preceding tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
 6. **Inspect the exact wording readers will see.** Check natural phrasing, punctuation and language order against the brief. In a series, read each subtitle without the recurring words to hear what it contributes.
 7. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
+8. **Reject false reversals (虛假轉折).** State whose expectation the outcome defeats and why it was warranted. If the tension disappears once the actors, interests or conditions are clear, recover the author's explanation. Apply this [test](#false-reversals) to both languages before saving and on readback.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
