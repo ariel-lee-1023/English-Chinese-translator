@@ -21,16 +21,9 @@ TRANSLITERATION_EXAMPLES = (
 )
 
 
-PRESIDENT_TITLE = 'The head of our publishing house is the **President** in English, **社長** in Traditional Chinese and **社长** in Simplified Chinese.'
-
-
 def first_unexpected_han(filename, content):
     allow_examples = filename == 'SKILL.md'
-    allow_title = filename == 'SKILL.md'
     for number, line in enumerate(content.splitlines(), 1):
-        if allow_title and line.startswith(PRESIDENT_TITLE):
-            line = line[len(PRESIDENT_TITLE):]
-            allow_title = False
         if allow_examples and line.startswith('**Transliteration and accuracy.** '):
             line = line.replace(TRANSLITERATION_EXAMPLES, '', 1)
             allow_examples = False
