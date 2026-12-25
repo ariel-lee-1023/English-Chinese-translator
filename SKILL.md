@@ -73,7 +73,7 @@ Check the scope of negatives, hedges, conditions and exceptions. What follows if
 
 Read the **corrected translation alone**, paragraph by paragraph, for the genre and locale. Where does a reader stumble, lose track of the speaker, expect a different collocation or mistake an example for a conclusion? Identify the difficulty before editing. Leave effective wording alone. Try the smallest change that fully resolves the problem. Recast the sentence if the local fix still reads poorly in context.
 
-For either Chinese locale, apply [Ariel’s Guide to Chinese Usage](references/reference-ariel-chinese-usage.md) during this pass.
+For either Chinese locale, follow [Chinese Usage](references/reference-ariel-chinese-usage.md) during this pass.
 
 **English to Chinese · Taiwan usage (default)**
 

@@ -1,4 +1,4 @@
-# Ariel’s Guide to Chinese Usage
+# Chinese Usage
 
 **Source**: Ariel Lee’s editorial guidance on written Chinese, conversational transcripts and everyday Taiwan usage.
 

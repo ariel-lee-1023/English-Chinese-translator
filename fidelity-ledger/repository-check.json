@@ -6,7 +6,7 @@
   "estimated_reference_tokens": {
     "references/reference-ariel-chinese-usage.md": {
       "minimum": 350,
-      "actual": 687,
+      "actual": 683,
       "prose": 616
     },
     "references/reference-ariel-editorial-titles.md": {
@@ -62,8 +62,8 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "aac929ebbf5d67859f6b867f6101f387ca4396cb5619defc5ed407165e9e7b73",
-    "references/reference-ariel-chinese-usage.md": "5bcef802feb426cb0f8c265fb9c187f52f2b2e2f1187d316d130ae952b0db508",
+    "SKILL.md": "47af2fdb310eb4309309ba7ca5960e96bb154381af7d42ef1249e671daa58b0b",
+    "references/reference-ariel-chinese-usage.md": "64efc2828e1f244e10867b7136b4453018d36fa68d0932bc3e4b0953acebc6df",
     "references/reference-ariel-editorial-titles.md": "fd7855b01066866e2b1005ef155da8e91b5370b2e6c6994013a18055aa880dff",
     "references/reference-ariel-first-person-adaptation.md": "6d667799af52bbfefb4dc7a7a820c721a8c15d7ce7f8338e96ba4b6b175c026c",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
