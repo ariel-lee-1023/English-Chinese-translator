@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 20 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 21 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -62,6 +62,8 @@ Ariel flagged these two titles from Liu Zhongjing’s lectures on Yan. The revis
 - **An omitted cause.** 「燕京成了帝都燕人反倒更難自保」 assumes that proximity to the court should strengthen the inhabitants’ ability to organize their own defense. Protection by the court and the capacity for local self-defense are different things. Liu explains how dependence on imperial wages loosened the ties that let local families mobilize their neighbors. **朝廷的公共工程拆散了燕京人賴以自保的鄉里組織（Imperial Public Works Broke the Ties That Enabled Yanjing’s Communities to Defend Themselves）**
 
 Keep a genuine reversal when the reader can see what defeats the original aim. In Kohr’s example below, the growth of society costs people the good life they formed it to secure. Test the purpose and the outcome again after shortening either version.
+
+When a title makes fun of a boast, [suppose the boast is true](#what-if-the-prediction-was-right). If the joke still works, ask what the speaker wants the listener to concede beyond the truth of the claim.
 
 ### Preserving a historical judgment
 
@@ -154,6 +156,21 @@ Ariel accepted all six Havel titles after one round of revision. Each draft had 
 **Read neighboring titles together, then cover each in turn.** Sections VI and VII explain opposite sides of the same dependence. One shows how ordinary people sustain the regime. The next shows why even one person can threaten it. Each title should make sense alone, and reading both should reveal a further connection. Use this test before the first delivery.
 
 ## Worked Example
+
+### What if the prediction was right?
+
+This untitled monologue is the work of an AI character modeled on Liu Zhongjing.
+
+- Before — 知識分子事後連自己當初不知道的事也能說成早有預見（In Hindsight an Intellectual Can Claim He Foresaw Even What He Said He Didn’t Know）
+- After — **知識分子要憑先見之明壓難友一頭（An Intellectual Pulls Rank on His Fellow Sufferers by Saying He Saw It Coming）**
+
+**廢話.** The draft takes a whole sentence to define passing off hindsight as foresight. It leaves out what the intellectual hopes to gain by saying 「我早就說過了」.
+
+**虛假轉折.** 「連……也……」 and *even* make the speaker’s earlier ignorance sound like an obstacle to claiming credit. The very thing he left unanswered gives him room to enlarge his prediction after the fact. Cutting the words that signal surprise still leaves a title about the trick.
+
+**偏題.** The draft fits the Shanghai mill owner’s story. The intellectual predicts a Communist takeover, declines to say when the owner should leave, then blames him for staying. Try the title again in the prison queue at the end. The man beside him readily grants that the intellectual foresaw their imprisonment and asks, 「但是你當時是相信的，你怎麼也在這裏呢？」
+
+**What survives the concession?** The speaker stresses 「早」 in 「我早就說過了」. He thinks history owes him the same footnote a scholar owes the first person to make a discovery. Whether he embellished his forecast or got it exactly right, he wants credit for knowing first. 「難友」 puts the two men in the same predicament. 「壓……一頭」 and *pulls rank* show how the intellectual uses that claim to place himself above his companion.
 
 ### Preserving allusion and irony in a shorter title
 
