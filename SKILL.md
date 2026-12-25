@@ -73,6 +73,8 @@ Check the scope of negatives, hedges, conditions and exceptions. What follows if
 
 Read the **corrected translation alone**, paragraph by paragraph, for the genre and locale. Where does a reader stumble, lose track of the speaker, expect a different collocation or mistake an example for a conclusion? Identify the difficulty before editing. Leave effective wording alone. Try the smallest change that fully resolves the problem. Recast the sentence if the local fix still reads poorly in context.
 
+**Connectives in Chinese translations.** Default to formal written connectives in both Chinese locales, even when an article or post has a conversational tone. For paired alternatives, use `要麼……要麼……` (Simplified `要么……要么……`) in place of `要嘛……要嘛……`. Use colloquial connectives only when translating a highly conversational transcript and the wording helps preserve the speaker's voice. Check both halves of each pair in the final read.
+
 **English to Chinese · Taiwan usage (default)**
 
 Read the whole draft with [Zhu Yikang’s Chinese prose guide](references/reference-zhu-yikang-voice.md). Choose techniques suited to the genre. Read each revision with its neighbors to check the action, voice and emphasis.

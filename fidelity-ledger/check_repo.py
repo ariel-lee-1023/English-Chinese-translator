@@ -22,11 +22,13 @@ TRANSLITERATION_EXAMPLES = (
 
 
 PRESIDENT_TITLE = 'The head of our publishing house is the **President** in English, **社長** in Traditional Chinese and **社长** in Simplified Chinese.'
+CONNECTIVE_EXAMPLE = '`要麼……要麼……` (Simplified `要么……要么……`) in place of `要嘛……要嘛……`'
 
 
 def first_unexpected_han(filename, content):
     allow_examples = filename == 'SKILL.md'
     allow_title = filename == 'SKILL.md'
+    allow_connective = filename == 'SKILL.md'
     for number, line in enumerate(content.splitlines(), 1):
         if allow_title and line.startswith(PRESIDENT_TITLE):
             line = line[len(PRESIDENT_TITLE):]
@@ -34,6 +36,9 @@ def first_unexpected_han(filename, content):
         if allow_examples and line.startswith('**Transliteration and accuracy.** '):
             line = line.replace(TRANSLITERATION_EXAMPLES, '', 1)
             allow_examples = False
+        if allow_connective and line.startswith('**Connectives in Chinese translations.** '):
+            line = line.replace(CONNECTIVE_EXAMPLE, '', 1)
+            allow_connective = False
         if HAN_CHARACTERS.search(line):
             return number
     return None
