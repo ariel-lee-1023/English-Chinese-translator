@@ -1,18 +1,100 @@
 # Chinese Usage
 
-**Source**: Ariel Lee’s editorial guidance on written Chinese, conversational transcripts and everyday Taiwan usage.
+**Source**: Ariel Lee’s editorial guidance on Chinese wording, register and terminology. The specialist examples include editorial decisions from a bilingual review of five works by Francis Fukuyama.
 
 ## Mental Model (read first)
 
 What does the expression do here? In `要嘛留下，要嘛走`, the repeated expression introduces two alternatives. In `不需要嘛。`, the word `需要` is already complete. The final `嘛` tells the listener how the speaker regards the statement. A search for `要嘛` finds both. Only the first calls for a connective edit.
 
+The same test works at the scale of an argument. If two Chinese renderings would lead a reader to different conclusions, find the distinction the author needs and test both readings against it.
+
 ## Frameworks & Structure
+
+### How to judge a term in context
+
+A fluent sentence can give the reader the wrong idea of what happened. In *his lectures on Hegel*, who stood at the lectern? The answer decides whether 黑格爾講稿 will do. In Fukuyama’s discussion of Kojève, write 科耶夫講授黑格爾哲學的講稿. The reader can now tell whose footnote changed the argument.
+
+1. **Say what the passage means before choosing a term.** Name who acts, what changes, who judges it and on what grounds. For an abstract noun, try a sentence with a verb. If the two possible readings give different answers, look for the sentence that settles the question.
+2. **Follow the author’s own distinctions.** Find the definition, the term it is paired with, an example and a later use. In an excerpt, look back to the chapter where the author introduces the idea. A change of speaker, historical period or discipline may explain a change of sense.
+3. **Check what a Chinese reader will recognize.** For a borrowed concept, trace it to the earlier work and, when useful, the original language. Check specialist writing and editions in the requested locale. Converting the script alone can leave an unfamiliar term in place. If usage varies, look for the same concept in a passage that makes the same distinction. A well-known book title establishes how to cite that edition. It may leave the wording of a new translation open.
+4. **Try to make the Chinese fail.** Give two examples that the author needs to tell apart. Can a reader using only the Chinese still sort them correctly? Then try a sentence where the same English word has an ordinary meaning. A rule that spoils that sentence needs a narrower scope.
+5. **Read the Chinese on its own.** A string of nouns can hide the object of a desire, the bearer of a right or the scope of a qualification. Restore the missing relationship in natural Chinese. Where readers will need a technical term again, let the sentence explain it. Keep the original in parentheses when it helps readers identify the term and the format allows it.
+
+### Six subject checks
+
+Use the question that fits the passage. A novel can quote a statute, and a historian can be explaining a statistical estimate. Examples marked **Review** come from the Fukuyama revision. Those marked **Test** are constructed cases. The Chinese examples use Taiwan usage unless otherwise indicated.
+
+#### Philosophy & Religion
+
+**Which tradition gives these words their force?** Identify the author being interpreted, the interpreter and the speaker in any quotation. Check which distinctions the argument inherits and which it revises. In theology, ask whether an everyday word names a doctrine, a practice or a personal feeling. Respect the vocabulary of the religious community and the edition being quoted.
+
+- **Review** · In *The End of History and the Last Man*, chapters 28–30, 最後一人 invites the question of who survived. In [Zarathustra’s prologue, §5](https://www.nietzschesource.org/eKGWB/Za-I-Vorrede-5), a whole crowd asks to become *last men*. They want the comfortable life he describes. Use 末人 for this human type, including the singular and plural in the crowd’s cries. Keep 最後一個離場的人 for *the last man to leave*. Preserve an existing Chinese edition’s printed title in its citation.
+- **Review** · In [Hegel’s account of civil society](https://mephilosophy.ccu.edu.tw/entry.php?entry_name=%E9%BB%91%E6%A0%BC%E7%88%BE%E6%B3%95%E5%93%B2%E5%AD%B8), translate *civil society* as 市民社會, *system of needs* as 需要的體系 and *universal class* as 普遍等級. The last belongs to the discussion of estates (*Stände*). In the discussion of Tocqueville on voluntary associations, 公民社會 fits. Check the subject of each passage even when both thinkers appear on the same page.
+- **Test** · In [Chinese Lutheran usage](https://www.clbc.org.tw/page/about/index.aspx?kind=57), *justification by faith* names a doctrine, 因信稱義. 用信仰為自己辯解 turns a doctrine into an excuse. In *the minister offered no justification for the delay*, the same noun concerns the absence of a reason. 部長沒有說明延誤的理由。
+
+#### History & Civilizations
+
+**What existed at the time, and what came later?** Date the institution, the evidence and the historian’s description separately. Check the period sense of names, frontiers, offices and social ranks. Preserve a retrospective label as the historian’s judgment. Do not put it into the mouths of earlier actors.
+
+- **Review** · In chapter 10 of *The End of History and the Last Man*, oil revenue buys the *trappings of modernity*. The draft 現代化的外在表徵 suggests that the process has taken place. 買到象徵現代性的種種物品 leaves open whether society has undergone the transformation that produced such wealth elsewhere. Keep 現代性 for the quality, 現代化 for the process and 現代社會 for the social order when the argument distinguishes them.
+- **Test** · *The earliest surviving record of the custom dates from 1420* gives 關於這項習俗，現存最早的記載可追溯至一四二〇年. 這項習俗始於一四二〇年 would turn the date of a document into the origin of a practice.
+
+#### Politics & Law
+
+**Who holds the power, owes the duty or confers recognition?** Identify the polity, jurisdiction, institution and parties. Distinguish a government’s capacity to act, its authority to act and the grounds on which people accept its rule. In a legal sentence, test what happens if the person entitled to act does nothing.
+
+- **Review** · Translating both *state building* and *nation building* as 國家建構 erases a distinction Fukuyama draws in *Political Order and Political Decay*. Recruiting civil servants builds state institutions (國家建構). Rallying South Africans of different backgrounds behind the same team helps form a shared national identity (國族建構). Test the pair against both cases.
+- **Test** · *The tenant may terminate the lease by written notice* gives 承租人有權以書面通知終止租約. 承租人必須以書面通知終止租約 turns an option into a duty. Keep the actor, the option and the means of exercising it. Check the actual instrument before translating any further conditions or effects.
+
+#### Economy & Society
+
+**What is being compared or measured, and across which people?** Identify the unit, population, period and basis of comparison. Check whether an adjective names the kind of thing measured or describes the result. For social theory, look for the boundary of the group and the relationships that extend beyond it.
+
+- **Review** · In *Political Order and Political Decay*, chapter 7, the phrase is *low levels of generalized social trust*. In this setting, 普遍偏低的社會信任度 moves *generalized* onto *low*. It suggests that low trust is widespread. 一般社會信任水準偏低 identifies the kind of trust. People may still trust relatives deeply.
+- **Test** · *Output grew more slowly* gives 產出成長趨緩. 產出下降 changes the direction of the movement. Try successive output levels of 100, 110 and 115. The level rises in both periods even as growth slows.
+
+#### Literature & the Arts
+
+**Whose voice or perception gives the line its meaning?** Track the speaker, narrator, point of view and any quoted voice. Follow an image or repeated word to its return. In criticism, identify whether the writer is discussing the artwork, what it depicts, the technique or the audience’s response.
+
+- **Test** · *The narrator is unreliable* gives 這個敘事者並不可靠. 作者不可信 transfers a judgment about a narrative device to the writer’s honesty. In a first-person novel, try naming the person who says “I” before deciding whose belief to report.
+- **Test** · In *the portrait flatters its sitter*, 這幅肖像把畫中人畫得比本人好看 preserves the comparison. 畫家刻意討好委託人 adds an intention and assumes the sitter commissioned the work. Check what the critic actually knows.
+
+#### Science, Technology & Medicine
+
+**What did the procedure establish, and within what limits?** Name the sample, instrument, operation, comparison and outcome. Keep observations, estimates and causal explanations distinct. Preserve units, denominators, thresholds, uncertainty and the scope of a negative result.
+
+- **Test** · *No signal was detected above the threshold* gives 未偵測到超過閾值的訊號. 沒有訊號 rules out even a weak signal. Ask what could still be present if the report were true.
+- **Test** · *The feature is disabled by default* gives 這項功能預設為停用. 系統不支援這項功能 rules out the possibility that the user can simply turn it on. Check whether the sentence describes a setting or a capability.
+- **Test** · *The observed risk fell from 2% to 1%* gives 觀察到的風險從 2% 降至 1%. The absolute change is 下降 1 個百分點. The relative decrease is 降低 50%. Writing 下降 50 個百分點 changes the scale. Preserve whichever measure the source reports. These figures are illustrative.
+
+### Written and conversational connectives
 
 Use formal written connectives by default in both Taiwan and mainland Chinese. A conversational tone in an essay, blog post or social media post still allows standard written forms. When a draft uses `要嘛……要嘛……` for paired alternatives, use `要麼……要麼……` in Traditional Chinese and `要么……要么……` in Simplified Chinese.
 
 Reserve colloquial connectives for translations of highly conversational transcripts when the wording helps preserve the speaker’s voice. Listen for the speaker’s rhythm across adjacent turns. Even in a transcript, use the written form when it conveys the same voice.
 
 ## Worked Example
+
+### What does the person want others to recognize?
+
+In *The End of History and the Last Man*, chapters 15 and 29, Fukuyama describes *thymos* and the emotions associated with it. In chapter 17 he distinguishes [two desires for recognition](https://www.the-american-interest.com/2018/08/23/identity-and-the-end-of-history/). For the last two rows, ask which words the person hopes to hear, 「我承認你高我一等」 or 「我承認你與我平等」.
+
+| Term | Wording used in this reading | What the reader should understand |
+| --- | --- | --- |
+| *thymos* | 意氣 | In Fukuyama’s account, the part of the soul that assigns value to things and to oneself. A slight can provoke indignation, and falling short of one’s own standard can bring shame. |
+| *megalothymia* | 優越激情 | 渴望別人承認自己高人一等 |
+| *isothymia* | 平等激情 | 渴望別人承認自己與他人平等 |
+
+The draft 追求優越承認的欲望 leaves the reader wondering what makes one act of recognition superior to another. This is a serious ambiguity because chapter 28 also asks a separate question about the **quality of recognition**. A physicist may value recognition from a distinguished peer more highly than praise in a magazine. That comparison concerns **who recognizes the achievement**. *Megalothymia* concerns **the standing one wants others to acknowledge**. Keep both questions available to the reader.
+
+The short terms above are choices for this reading. When revising an existing translation, test its terms against the author’s definitions before changing them. For a new translation, judge candidate terms afresh. Explain the sense where the distinction first matters. A reader opening a separately published chapter may never see the original definition.
+
+### When the same word calls for different Chinese
+
+Compare *civic virtue* (公民德性) with *diversity as a virtue* (多元本身就是一種優點). In the first, citizens cultivate and exercise a quality. In the second, someone is judging a feature of society favorably. Change the Chinese when the object of judgment changes. Keep 德性 when the same ethical concept returns as *social virtue* or *public virtue*.
+
+### Choices and sentence-final particles
 
 *Either we leave now or we wait until morning.*
 
@@ -30,10 +112,22 @@ In everyday Taiwan writing, changing a sentence-final particle can change what t
 
 ## Decision Rules & Judgment
 
+**Correct first what would change a reader’s conclusion.** Give priority to a lost distinction, a reversed relationship, a change of speaker, an invented obligation or a stronger claim than the evidence supports. For a defensible regional or stylistic variant, keep the existing wording unless the brief or a recurring distinction calls for a change.
+
+**Preserve genuine uncertainty.** If the passage leaves two readings open, try wording that allows both. If a concept has no established Chinese name, give a short description and retain the original where helpful. Identify a new coinage as a proposed rendering in the working record.
+
+**Check the whole work in both directions.** Search each source term, its inflections and related forms, then search the Chinese variants for unrelated senses. Read across emphasis and line breaks. A search for 最後一人 misses `**最後**一人`. A search for 末人 also finds 二十世紀末人為造成的變化, where the boundary falls between 末 and 人. Inspect each match in its sentence.
+
+**Verify the finished copy.** For a recurring choice, record the sense, the passage that decides it and an exception. Recheck titles, headings, captions, quotations, notes and indexes within scope. Protect printed titles and verbatim quotations. Read the revised Chinese without the source, then compare each change with the original. Keep the working record separate from the reader’s text.
+
+### When a particle changes the question
+
 Read the previous line and the reply. A speaker who goes on to explain why something is unnecessary may already have given the answer. Someone waiting for confirmation may be asking a question. A question mark alone cannot decide between `嗎` and `嘛`. Check the recording when available, especially if the transcript’s punctuation conflicts with the exchange.
 
 When revising a batch, check where each word ends. Leave `必要` and `需要` followed by a particle out of the connective edit. Preserve verbatim source quotations. A passage translated into Chinese follows the register of the translation.
 
 ## Key Takeaways
+
+A useful terminology decision tells the next editor when to apply it and when to stop. Check that the Chinese still lets a reader make the distinction on which the passage turns.
 
 Read both halves of each choice in the final copy. Check that the alternatives still cover the same possibilities and that any sentence-final particle still conveys the speaker’s attitude.
