@@ -23,12 +23,14 @@ TRANSLITERATION_EXAMPLES = (
 
 PRESIDENT_TITLE = 'The head of our publishing house is the **President** in English, **社長** in Traditional Chinese and **社长** in Simplified Chinese.'
 CONNECTIVE_EXAMPLE = '`要麼……要麼……` (Simplified `要么……要么……`) in place of `要嘛……要嘛……`'
+PARTICLE_EXAMPLES = 'Compare `有必要嗎？` with `有必要嘛？` and `不需要嗎？` with `不需要嘛。`'
 
 
 def first_unexpected_han(filename, content):
     allow_examples = filename == 'SKILL.md'
     allow_title = filename == 'SKILL.md'
     allow_connective = filename == 'SKILL.md'
+    allow_particles = filename == 'SKILL.md'
     for number, line in enumerate(content.splitlines(), 1):
         if allow_title and line.startswith(PRESIDENT_TITLE):
             line = line[len(PRESIDENT_TITLE):]
@@ -39,6 +41,9 @@ def first_unexpected_han(filename, content):
         if allow_connective and line.startswith('**Connectives in Chinese translations.** '):
             line = line.replace(CONNECTIVE_EXAMPLE, '', 1)
             allow_connective = False
+        if allow_particles and line.startswith('- Preserve sentence-final particles in everyday Taiwan writing. '):
+            line = line.replace(PARTICLE_EXAMPLES, '', 1)
+            allow_particles = False
         if HAN_CHARACTERS.search(line):
             return number
     return None
