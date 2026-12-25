@@ -190,7 +190,7 @@ flowchart LR
     core -->|Loads as needed| refs
     refs --> titles["Editorial titles<br/>Ariel Lee"]
     refs --> adaptation["First-person adaptation<br/>Ariel Lee"]
-    refs --> particles["Chinese connectives and particles<br/>Ariel Lee"]
+    refs --> usage["Chinese usage<br/>Ariel Lee"]
     refs --> other["8 guides to translation<br/>and revision"]
     root --> guidance["AGENTS.md<br/>Project instructions"]
     root --> ledger["fidelity-ledger/<br/>Coverage and validation"]
@@ -201,7 +201,7 @@ flowchart LR
     classDef editorial fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
     class root,core,refs,alias,other runtime
     class guidance,ledger,license maintenance
-    class titles,adaptation,particles editorial
+    class titles,adaptation,usage editorial
 ```
 
 | Path | Purpose |
@@ -210,7 +210,7 @@ flowchart LR
 | [references/](references/) | Eleven guides loaded by stage, locale and editing problem |
 | [Editorial title guide](references/reference-ariel-editorial-titles.md) | Choose the central claim, draft titles and subtitles, and check each language independently |
 | [First-person adaptation guide](references/reference-ariel-first-person-adaptation.md) | Recast the argument in the narrator’s voice while preserving the author’s judgments |
-| [Chinese connectives and particles](references/reference-ariel-chinese-connectives-and-particles.md) | Choose the register of connectives and interpret sentence endings in Taiwan usage |
+| [Chinese usage guide](references/reference-ariel-chinese-usage.md) | Check wording, register and tone in the selected Chinese locale |
 | [AGENTS.md](AGENTS.md) | Project entry point and rules for distinguishing the user’s request from source material |
 | [fidelity-ledger/](fidelity-ledger/) | Source fingerprints, coverage records, samples, editorial trials and validation results |
 | [CHANGELOG.md](CHANGELOG.md) | Revision history |
@@ -227,7 +227,7 @@ Our staff draw on these works when they edit. The links lead to the passages, ex
 |---|---|
 | Ariel Lee, editorial decisions and revisions collected from the project instructions | Write or review titles and subtitles in either language. Check the claim against the whole work and verify each version independently. [Guide](references/reference-ariel-editorial-titles.md) |
 | Ariel Lee, revisions of bilingual adaptations of John Gray’s *Feline Philosophy: Cats and the Meaning of Life* (2020) | Write and review first-person prose. Trace each judgment into the finished body and check what the narrator can know. [Guide](references/reference-ariel-first-person-adaptation.md) |
-| Ariel Lee, editorial guidance on Chinese connectives and particles | Edit written prose and conversational transcripts in stage 3. [Guide](references/reference-ariel-chinese-connectives-and-particles.md) |
+| Ariel Lee, editorial guidance on Chinese usage | Edit written prose and conversational transcripts in stage 3. [Guide](references/reference-ariel-chinese-usage.md) |
 | Valerie Pellatt and Eric T. Liu, *Thinking Chinese Translation: A Course in Translation Method, Chinese to English*, Routledge, first edition, 2010 | Identify agents from syntax, punctuation and context. Preserve specialist usage, perspective, obligations and conditions. [Guide](references/reference-pellatt-schema.md) |
 | Brian James Baer and Christopher D. Mellinger, eds., *Translating Texts: An Introductory Coursebook on Translation and Text Formation*, Routledge, first edition, 2020 | Use audience, purpose and comparable texts to settle collocation, links between sentences and paragraph function. Sanjun Sun wrote the Chinese chapter. Jeffrey Killman and Leonardo Giannossa contributed the English material. [Guide](references/reference-baer-text-formation.md) |
 | Zhang Meifang and Feng Dezheng (William), eds., *Multimodal Approaches to Chinese-English Translation and Interpreting*, Routledge, 2021 | Determine what the image, sound, captions and layout each convey. Individual studies retain their chapter authors’ attribution. [Guide](references/reference-zhang-multimodal.md) |

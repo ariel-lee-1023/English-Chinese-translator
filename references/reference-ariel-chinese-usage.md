@@ -1,4 +1,4 @@
-# Ariel’s Guide to Chinese Connectives and Sentence-Final Particles
+# Ariel’s Guide to Chinese Usage
 
 **Source**: Ariel Lee’s editorial guidance on written Chinese, conversational transcripts and everyday Taiwan usage.
 

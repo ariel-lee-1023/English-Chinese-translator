@@ -73,7 +73,7 @@ Check the scope of negatives, hedges, conditions and exceptions. What follows if
 
 Read the **corrected translation alone**, paragraph by paragraph, for the genre and locale. Where does a reader stumble, lose track of the speaker, expect a different collocation or mistake an example for a conclusion? Identify the difficulty before editing. Leave effective wording alone. Try the smallest change that fully resolves the problem. Recast the sentence if the local fix still reads poorly in context.
 
-For either Chinese locale, apply [Ariel’s guide to Chinese connectives and sentence-final particles](references/reference-ariel-chinese-connectives-and-particles.md) during this pass.
+For either Chinese locale, apply [Ariel’s Guide to Chinese Usage](references/reference-ariel-chinese-usage.md) during this pass.
 
 **English to Chinese · Taiwan usage (default)**
 
@@ -144,7 +144,7 @@ Use the **default** guide for the current stage and direction. Consult a **condi
 | 2 · Bilingual revision | Chinese → English | Conditional. A speaker, defined party, obligation, condition or technical term is in doubt. | [Pellatt & Liu](references/reference-pellatt-schema.md) — trace each disputed choice to its source wording and check its scope. |
 | 2 · Bilingual revision | Both | Conditional. Adapting a genre convention may have changed what the reader is being asked to do. | [Baer & Mellinger](references/reference-baer-text-formation.md) — check the original communicative purpose, for example whether a letter gives thanks or requests action. |
 | 2 · Bilingual revision | Both | Conditional. A word, form of address or line of dialogue was shortened or supplied on the strength of another cue. | [Zhang & Feng](references/reference-zhang-multimodal.md) — verify that the actual image, sound or layout supports that reading for the intended audience. |
-| 3 · Target-only revision | English → Chinese | Default. Both Chinese locales. | [Ariel Lee](references/reference-ariel-chinese-connectives-and-particles.md) — check connective register and distinguish sentence-final particles in Taiwan usage. |
+| 3 · Target-only revision | English → Chinese | Default. Both Chinese locales. | [Ariel Lee](references/reference-ariel-chinese-usage.md) — check Chinese usage against the selected locale, genre and speaker’s voice. |
 | 3 · Target-only revision | English → Chinese | Default. Taiwan usage, including when only its script changes. | [Zhu Yikang](references/reference-zhu-yikang-voice.md) — shape sentence groups, quotation and emphasis. Check names, terms and everyday wording against Taiwan usage. |
 | 3 · Target-only revision | English → Chinese | Explicit mainland Chinese request. Read the corrected Chinese on its own for mainland readers. | [He Zhaowu](references/reference-he-zhaowu-voice.md) — revise argument, voice and qualifications. Check names, terms and everyday wording against mainland usage. |
 | 3 · Target-only revision | Chinese → English | Default. Read the corrected English on its own for clarity and flow. | [Williams & Bizup](references/reference-williams-bizup-style.md) — revise subjects, verbs, sentence links and emphasis. Check spelling, names, terms and everyday wording for the target locale. |

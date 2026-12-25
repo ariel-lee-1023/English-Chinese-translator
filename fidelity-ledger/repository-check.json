@@ -4,9 +4,9 @@
   "relative_links_checked": 128,
   "canonical_references": 11,
   "estimated_reference_tokens": {
-    "references/reference-ariel-chinese-connectives-and-particles.md": {
+    "references/reference-ariel-chinese-usage.md": {
       "minimum": 350,
-      "actual": 696,
+      "actual": 687,
       "prose": 616
     },
     "references/reference-ariel-editorial-titles.md": {
@@ -62,8 +62,8 @@
     }
   },
   "runtime_sha256": {
-    "SKILL.md": "f0a68e90e3d0fb3996b7047c7a4218b0455036efa5642001d2b56f2ba34c18d9",
-    "references/reference-ariel-chinese-connectives-and-particles.md": "2a350ce3d1713656c5a0d78dfcd3fc573842b23e5df9224b2cfcc4056370ffbd",
+    "SKILL.md": "aac929ebbf5d67859f6b867f6101f387ca4396cb5619defc5ed407165e9e7b73",
+    "references/reference-ariel-chinese-usage.md": "5bcef802feb426cb0f8c265fb9c187f52f2b2e2f1187d316d130ae952b0db508",
     "references/reference-ariel-editorial-titles.md": "fd7855b01066866e2b1005ef155da8e91b5370b2e6c6994013a18055aa880dff",
     "references/reference-ariel-first-person-adaptation.md": "6d667799af52bbfefb4dc7a7a820c721a8c15d7ce7f8338e96ba4b6b175c026c",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",

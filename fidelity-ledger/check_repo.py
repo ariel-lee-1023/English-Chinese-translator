@@ -97,7 +97,7 @@ def check(root):
     ))
     # Check the route table's assignments, not whether a model followed the brief.
     editorial_guides = [
-        ('3', 'English → Chinese', 'reference-ariel-chinese-connectives-and-particles.md', r'^Default\b.*\bboth Chinese locales\b', ''),
+        ('3', 'English → Chinese', 'reference-ariel-chinese-usage.md', r'^Default\b.*\bboth Chinese locales\b', ''),
         ('3', 'English → Chinese', 'reference-zhu-yikang-voice.md', r'^Default\b', r'\bTaiwan(?:ese)?\b'),
         ('3', 'English → Chinese', 'reference-he-zhaowu-voice.md',
          r'^(?:explicit(?:ly)?\b|conditional\b.*\bexplicit(?:ly)?\b)', r'\bmainland\b'),
