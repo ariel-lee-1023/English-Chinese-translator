@@ -95,10 +95,10 @@ Read the proposed titles together without the book title. If one could fit sever
 
 ### Finding the most productive insight
 
-**Reject truisms in editorial titles and subtitles, even when every word is accurate.** Choose the author’s most productive insight. A reader should come away able to explain something that puzzled them, distinguish cases that looked alike or recognize the same pattern in a different setting.
+**Choose the author’s most distinctive insight into the central problem.** Reject a title or subtitle that a thoughtful reader could readily have written without reading the work, even when every word is accurate. A reader should come away able to explain something that puzzled them, distinguish cases that looked alike or recognize the same pattern in a different setting.
 
-1. **Ask what the reader already knows.** Write down the answer a thoughtful reader could give from the topic alone. Reject a candidate that merely repeats the label, predicts a familiar reaction or states an obvious practical necessity. Adding 「竟」, 「反倒」 or “even” cannot supply the missing insight.
-2. **Find what reading the work changes.** Compare the author’s first formulation with the final one. Look for a newly introduced condition, a reversal of means and ends, or a change in what people actually do. State who does what, under which constraint, and what follows. Use only the elements that carry the discovery.
+1. **Give the reader the facts.** Assume a well-informed reader knows the subject, the events and the outcome. Write down the strongest conclusion that reader could readily draw. Compare it with the proposed title in plain words. If they say the same thing, choose a different claim. Adding 「竟」, 「反倒」 or “even” cannot supply the missing insight.
+2. **Find where the author goes further.** What would another informed observer of the same facts miss or judge differently? Compare the opening premise with the final judgment. Look for a distinction the author draws, a cause others overlook, a reversal of means and ends or a familiar standard applied to an unexpected case. If the conclusion is familiar, the discovery may lie in how the author reaches it. Put that reasoning into the title.
 3. **Test what the title explains.** Point to the passage that warrants the judgment and another part of the argument it helps the reader understand. An example earns the title when it reveals a relationship that recurs across the work. Preserve its limits. A surprising anecdote alone cannot establish a general rule.
 4. **Read each language on its own.** Ask what the reader can now see that the obvious answer left unexplained. If the answer appears only in the commentary, rewrite the title. Prefer the judgment with the greatest explanatory reach that the text supports. Never manufacture a paradox to sound original.
 
@@ -644,6 +644,7 @@ Once the full draft is ready, reopen this guide and review every editorial title
 7. **Check every author against the complete title.** Compare each name on the byline and its variants with both language versions of every editorial title, subtitle and corresponding opening heading. Rewrite any match and repeat the check on the saved wording.
 8. **Reject false reversals (虛假轉折).** State whose expectation the outcome defeats and why it was warranted. If the tension disappears once the actors, interests or conditions are clear, recover the author's explanation. Apply this [test](#false-reversals) to both languages before saving and on readback.
 9. **Reject the [first-person plural](#first-person-plural-in-titles).** Check each language separately, including the series title, every subtitle and any opening headings that repeat the title. Repeat the check on the saved titles.
+10. **Could you have written this title without reading the work?** Restate each title in ordinary language, setting aside the author’s favorite expressions. Which words still convey [the author’s distinctive insight](#finding-the-most-productive-insight)? If only the tone identifies the author, return to the argument and choose again.
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
