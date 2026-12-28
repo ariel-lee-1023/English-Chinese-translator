@@ -6,13 +6,13 @@
   "estimated_reference_tokens": {
     "references/reference-ariel-chinese-usage.md": {
       "minimum": 350,
-      "actual": 3978,
-      "prose": 3769
+      "actual": 4940,
+      "prose": 4710
     },
     "references/reference-ariel-editorial-titles.md": {
       "minimum": 7800,
-      "actual": 23694,
-      "prose": 23081
+      "actual": 24325,
+      "prose": 23700
     },
     "references/reference-ariel-first-person-adaptation.md": {
       "minimum": 1800,
@@ -63,8 +63,8 @@
   },
   "runtime_sha256": {
     "SKILL.md": "95c568621a20672711a8becada51b49fa9c26770086124ec71ed2d16d42ba724",
-    "references/reference-ariel-chinese-usage.md": "1f18d7cab1ef34bf7c38a7a347e489b4385daba2a35328c90233061b8b2aa3e5",
-    "references/reference-ariel-editorial-titles.md": "fd7855b01066866e2b1005ef155da8e91b5370b2e6c6994013a18055aa880dff",
+    "references/reference-ariel-chinese-usage.md": "be5f439982a7e239bb4d967212f582b009a518d7b996d2411f15becfa6c47c89",
+    "references/reference-ariel-editorial-titles.md": "aaab62d6ce96ecaa67bd3fe84b1b7b83e538bb7e2a824aedc485511a58eb1d97",
     "references/reference-ariel-first-person-adaptation.md": "6d667799af52bbfefb4dc7a7a820c721a8c15d7ce7f8338e96ba4b6b175c026c",
     "references/reference-baer-text-formation.md": "764f40c743b2f882760e0a7065aa6782166930b9a102b007fd1ea5bb5e2c18bc",
     "references/reference-he-zhaowu-voice.md": "dcebfd270bd8edc3f4ac2e92ebd8cb9ef58b98abdf0c91191c314c24da5ad91e",

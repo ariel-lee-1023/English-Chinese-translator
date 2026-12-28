@@ -1,6 +1,6 @@
 # Chinese Usage
 
-**Source**: Ariel Lee’s editorial guidance on Chinese wording, register and terminology. The specialist examples include editorial decisions from a bilingual review of five works by Francis Fukuyama.
+**Source**: Ariel Lee’s editorial guidance on Chinese wording, register and terminology. The specialist examples draw on bilingual reviews of five works by Francis Fukuyama and selections from four books by Judith Butler.
 
 ## Mental Model (read first)
 
@@ -22,7 +22,7 @@ A fluent sentence can give the reader the wrong idea of what happened. In *his l
 
 ### Six subject checks
 
-Use the question that fits the passage. A novel can quote a statute, and a historian can be explaining a statistical estimate. Examples marked **Review** come from the Fukuyama revision. Those marked **Test** are constructed cases. The Chinese examples use Taiwan usage unless otherwise indicated.
+Use the question that fits the passage. A novel can quote a statute, and a historian can be explaining a statistical estimate. Examples marked **Review** come from the Fukuyama and Butler revisions. Those marked **Test** are constructed cases. The Chinese examples use Taiwan usage unless otherwise indicated.
 
 #### Philosophy & Religion
 
@@ -44,6 +44,7 @@ Use the question that fits the passage. A novel can quote a statute, and a histo
 **Who holds the power, owes the duty or confers recognition?** Identify the polity, jurisdiction, institution and parties. Distinguish a government’s capacity to act, its authority to act and the grounds on which people accept its rule. In a legal sentence, test what happens if the person entitled to act does nothing.
 
 - **Review** · Translating both *state building* and *nation building* as 國家建構 erases a distinction Fukuyama draws in *Political Order and Political Decay*. Recruiting civil servants builds state institutions (國家建構). Rallying South Africans of different backgrounds behind the same team helps form a shared national identity (國族建構). Test the pair against both cases.
+- **Review** · In *Gender Trouble* (1999), chapter 1, pp. 3–4, Butler examines political representation (代表) and the way language represents women (再現). The phrase 「另一方面，同一個詞又指語言的規範功能，即『再現』」 lets readers see that Butler is exploring two senses of one word. Without 同一個詞, readers might wonder why a discussion of political representation has turned to language.
 - **Test** · *The tenant may terminate the lease by written notice* gives 承租人有權以書面通知終止租約. 承租人必須以書面通知終止租約 turns an option into a duty. Keep the actor, the option and the means of exercising it. Check the actual instrument before translating any further conditions or effects.
 
 #### Economy & Society
@@ -94,6 +95,28 @@ The short terms above are choices for this reading. When revising an existing tr
 
 Compare *civic virtue* (公民德性) with *diversity as a virtue* (多元本身就是一種優點). In the first, citizens cultivate and exercise a quality. In the second, someone is judging a feature of society favorably. Change the Chinese when the object of judgment changes. Keep 德性 when the same ethical concept returns as *social virtue* or *public virtue*.
 
+### Performance and performativity in Judith Butler
+
+Start with the sentence in which both terms occur. In *Gender Trouble* (1999), chapter 3, §iv, p. 177, Butler asks what kind of *gender performance* can enact and reveal *the performativity of gender itself*.
+
+> 又有什麼樣的性別表現，能在實踐中展現性別本身的操演性，從而動搖那些被當成自然事實的身分與欲望範疇？
+
+性別表現 names **what someone does**. 性別本身的操演性 concerns **how gender takes shape through repeated acts**. How far will 表現 take us? On p. 175 the sense of *performance* shifts from one sentence to the next.
+
+| Passage | Wording in this reading | What decides the choice |
+| --- | --- | --- |
+| *the performance of drag* (p. 175) | 變裝表演 | Butler distinguishes the performer’s anatomy from the gender portrayed in the act. |
+| *anatomical sex, gender identity, and gender performance* (next sentence) | 解剖學上的生理性別、性別認同和性別表現 | The third item names how a person presents gender in conduct. The three can diverge. |
+| *a performance that is repeated* (p. 178) | 反覆展演 | Butler compares gender to a ritual social drama. 展演 keeps that image, and 反覆 carries the emphasis on repetition. |
+
+**Check the direction of the explanation.** On p. 180 Butler distinguishes *expression* (表達) from *performativeness* (操演性). Try reading 性別表現 as 「舉止流露出一個人原有的性別認同」. The word 原有 quietly assumes the very identity whose formation Butler is explaining. In 「據說由這些屬性表達或揭示的身分，實際上就是由它們構成的」, the shift from 表達 to 構成 carries the argument.
+
+**Ask where the act ends.** In *Bodies That Matter* (1993), chapter 8, p. 234, a *performance* can have a beginning and an end (一次表演). *Performativity* (操演性) involves the reiteration of norms that precede, constrain and exceed the performer. 表演性 risks making this sound like a quality of the show or a role someone freely chooses. Test the distinction against Butler’s warning, 「把操演性化約為表演，就錯了。」
+
+**Keep the connection across contexts.** On p. 225, a declaration of ownership (宣告所有權) illustrates how saying something can accomplish an act. Here *performatives* are 施為語 and *performativity* is 施為性. On pp. 231–232, Butler asks whether the two senses of *performativity* converge through *citation* (徵引). Her example 「是個女孩！」 links the words spoken at birth to the norms the girl will be expected to embody. Keep that question open when switching between 施為性 and 操演性.
+
+**Try an ordinary verb.** In *Undoing Gender*, chapter 2, Butler quotes Pierre Macherey on how a norm operates. His phrase *in advance of the performance of this action* becomes 在這一作用發生之前. In *Precarious Life*, chapter 2, *We perform the recognition by making the claim* becomes 「說這句話，就是在作出這份承認。」 The verbs 發生 and 作出 tell us what happens in each passage.
+
 ### Choices and sentence-final particles
 
 *Either we leave now or we wait until morning.*
@@ -115,6 +138,8 @@ In everyday Taiwan writing, changing a sentence-final particle can change what t
 **Correct first what would change a reader’s conclusion.** Give priority to a lost distinction, a reversed relationship, a change of speaker, an invented obligation or a stronger claim than the evidence supports. For a defensible regional or stylistic variant, keep the existing wording unless the brief or a recurring distinction calls for a change.
 
 **Preserve genuine uncertainty.** If the passage leaves two readings open, try wording that allows both. If a concept has no established Chinese name, give a short description and retain the original where helpful. Identify a new coinage as a proposed rendering in the working record.
+
+**Check related words together.** Find a sentence where the author uses two of them side by side, as in [Butler’s question about gender](#performance-and-performativity-in-judith-butler). Cover the English. Can a reader still explain the difference? If the author deliberately connects two senses of one word, check that a reader can also recover the connection.
 
 **Check the whole work in both directions.** Search each source term, its inflections and related forms, then search the Chinese variants for unrelated senses. Read across emphasis and line breaks. A search for 最後一人 misses `**最後**一人`. A search for 末人 also finds 二十世紀末人為造成的變化, where the boundary falls between 末 and 人. Inspect each match in its sentence.
 
