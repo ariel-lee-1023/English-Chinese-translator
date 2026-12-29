@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 21 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 22 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -507,6 +507,40 @@ Read on to see **what the gods laugh at**. Nietzsche imagines them doing philoso
 The revision changes the subject from the philosophers Nietzsche ranks to the gods he imagines philosophizing. Keep that distinction. “The greatest philosophers laugh at everything we take seriously” would turn the gods’ conduct into a rule about human philosophers. “Gods” and “mortals” name the two groups that react so differently to the same things. In Chinese, 「諸神」 and 「人間」 bring the two sides together before 「開玩笑」 lands the joke.
 
 **Test a ranking by trying to use it.** What would put one person ahead of another? If the author answers with a scene, try building the title around what happens there. Preserve who does what and leave the reader enough to see why it matters.
+
+### Three editorial titles tested by changing a few words
+
+Change a few words while keeping the subject intact. Can a reader still tell what the author discovered about it? These examples retain the wording and punctuation of the original editorial titles.
+
+#### 1. Show what drew people into an unlikely arrangement
+
+Alexander C. Karp and Nicholas W. Zamiska, *The Technological Republic*, chapter 18, “An Aesthetic Point of View”
+
+**How Silicon Valley Built Communes for Individualists（矽谷怎樣為個人主義者建起公社）**
+
+Change “communes **for** individualists” to “communes **of** individualists.” You still know who joined. You lose the invitation to ask what anyone so independent could have wanted from a commune. Karp and Zamiska describe firms that took care of daily needs while giving employees room to build things as they saw fit and a stake in the rewards. The arrangement appealed to the very independence that makes the pairing sound odd.
+
+Try the same edit in Chinese. 「個人主義者組成的公社」 tells you who the members were. 「為個人主義者建起公社」 gives you a reason to look at how the place was built. **When two nouns seem to clash, find the detail that explains the attraction. Let that detail guide the choice of preposition.**
+
+#### 2. Name the moment when someone else gets to decide
+
+Michael Steinberger, *The Philosopher in the Valley*, chapter 4, “Seeing Stones and Prying Eyes”
+
+**Who Protects Your Privacy Once Palantir Hands Over the Software?（Palantir 把軟體交給客戶之後，誰來保護你的隱私？）**
+
+Stop at “Who protects your privacy?” and a tour of Palantir’s safeguards might sound like an answer. Now grant that every safeguard works exactly as designed. Who gets permission to read your file? Steinberger reports that the client decides who gets access and how strictly to enforce the rules.
+
+“Once” takes the reader past the demonstration to the point of use. Chinese puts the handover first and names the recipient in 「交給客戶」. **Follow a promise into practice. If keeping it depends on a decision by someone else, put the reader where that decision is made.**
+
+#### 3. Find the disagreement inside a shared word
+
+Michael Steinberger, *The Philosopher in the Valley*, chapter 7, “The Peter Problem”
+
+**Were Karp and Thiel Defending the Same West?（卡普和提爾想要捍衛的，是同一個西方嗎？）**
+
+Delete “same” and the question becomes “Were Karp and Thiel defending the West?” Both men could say yes. Karp said that part of Palantir’s mission was to keep the far right out of power. Thiel was using his money and influence to promote it. From Thiel’s writing and the candidates he backed, Steinberger infers that Thiel cared more about preserving the West’s Judeo-Christian heritage and free enterprise than about safeguarding a pluralist democracy.
+
+“Same” and 「同一個」 let both men keep the verb “defend” while asking what each thought worth saving. The question leaves room for the difference between what Karp said outright and what Steinberger deduced about Thiel. **When two people profess the same ideal, look for an act one could undertake in its defense that the other would see as a threat to it.**
 
 ## Decision Rules & Judgment
 
