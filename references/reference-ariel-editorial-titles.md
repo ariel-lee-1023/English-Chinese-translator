@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 22 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 23 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -114,6 +114,8 @@ Three revisions from David Graeber’s *Bullshit Jobs* illustrate the test.
 - **Chapter 2. Follow the reason a job gets invented.** 「造出狗屁工作的老闆偏不信有這回事」 ends at a predictable denial. 「要維持狗屁工作還得有人幹正事」 still says only that every office needs maintenance. Reverse the inquiry. Why would a manager with real work to assign invent a fictitious post? In Tania’s account, a manager who leaves an ineffective employee in place must invent a vacancy to hire someone to do the work. That distinction between the post on paper and the work in practice also helps explain why a nominal flunky can be indispensable to the boss. **Managers Invent Fake Jobs to Hire People to Do Real Work（主管為了雇人幹正事竟得先編出一份狗屁工作）**
 - **Chapter 4. Identify what takes over when a shared purpose disappears.** 「狗屁工作讓人覺得自己也一文不值」 names a familiar feeling. Graeber explains why petty humiliations and rivalries loom so large when the work has no discernible effect outside the office. **When Work Loses Its Purpose Office Politics Becomes the Job（當工作失去意義時辦公室政治就成了工作本身）**
 
+**For a belletrist, follow the turn of thought that gives the prose its wit.** Put the writer’s most quotable sentence into plain words. Then ask what you saw differently by the end of the essay. If those answers differ, try a title drawn from the second. A reader should be able to grasp the claim at once and still wonder how the writer came to see it. See [the three titles for Barthes’s “Striptease”](#titling-a-belletrists-essay).
+
 **Distinguish a puzzling title from an obvious one.** For a puzzling title, ask what the reader would have to know to see the point. A metaphor may hide who does what to whom. A remedy may sound arbitrary until the reader knows what went wrong. Try stating the action or the failure that made the author propose the remedy. For an obvious title, ask which familiar belief the reader could keep intact after agreeing with every word. Find the passage where the author gives the reader a reason to reconsider that belief.
 
 **Check for a familiar reading that reverses the argument.** Write down the most likely reason a reader would agree with the title. Find the passage where the author tests that reason. If a reader could endorse the title precisely because they believe what the author disputes, change the claim. See [the Oakeshott revisions](#thirteen-title-revisions-from-michael-oakeshott).
@@ -162,6 +164,30 @@ Ariel accepted all six Havel titles after one round of revision. Each draft had 
 **Read neighboring titles together, then cover each in turn.** Sections VI and VII explain opposite sides of the same dependence. One shows how ordinary people sustain the regime. The next shows why even one person can threaten it. Each title should make sense alone, and reading both should reveal a further connection. Use this test before the first delivery.
 
 ## Worked Example
+
+### Titling a belletrist’s essay
+
+Why does it matter, at the end of an essay on striptease, that one of the women works as a secretary?
+
+Roland Barthes, “Striptease,” in *Mythologies*, translated by Richard Howard (Hill and Wang, 2013), pp. 165–168. The three titles below are editorial readings of the essay.
+
+**First draft · A Professional Stripper Stays Clothed in Her Own Skill（技藝是職業脫衣舞孃脫不掉的衣裳）**
+
+By the time Barthes compares skill to clothing, he has taught the reader how to see one thing as the other. The reader has watched the dancer shed her furs and feathers and seen how the glamour of the costume still clings to her. Even her ease of movement keeps the spectator at a distance. Put the metaphor first and the reader has to guess what the skill conceals. A sentence that crowns a passage can make a poor entrance to it.
+
+**Second draft · The Practiced Steps of a Striptease Can Make Undressing Less Erotic（熟練的舞步反而沖淡了脫衣舞的挑逗意味）**
+
+Now the reader can see the point. When an amateur struggles to get out of her slip, the audience suddenly notices the very act that a professional’s smooth routine has almost made it forget. Yet a dance critic could make this observation and stop there. What would that critic make of the secretary?
+
+**Let the last paragraph send you back to the opening.** Early on, Barthes says that drawing out the act of undressing turns spectators into voyeurs. At the Moulin Rouge, the master of ceremonies presents amateur striptease as a healthy sport. He tells the audience what the contestants do for a living. One works in a shop and another is a secretary. Among the prizes Barthes lists are a course of exercise classes and a novel. Which novel? Robbe-Grillet’s *Le Voyeur*.
+
+The professional’s skill keeps desire at a distance. When the amateur’s awkwardness lets it back in, the host finds it a respectable place in everyday life. Follow the joke about the prize back into the audience. The woman onstage has been taking off her clothes. What have the people watching her been allowed to keep?
+
+**Final title · Parisian Striptease Leaves the Dancer Naked and the Voyeur Respectable（巴黎的脫衣舞讓臺上的女人一絲不掛也讓臺下的偷窺者不失體面）**
+
+In English, *leaves* does two jobs. It describes the state the dancer ends up in and the social standing the voyeur retains. Try replacing *voyeur* with *spectator*. The sentence still balances, but the irony goes out of it. Why would a spectator’s respectability be in doubt? *Voyeur* brings the opening accusation into the final scene. In Chinese, 「臺上」 and 「臺下」 direct the eye across the footlights. 「一絲不掛」 and 「不失體面」 let the reader see what each side has at stake. The two languages make the same discovery in their own rhythms.
+
+**Try this on another essay.** Find a detail your clearest draft leaves unexplained. Ask why the writer went to the trouble of putting it there. Follow any change in who is looking, who is being judged or what a familiar word has come to mean. Then see whether the new title illuminates both the passage you first admired and the detail that puzzled you. Keep a metaphor when it lets a new reader see that connection. Another writer’s discovery may fit in a single verb. Borrow the questions from this example and let the essay suggest its own sentence.
 
 ### What if the prediction was right?
 
