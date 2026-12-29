@@ -512,25 +512,29 @@ The revision changes the subject from the philosophers Nietzsche ranks to the go
 
 Change a few words while keeping the subject intact. Can a reader still tell what the author discovered about it? These examples retain the wording and punctuation of the original editorial titles.
 
-#### 1. Show what drew people into an unlikely arrangement
+#### 1. Give the reader grounds for the obligation
 
-Alexander C. Karp and Nicholas W. Zamiska, *The Technological Republic*, chapter 18, “An Aesthetic Point of View”
+Alexander C. Karp and Nicholas W. Zamiska, *The Technological Republic*, chapter 3, “The Winner’s Fallacy”
 
-**How Silicon Valley Built Communes for Individualists（矽谷怎樣為個人主義者建起公社）**
+**What Silicon Valley Owes the Country That Made It Possible（美國成就了矽谷，矽谷欠美國什麼？）**
 
-Change “communes **for** individualists” to “communes **of** individualists.” You still know who joined. You lose the invitation to ask what anyone so independent could have wanted from a commune. Karp and Zamiska describe firms that took care of daily needs while giving employees room to build things as they saw fit and a stake in the rewards. The arrangement appealed to the very independence that makes the pairing sound odd.
+Shorten this to “What Silicon Valley Owes America.” A reader could reasonably ask why Silicon Valley owes America anything. Karp and Zamiska have an answer. American universities, capital markets and the security the country provided helped its technology firms flourish. The authors draw on that history to argue that the industry owes the country help with its defense.
 
-Try the same edit in Chinese. 「個人主義者組成的公社」 tells you who the members were. 「為個人主義者建起公社」 gives you a reason to look at how the place was built. **When two nouns seem to clash, find the detail that explains the attraction. Let that detail guide the choice of preposition.**
+English puts the reason for the debt in “that made it possible.” Chinese opens with that reason, then switches the two parties around. 「美國成就了矽谷」 runs from America to Silicon Valley. 「矽谷欠美國什麼」 asks what should flow back. Repeating both names lets the reader hear the reciprocity.
 
-#### 2. Name the moment when someone else gets to decide
+**When an author says someone owes a debt, try answering “What did they receive?” in the title. The reader can then consider what would count as repayment.**
 
-Michael Steinberger, *The Philosopher in the Valley*, chapter 4, “Seeing Stones and Prying Eyes”
+#### 2. Keep the fact that makes a familiar answer inadequate
 
-**Who Protects Your Privacy Once Palantir Hands Over the Software?（Palantir 把軟體交給客戶之後，誰來保護你的隱私？）**
+Michael Steinberger, *The Philosopher in the Valley*, chapter 2, “Spun from a Different Orbit”
 
-Stop at “Who protects your privacy?” and a tour of Palantir’s safeguards might sound like an answer. Now grant that every safeguard works exactly as designed. Who gets permission to read your file? Steinberger reports that the client decides who gets access and how strictly to enforce the rules.
+**What Drew Alex Karp to Germany, Where He Would Always Be an Outsider?（卡普在德國始終是個外人，德國究竟哪裡吸引他？）**
 
-“Once” takes the reader past the demonstration to the point of use. Chinese puts the handover first and names the recipient in 「交給客戶」. **Follow a promise into practice. If keeping it depends on a decision by someone else, put the reader where that decision is made.**
+Stop at “What drew Alex Karp to Germany?” and you could give a good answer from his college reading list. Kant, Hegel and Weber were the thinkers who had most engaged him. That helps explain why he went. It hardly explains why he stayed. Karp felt more readily accepted in Germany than anywhere else. He also believed his racial and ethnic background would always mark him as an outsider there.
+
+English lets the reader begin to answer before “where he would always be an outsider” complicates the question. Chinese gives the reader that fact first. Repeating 「德國」 after the comma makes the very place where he would always be an outsider the object of his affection. 「究竟」 has earned its place. Try replacing 「是個外人」 with 「不受歡迎」 and you contradict Karp’s account of feeling at home.
+
+**Give the short question its most plausible answer. What fact in the chapter would make a reader who knew that answer want to read on? Put that fact in the title and leave the explanation to the author.**
 
 #### 3. Find the disagreement inside a shared word
 
