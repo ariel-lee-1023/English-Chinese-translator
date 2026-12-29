@@ -8,6 +8,12 @@
 
 This guide covers the wording and review of an editorial title or subtitle once the assignment and its scope are settled. The author’s heading identifies the work. When you write your own title, you put your reading of the author’s argument into words.
 
+**A good editorial title should itself contain a short line of reasoning worth pondering.**
+
+**「好的編題本身就應當包含一小段值得思考的推理」**
+
+Read the title alone. What does it tell you, and what does that give you reason to ask or conclude? In [the Silicon Valley example](#three-editorial-titles-tested-by-changing-a-few-words), “the country that made it possible” gives the reader a reason to ask what Silicon Valley owes in return. Try shortening that phrase to “America.” If the subject survives but the reason for asking disappears, restore the missing words.
+
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
