@@ -612,11 +612,15 @@ Why would a man who had benefited so much from discipline doubt the need for it?
 
 **Rejected revision** · Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）
 
-**Revised title** · **Harvard President Eliot Assumed That Students Who Followed Their Own Interests Would Naturally Serve the Interests of Others（哈佛校長艾略特以為學生各憑興趣求學便會自然而然地用所學造福別人）**
+**Long draft** · Harvard President Eliot Assumed That Students Who Followed Their Own Interests Would Naturally Serve the Interests of Others（哈佛校長艾略特以為學生各憑興趣求學便會自然而然地用所學造福別人）
+
+**Final title** · **Eliot Assumed Students Who Followed Their Interests Would Serve Others（艾略特以為學生憑興趣求學就會造福他人）**
 
 The first draft invites a proposal for better advice for freshmen. Grant that every student chooses wisely and develops a real gift. Why would the desire to cultivate that gift give anyone the desire to use it for others? Babbitt traces Eliot’s confidence in that step to a belief in the natural goodness of human beings (pp. 208–211). He asks what happens if the urge to wield power grows more freely than the urge to serve (pp. 213–214).
 
-The second draft loses Eliot. A reader can agree that an education offers no guarantees and still take the same step he did. “Hardly teaches” makes a claim about the effectiveness of teaching. 「未必」 offers a truism. The revision puts Eliot back in the sentence. “Assumed” tells us whose inference it is. “Naturally” and 「自然而然」 tell us exactly where to question it.
+The second draft loses Eliot. A reader can agree that an education offers no guarantees and still take the same step he did. “Hardly teaches” makes a claim about the effectiveness of teaching. 「未必」 offers a truism.
+
+The long draft restores the inference and then spells it out twice. Try cutting “Harvard President” and “naturally” or 「哈佛校長」 and 「自然而然地」. “Eliot assumed” and 「艾略特以為」 still tell readers whose reasoning to question. The small word 「就」 carries the leap from pursuing an interest to serving others.
 
 ## Decision Rules & Judgment
 
@@ -657,7 +661,7 @@ When the author describes a prevailing belief, name the people who hold it. In C
 
 Test for defensive writing by setting aside the imagined objection. If all that remains is a warning against a misunderstanding or a claim that one factor falls short, return to the passage. Find what the author says actually happens, what makes it possible or what follows. Preserve the speaker, the degree of certainty and the scope of each condition. A direct negative judgment can carry the argument. Never turn a necessary condition into a guarantee.
 
-**Avoid 「未必」 in editorial titles.** When an author exposes a mistaken inference, name the person who makes it and show what they take for granted. “X does not necessarily lead to Y” lets the reader agree without ever seeing why anyone expected Y. Simply deleting 「未必」 can make the title endorse the very inference under attack. [Compare the three drafts about Eliot](#2-show-the-inference-the-author-challenges). Preserve genuine qualifications in the source.
+**Avoid 「未必」 in editorial titles.** When an author exposes a mistaken inference, name the person who makes it and show what they take for granted. “X does not necessarily lead to Y” lets the reader agree without ever seeing why anyone expected Y. Simply deleting 「未必」 can make the title endorse the very inference under attack. [Compare the drafts about Eliot](#2-show-the-inference-the-author-challenges). Preserve genuine qualifications in the source.
 
 **Ban 「也許」「也许」 in every newly written editorial title and subtitle.** Avoid equivalent hedges such as “perhaps,” “maybe” or “may have” in the English title. When the author qualifies a comparison or conjecture, keep that qualification in the body and title the piece for the judgment the author makes directly. Check both languages and every installment. Preserve original source titles and quotations.
 
@@ -671,7 +675,9 @@ In Spinoza’s *Political Treatise*, Chapter V, §4, “For peace is not mere ab
 
 **Even the author's exact words can become a truism when lifted out of context.** Apply the same test to a quotation, a close translation and a paraphrase proposed as an editorial title. Read each language as a reader encountering it in a table of contents for the first time. Put its ordinary meaning into plain words. Then reread the passage and identify what the surrounding argument supplied. Could a reader readily agree with the title while missing the very claim the author takes pains to establish? If so, put the missing relationship or criterion into the title, or choose a stronger passage. Keep quotations in the body and original source headings intact.
 
-**When a title is too long, reconsider which thought deserves the space.** A shorter version can still be too narrow. Check what it explains in two different parts of the chapter. Keep the fewest words that let a new reader grasp the discovery on the first reading. A repeated word earns its place when the second use changes who acts on whom.
+**When a title is too long, cut attributive modifiers and adverbs first.** Read the shorter version on its own. Restore a modifier if losing it changes who did what, under what conditions or how one idea follows from another. [The Eliot example](#2-show-the-inference-the-author-challenges) shows how to keep the inference intact.
+
+**If the title still runs long, reconsider which thought deserves the space.** A shorter version can still be too narrow. Check what it explains in two different parts of the chapter. Keep the fewest words that let a new reader grasp the discovery on the first reading. A repeated word earns its place when the second use changes who acts on whom.
 
 Three revisions from Oswald Spengler illustrate these choices.
 
