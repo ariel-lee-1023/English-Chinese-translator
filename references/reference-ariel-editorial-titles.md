@@ -14,6 +14,16 @@ This guide covers the wording and review of an editorial title or subtitle once 
 
 Read the title alone. What does it tell you, and what does that give you reason to ask or conclude? In [the Silicon Valley example](#three-editorial-titles-tested-by-changing-a-few-words), “the country that made it possible” gives the reader a reason to ask what Silicon Valley owes in return. Try shortening that phrase to “America.” If the subject survives but the reason for asking disappears, restore the missing words.
 
+**Even a true and profound sentence drawn from an essay can miss its point. A good editorial title should also show the reader why the author had to write this particular essay.**
+
+**「從文章裡摘出一句正確而深刻的話，仍然可能偏題。好的編題還得讓讀者看出，作者為什麼非寫這篇文章不可。」**
+
+Suppose every reader already agreed with the sentence you chose. What would the author still have to explain?
+
+In “What Modern Liberty Means,” Walter Lippmann argues that a society needs reliable information to detect lies. The draft title *A Society That Lacks the Facts to Detect a Lie Cannot Be Free* captures that conclusion. It leaves a puzzle untouched. How could the very arguments Milton and Mill made for free speech also justify suppressing it? If people tolerate dissent only because they think it harmless, anyone who can frighten them can narrow the range of opinions they will tolerate. That is why the opening argument earned a title of its own.
+
+**Where Only Harmless Dissent Is Tolerated Fear Sets the Limits of Free Speech（只肯容忍無害的異議就等於讓恐懼劃定言論自由的界線）**
+
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
@@ -705,7 +715,7 @@ Read both titles aloud separately. Cut any explanation the verbs already convey.
 
 Once the full draft is ready, reopen this guide and review every editorial title and subtitle yourself, including those that seemed right on the first try. Complete this separate pass before saving or presenting the titles.
 
-1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
+1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. Can you tell from the title why the author had to write this particular piece? If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
 2. **Find the sentence you silently supplied.** Explain the title in one sentence. Underline anything you had to add to make the point intelligible. Try that material as the title. If the same facts support two rival readings, point to the words that tell readers which inference belongs to whom. Rewrite if you cannot find them.
 3. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
 4. **Check the historical context.** What question would a reader think the title answers? Compare it with the question the passage answers. If shortening erased a decisive distinction or introduced a different debate, rewrite the title and test it again.
