@@ -606,13 +606,17 @@ Irving Babbitt, “President Eliot and American Education” (1929), collected i
 
 Why would a man who had benefited so much from discipline doubt the need for it? Babbitt compares Eliot to a man born rich who thinks it natural for everyone to have money in the bank (pp. 198–199). “Restraint” names the inheritance. “Made it easy” suggests how Eliot came to take it for granted. The Chinese 「教得太好」 puts the irony into four characters. The better the training worked, the easier it was to overlook the need for it.
 
-#### 2. Name the promise that gives the objection its force
+#### 2. Show the inference the author challenges
 
 **Earlier title** · Free Electives Assume That Freshmen Already Know What Is Worth Learning（讓新生自己選課等於假定他們已經懂得什麼值得學）
 
-**Revised title** · **Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）**
+**Rejected revision** · Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）
 
-A reader could answer the earlier title by proposing better advice for freshmen. Suppose every student chose wisely and developed a real gift. Why expect them to use it for anyone else? Eliot wanted education to prepare students for service and trusted that following their inclinations would lead them there (pp. 208–211). The title needs both commitments. English gives “interests” a different meaning the second time it appears. Chinese moves from 「各隨所好」 to 「用所學為人服務」. Either way the reader can see what the college has yet to explain.
+**Revised title** · **Harvard President Eliot Assumed That Students Who Followed Their Own Interests Would Naturally Serve the Interests of Others（哈佛校長艾略特以為學生各憑興趣求學便會自然而然地用所學造福別人）**
+
+The first draft invites a proposal for better advice for freshmen. Grant that every student chooses wisely and develops a real gift. Why would the desire to cultivate that gift give anyone the desire to use it for others? Babbitt traces Eliot’s confidence in that step to a belief in the natural goodness of human beings (pp. 208–211). He asks what happens if the urge to wield power grows more freely than the urge to serve (pp. 213–214).
+
+The second draft loses Eliot. A reader can agree that an education offers no guarantees and still take the same step he did. “Hardly teaches” makes a claim about the effectiveness of teaching. 「未必」 offers a truism. The revision puts Eliot back in the sentence. “Assumed” tells us whose inference it is. “Naturally” and 「自然而然」 tell us exactly where to question it.
 
 ## Decision Rules & Judgment
 
@@ -652,6 +656,8 @@ When the author describes a prevailing belief, name the people who hold it. In C
 **Check wording and meaning separately.** Before saving and after display, check every installment in both languages, ignoring English capitalization and checking both Chinese scripts. Read each title alone. Does the disputed phrase convey evidence about who, how often or how certain, or merely ward off “not everyone” or “not always”? Remove editorial padding. If deleting a qualifier would turn a finding about a subset into a universal claim or a conjecture into a fact, name the documented group, retain a meaningful figure or condition, or choose another supported judgment. Preserve original titles, quotations and the full qualifications in the body.
 
 Test for defensive writing by setting aside the imagined objection. If all that remains is a warning against a misunderstanding or a claim that one factor falls short, return to the passage. Find what the author says actually happens, what makes it possible or what follows. Preserve the speaker, the degree of certainty and the scope of each condition. A direct negative judgment can carry the argument. Never turn a necessary condition into a guarantee.
+
+**Avoid 「未必」 in editorial titles.** When an author exposes a mistaken inference, name the person who makes it and show what they take for granted. “X does not necessarily lead to Y” lets the reader agree without ever seeing why anyone expected Y. Simply deleting 「未必」 can make the title endorse the very inference under attack. [Compare the three drafts about Eliot](#2-show-the-inference-the-author-challenges). Preserve genuine qualifications in the source.
 
 **Ban 「也許」「也许」 in every newly written editorial title and subtitle.** Avoid equivalent hedges such as “perhaps,” “maybe” or “may have” in the English title. When the author qualifies a comparison or conjecture, keep that qualification in the body and title the piece for the judgment the author makes directly. Check both languages and every installment. Preserve original source titles and quotations.
 
