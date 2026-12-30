@@ -596,9 +596,9 @@ Delete “same” and the question becomes “Were Karp and Thiel defending the 
 
 ### Two revisions from Irving Babbitt
 
-Irving Babbitt, “President Eliot and American Education” (1929), collected in *Spanish Character and Other Essays* (1940), pp. 198–224.
-
 #### 1. Show how a successful education can hide its own effects
+
+Irving Babbitt, “President Eliot and American Education” (1929), collected in *Spanish Character and Other Essays* (1940), pp. 198–224.
 
 **Earlier title** · How President Eliot Mistook the Fruits of a Puritan Education for Gifts of Nature（艾略特校長怎麼把清教徒幾代人教養出來的品格當成了天性）
 
@@ -606,21 +606,19 @@ Irving Babbitt, “President Eliot and American Education” (1929), collected i
 
 Why would a man who had benefited so much from discipline doubt the need for it? Babbitt compares Eliot to a man born rich who thinks it natural for everyone to have money in the bank (pp. 198–199). “Restraint” names the inheritance. “Made it easy” suggests how Eliot came to take it for granted. The Chinese 「教得太好」 puts the irony into four characters. The better the training worked, the easier it was to overlook the need for it.
 
-#### 2. Show the inference the author challenges
+#### 2. Keep the question and change what gets ranked
 
-**Earlier title** · Free Electives Assume That Freshmen Already Know What Is Worth Learning（讓新生自己選課等於假定他們已經懂得什麼值得學）
+Irving Babbitt, “Humanist and Specialist” (1926), collected in *Spanish Character and Other Essays* (1940), pp. 183–197.
 
-**Rejected revision** · Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）
+**Earlier title** · A Scholar Can Master an Encyclopedia and Still Misjudge How Much His Specialty Matters（讀通了整部百科全書也未必知道自己的專業在人生中該占多大分量）
 
-**Long draft** · Harvard President Eliot Assumed That Students Who Followed Their Own Interests Would Naturally Serve the Interests of Others（哈佛校長艾略特以為學生各憑興趣求學便會自然而然地用所學造福別人）
+**Final title** · **Specialists Racing to Rank First in Their Field Forget to Ask Where It Ranks in Life（專家忙著在本行爭第一忘了問本行在人生中該排第幾）**
 
-**Final title** · **Eliot Assumed Students Who Followed Their Interests Would Serve Others（艾略特以為學生憑興趣求學就會造福他人）**
+The encyclopedia shows how much a person can know without a sense of proportion (pp. 193–194). Page 189 explains how a specialist loses that sense. The race to get ahead in a profession leaves little time to ask how much of a life the profession deserves.
 
-The first draft invites a proposal for better advice for freshmen. Grant that every student chooses wisely and develops a real gift. Why would the desire to cultivate that gift give anyone the desire to use it for others? Babbitt traces Eliot’s confidence in that step to a belief in the natural goodness of human beings (pp. 208–211). He asks what happens if the urge to wield power grows more freely than the urge to serve (pp. 213–214).
+“Where do I rank in my field?” becomes “Where should my field rank in my life?” English repeats the verb “rank.” Chinese repeats 「本行」. In 「在本行爭第一」 the field is where the contest takes place. In 「本行在人生中該排第幾」 the field itself is up for judgment.
 
-The second draft loses Eliot. A reader can agree that an education offers no guarantees and still take the same step he did. “Hardly teaches” makes a claim about the effectiveness of teaching. 「未必」 offers a truism.
-
-The long draft restores the inference and then spells it out twice. Try cutting “Harvard President” and “naturally” or 「哈佛校長」 and 「自然而然地」. “Eliot assumed” and 「艾略特以為」 still tell readers whose reasoning to question. The small word 「就」 carries the leap from pursuing an interest to serving others.
+**Try asking the same question about a different subject.** Keep the repetition when the pursuit of one answer explains why the other question goes unasked.
 
 ## Decision Rules & Judgment
 
@@ -661,7 +659,7 @@ When the author describes a prevailing belief, name the people who hold it. In C
 
 Test for defensive writing by setting aside the imagined objection. If all that remains is a warning against a misunderstanding or a claim that one factor falls short, return to the passage. Find what the author says actually happens, what makes it possible or what follows. Preserve the speaker, the degree of certainty and the scope of each condition. A direct negative judgment can carry the argument. Never turn a necessary condition into a guarantee.
 
-**Avoid 「未必」 in editorial titles.** When an author exposes a mistaken inference, name the person who makes it and show what they take for granted. “X does not necessarily lead to Y” lets the reader agree without ever seeing why anyone expected Y. Simply deleting 「未必」 can make the title endorse the very inference under attack. [Compare the drafts about Eliot](#2-show-the-inference-the-author-challenges). Preserve genuine qualifications in the source.
+**Avoid 「未必」 in editorial titles.** When an author exposes a mistaken inference, name the person who makes it and show what they take for granted. “X does not necessarily lead to Y” lets the reader agree without ever seeing why anyone expected Y. Simply deleting 「未必」 can make the title endorse the very inference under attack. [Compare the drafts about Eliot](#show-the-inference-the-author-challenges). Preserve genuine qualifications in the source.
 
 **Ban 「也許」「也许」 in every newly written editorial title and subtitle.** Avoid equivalent hedges such as “perhaps,” “maybe” or “may have” in the English title. When the author qualifies a comparison or conjecture, keep that qualification in the body and title the piece for the judgment the author makes directly. Check both languages and every installment. Preserve original source titles and quotations.
 
@@ -671,11 +669,29 @@ In Spinoza’s *Political Treatise*, Chapter X, §9, 「單靠理性守不住一
 
 In Spinoza’s *Political Treatise*, Chapter V, §4, “For peace is not mere absence of war” gives the judgment that explains the preceding example. Use **Peace Is Not Mere Absence of War（和平豈止是沒有戰爭）**. Drop the connective “For” when the clause stands alone. Read the existing translation before rephrasing a passage for a title. Here 「豈止」 conveys the force of “not mere” and leads naturally into the next clause, 「和平是一種德性，出於心志的力量」. It voices a judgment the author has already made. Keep this rhetorical form without a question mark when it serves that purpose. Use the strongest faithful wording already in the translation when it reads well on its own. A title such as 「人民嚇得不敢起兵並不等於國家享有和平」 confines the argument to one example and loses the force of the definition.
 
+#### Show the inference the author challenges
+
+Irving Babbitt, “President Eliot and American Education” (1929), collected in *Spanish Character and Other Essays* (1940), pp. 198–224.
+
+**Earlier title** · Free Electives Assume That Freshmen Already Know What Is Worth Learning（讓新生自己選課等於假定他們已經懂得什麼值得學）
+
+**Rejected revision** · Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）
+
+**Long draft** · Harvard President Eliot Assumed That Students Who Followed Their Own Interests Would Naturally Serve the Interests of Others（哈佛校長艾略特以為學生各憑興趣求學便會自然而然地用所學造福別人）
+
+**Final title** · **Eliot Assumed Students Who Followed Their Interests Would Serve Others（艾略特以為學生憑興趣求學就會造福他人）**
+
+The first draft invites a proposal for better advice for freshmen. Grant that every student chooses wisely and develops a real gift. Why would the desire to cultivate that gift give anyone the desire to use it for others? Babbitt traces Eliot’s confidence in that step to a belief in the natural goodness of human beings (pp. 208–211). He asks what happens if the urge to wield power grows more freely than the urge to serve (pp. 213–214).
+
+The second draft loses Eliot. A reader can agree that an education offers no guarantees and still take the same step he did. “Hardly teaches” makes a claim about the effectiveness of teaching. 「未必」 offers a truism.
+
+The long draft restores the inference and then spells it out twice. Try cutting “Harvard President” and “naturally” or 「哈佛校長」 and 「自然而然地」. “Eliot assumed” and 「艾略特以為」 still tell readers whose reasoning to question. The small word 「就」 carries the leap from pursuing an interest to serving others.
+
 ### Testing what survives outside the chapter
 
 **Even the author's exact words can become a truism when lifted out of context.** Apply the same test to a quotation, a close translation and a paraphrase proposed as an editorial title. Read each language as a reader encountering it in a table of contents for the first time. Put its ordinary meaning into plain words. Then reread the passage and identify what the surrounding argument supplied. Could a reader readily agree with the title while missing the very claim the author takes pains to establish? If so, put the missing relationship or criterion into the title, or choose a stronger passage. Keep quotations in the body and original source headings intact.
 
-**When a title is too long, cut attributive modifiers and adverbs first.** Read the shorter version on its own. Restore a modifier if losing it changes who did what, under what conditions or how one idea follows from another. [The Eliot example](#2-show-the-inference-the-author-challenges) shows how to keep the inference intact.
+**When a title is too long, cut attributive modifiers and adverbs first.** Read the shorter version on its own. Restore a modifier if losing it changes who did what, under what conditions or how one idea follows from another. [The Eliot example](#show-the-inference-the-author-challenges) shows how to keep the inference intact.
 
 **If the title still runs long, reconsider which thought deserves the space.** A shorter version can still be too narrow. Check what it explains in two different parts of the chapter. Keep the fewest words that let a new reader grasp the discovery on the first reading. A repeated word earns its place when the second use changes who acts on whom.
 
