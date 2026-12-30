@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 23 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 24 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -23,6 +23,12 @@ Suppose every reader already agreed with the sentence you chose. What would the 
 In “What Modern Liberty Means,” Walter Lippmann argues that a society needs reliable information to detect lies. The draft title *A Society That Lacks the Facts to Detect a Lie Cannot Be Free* captures that conclusion. It leaves a puzzle untouched. How could the very arguments Milton and Mill made for free speech also justify suppressing it? If people tolerate dissent only because they think it harmless, anyone who can frighten them can narrow the range of opinions they will tolerate. That is why the opening argument earned a title of its own.
 
 **Where Only Harmless Dissent Is Tolerated Fear Sets the Limits of Free Speech（只肯容忍無害的異議就等於讓恐懼劃定言論自由的界線）**
+
+**Write for someone who has yet to read the piece. Put the premise that gives a rhetorical question its force into the title itself.**
+
+**「不要把讀者當成已經讀過原文的人，反問成立所需要的前提也得寫進標題」**
+
+Imagine a reader answering the question in all seriousness. What would you have to tell them before they could hear the objection? Put that fact in the title. Once it is there, a statement may carry more force than the question. See [the two revisions from Irving Babbitt](#two-revisions-from-irving-babbitt).
 
 Favor clarity on the first reading over brevity. Read each title without the body and check its natural phrase breaks, especially where adjacent Chinese characters could form a different word. Check for words that can serve more than one grammatical role and for ambiguous causative verbs. Make the actor, action, object and scope of modifiers clear. If the intended reading depends on punctuation, vocal emphasis or a second pass, rephrase or restore the words needed to remove the ambiguity.
 
@@ -588,6 +594,26 @@ Delete “same” and the question becomes “Were Karp and Thiel defending the 
 
 “Same” and 「同一個」 let both men keep the verb “defend” while asking what each thought worth saving. The question leaves room for the difference between what Karp said outright and what Steinberger deduced about Thiel. **When two people profess the same ideal, look for an act one could undertake in its defense that the other would see as a threat to it.**
 
+### Two revisions from Irving Babbitt
+
+Irving Babbitt, “President Eliot and American Education” (1929), collected in *Spanish Character and Other Essays* (1940), pp. 198–224.
+
+#### 1. Show how a successful education can hide its own effects
+
+**Earlier title** · How President Eliot Mistook the Fruits of a Puritan Education for Gifts of Nature（艾略特校長怎麼把清教徒幾代人教養出來的品格當成了天性）
+
+**Revised title** · **Puritan Discipline Made It Easy for Harvard President Eliot to Think Restraint Came Naturally（清教傳統把哈佛校長艾略特教得太好以致他以為人天生就能自律）**
+
+Why would a man who had benefited so much from discipline doubt the need for it? Babbitt compares Eliot to a man born rich who thinks it natural for everyone to have money in the bank (pp. 198–199). “Restraint” names the inheritance. “Made it easy” suggests how Eliot came to take it for granted. The Chinese 「教得太好」 puts the irony into four characters. The better the training worked, the easier it was to overlook the need for it.
+
+#### 2. Name the promise that gives the objection its force
+
+**Earlier title** · Free Electives Assume That Freshmen Already Know What Is Worth Learning（讓新生自己選課等於假定他們已經懂得什麼值得學）
+
+**Revised title** · **Letting Students Pursue Their Own Interests Hardly Teaches Them to Serve the Interests of Others（大學讓學生各隨所好未必能教會他們用所學為人服務）**
+
+A reader could answer the earlier title by proposing better advice for freshmen. Suppose every student chose wisely and developed a real gift. Why expect them to use it for anyone else? Eliot wanted education to prepare students for service and trusted that following their inclinations would lead them there (pp. 208–211). The title needs both commitments. English gives “interests” a different meaning the second time it appears. Chinese moves from 「各隨所好」 to 「用所學為人服務」. Either way the reader can see what the college has yet to explain.
+
 ## Decision Rules & Judgment
 
 ### Keeping the author’s name out of the title
@@ -716,7 +742,7 @@ Read both titles aloud separately. Cut any explanation the verbs already convey.
 Once the full draft is ready, reopen this guide and review every editorial title and subtitle yourself, including those that seemed right on the first try. Complete this separate pass before saving or presenting the titles.
 
 1. **Read as a stranger.** Hide the body, byline, neighboring titles and other language. Say in ordinary words what a reader would think the author believes. Can you tell from the title why the author had to write this particular piece? If you have to supply the subject, the dispute or the point of an example from memory, rewrite the title.
-2. **Find the sentence you silently supplied.** Explain the title in one sentence. Underline anything you had to add to make the point intelligible. Try that material as the title. If the same facts support two rival readings, point to the words that tell readers which inference belongs to whom. Rewrite if you cannot find them.
+2. **Find the sentence you silently supplied.** Explain the title in one sentence. Underline anything you had to add to make the point intelligible. Try that material as the title. For a rhetorical question, [identify the premise that makes it pointed](#two-revisions-from-irving-babbitt) and check that a first-time reader can find it in the title. If the same facts support two rival readings, point to the words that tell readers which inference belongs to whom. Rewrite if you cannot find them.
 3. **Try to prove that reading wrong.** Find the passage that best supports it and the passage most likely to contradict it. Could a reader agree with the title and still hold the very opinion the author challenges? Does an anecdote crowd out the claim it illustrates? Has a cautious reply to an imagined objection displaced the author’s own judgment? Recover the distinction, irony or surprise the argument depends on. Keep the author’s actual qualifications.
 4. **Check the historical context.** What question would a reader think the title answers? Compare it with the question the passage answers. If shortening erased a decisive distinction or introduced a different debate, rewrite the title and test it again.
 5. **Check both languages and the whole set.** Repeat the preceding tests in each language before comparing the claims, emphasis and degree of certainty. Read the titles together as a table of contents. Can readers distinguish the sections by what each says, even with the numbers hidden?
