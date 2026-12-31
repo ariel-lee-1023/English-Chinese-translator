@@ -75,6 +75,15 @@ Use formal written connectives by default in both Taiwan and mainland Chinese. A
 
 Reserve colloquial connectives for translations of highly conversational transcripts when the wording helps preserve the speaker’s voice. Listen for the speaker’s rhythm across adjacent turns. Even in a transcript, use the written form when it conveys the same voice.
 
+### “You know” in questions and as an aside
+
+For a direct question about what the listener knows, write `你知道嗎` in Traditional Chinese and `你知道吗` in Simplified Chinese. When a speaker uses *you know* to appeal to shared understanding while giving an explanation, `你知道嘛` can carry that tone in either script. Read the whole turn to hear whether the speaker is asking or taking something for granted.
+
+| Use | Traditional Chinese | Simplified Chinese |
+| --- | --- | --- |
+| A direct question | 你知道嗎？ | 你知道吗？ |
+| An aside that appeals to shared understanding | 「因為，你知道嘛，那是電視。」 | “因为，你知道嘛，那是电视。” |
+
 ## Worked Example
 
 ### What does the person want others to recognize?
@@ -150,6 +159,8 @@ In everyday Taiwan writing, changing a sentence-final particle can change what t
 Read the previous line and the reply. A speaker who goes on to explain why something is unnecessary may already have given the answer. Someone waiting for confirmation may be asking a question. A question mark alone cannot decide between `嗎` and `嘛`. Check the recording when available, especially if the transcript’s punctuation conflicts with the exchange.
 
 When revising a batch, check where each word ends. Leave `必要` and `需要` followed by a particle out of the connective edit. Preserve verbatim source quotations. A passage translated into Chinese follows the register of the translation.
+
+Before delivery, check each occurrence of `你知道嘛`, `你知道嗎` and `你知道吗` in context, including translated quotations. Keep this review separate from the check for paired alternatives.
 
 ## Key Takeaways
 

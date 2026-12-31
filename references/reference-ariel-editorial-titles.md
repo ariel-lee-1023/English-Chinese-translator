@@ -1,6 +1,6 @@
 # Ariel’s Guide to Writing Your Own Titles
 
-**Format**: md | **Sections**: 24 | **Depth**: study | **Direction**: Both
+**Format**: md | **Sections**: 25 | **Depth**: study | **Direction**: Both
 
 **Source**: Ariel Lee, *Ariel’s Guide to Writing Your Own Titles*. These rules and examples come from Ariel’s editorial decisions recorded in the project instructions. The examples include rejected drafts, revisions and final choices. The author of each work supplies the argument. Ariel’s titles express her reading of it.
 
@@ -34,7 +34,7 @@ Favor clarity on the first reading over brevity. Read each title without the bod
 
 **Every editorial title and subtitle must express one judgment that stands on its own. Defensive writing is prohibited in both languages.** Read each version without its companion, series name, byline or body. A reader must be able to say what the author asserts about whom or what. Reject a topic label, a bare noun phrase, an unanswered prompt or a reply that depends on an unstated objection. For a genuinely open question, state the tension the author establishes and leave the outcome open.
 
-**Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title).
+**Never put the author’s name in an editorial title or subtitle.** This applies to every author, every installment and both languages, even when the author writes about themselves. Leave the name in the byline. [State the judgment directly](#keeping-the-authors-name-out-of-the-title). For a [book review](#titling-a-book-review), the byline belongs to the reviewer. The writer under review may appear in the title as the subject of the judgment.
 
 **Never simplify away the reasoning behind a historical judgment or move it into a different debate.** [Keep the author’s historical question in view](#preserving-a-historical-judgment) when shortening the argument in either language.
 
@@ -97,13 +97,51 @@ In 〈誰之現代？誰之世界？〉, Liu Zhongjing discusses Alan Macfarlane
 
 - **Too general.** 「現代社會也有古老的根源」 leaves readers free to assume that England first had to abolish feudal liberties to acquire those features.
 - **A shift of question.** “What Other Societies Imported as Modernity Was the Feudal Liberty of Medieval England” compresses two claims into an equation. Readers can take it as a definition of modernity and miss what persisted in England.
-- **Revised.** **現代社會的核心特徵本就寓於英格蘭的封建自由（The Hallmarks of Modern Society Were Built into England’s Feudal Liberties）**. The words 本就寓於 and *were built into* tell the reader how the two fit together.
+- **For the passage on Macfarlane.** **現代社會的核心特徵本就寓於英格蘭的封建自由（The Hallmarks of Modern Society Were Built into England’s Feudal Liberties）**. The words 本就寓於 and *were built into* tell the reader how the two fit together. [What would this title leave out of the review as a whole?](#titling-a-book-review)
 
 Apply the same distinction in the body. In this review, 現代化 describes a process (*modernization*), 現代社會 names a social order (*modern society*), and 現代世界 denotes *the modern world*. Keep *modernity* where the author discusses 現代性. Neither the editor’s associations with the word nor its presence elsewhere in the text decides which term belongs in the title.
 
+### Titling a book review
+
+**「书评的标题得像书评的标题」**
+
+**A reader who already knows what the book says still has a reason to read the review. Put that reason in the title.** What did the reviewer notice that might change which book readers choose, how they read it or how far they trust it? Identify the work by its title or by pairing the writer with the subject. Try dropping “A Review of” or 「評」. Can a reader still tell which book is at issue and what the reviewer makes of it?
+
+#### What can the reviewer see by reading two books together?
+
+The title about England’s feudal liberties could stand over an account of Macfarlane’s own argument. It gives no hint that Liu Zhongjing is comparing two books. Both Chinese titles begin with 「現代世界的誕生」. Liu grants that C. A. Bayly’s global survey better lives up to the title. Which book does more to explain that birth?
+
+**麥克法蘭專寫英格蘭反比貝利遍論全球更能解釋現代世界的誕生（Macfarlane’s Focus on England Explains the Rise of the Modern World Better Than Bayly’s Global Survey）**
+
+「專寫英格蘭」 and 「遍論全球」 tell us how much ground each author covers. 「更能解釋」 tells us why Liu prefers the narrower study. **When a reviewer chooses between books, keep the standard that decides the choice.** When the reviewer recommends both, look for what earns them a place together.
+
+#### Can a title praise two books and still put readers off them?
+
+Theodore Roosevelt, “Two Noteworthy Books on Democracy,” *The Outlook*, November 18, 1914, pp. 648–651, on Herbert Croly’s *Progressive Democracy* and Walter Lippmann’s *Drift and Mastery*.
+
+**Rejected draft** · Croly and Lippmann’s Two Fine Books on Democracy Say Too Little About Why Reform Depends on Prosperity（克羅利與李普曼論民主的兩部佳作都沒說透改革為何離不開繁榮）
+
+Read the draft aloud without “fine,” or replace 「佳作」 with 「著作」. Almost nothing changes. The main assertion is still “say too little” or 「都沒說透」. A reformer looking for something to read has just been given a reason to pass over both books.
+
+Roosevelt opens by putting these books in a class of works that defy summary. Both writers recognize abuses without assuming that every change is an improvement. Toward the end he supplies an argument about paying for reform that he wishes both had developed. **Does the reservation change his advice to the reader?** He still urges reformers to read both books through and digest them.
+
+**Revised title** · **Every Reformer Should Read and Reread Croly and Lippmann on Democracy（克羅利與李普曼的兩部民主論著值得每個改革者反覆細讀）**
+
+“Every reformer” names the reader. “Read and reread” answers the opening claim that no summary will do. In Chinese the books come first and 「值得每個改革者反覆細讀」 carries the recommendation.
+
+**Weigh a reservation by what it changes.** Does it change who should read the book, what to read it for or which claims to trust? The length of the discussion and its place at the end can both mislead.
+
+#### What does the reviewer add?
+
+Finish “The book says …” and “What struck the reviewer was …” separately. In these three reviews by Liu Zhongjing, the second sentence leads to three different kinds of title.
+
+- **Where does the argument fail?** In his review of Barrington Moore Jr.’s *Social Origins of Dictatorship and Democracy*, Liu charges Moore with circular reasoning. 「先」 and 「再」 show how the assumption governs the choice of evidence. Liu expressly leaves open whether the conclusions might be true. **摩尔先假定各国革命可以相提并论再照这个假定挑选史料（Moore Assumes the Revolutions He Studies Are Comparable and Selects His Evidence Accordingly）**
+- **What makes the book worth reading on different terms?** Liu delights in Feng Zikai’s gifts as an essayist and finds his Van Gogh remarkably like Feng himself. One image conveys both the pleasure and the reservation. Chinese echoes 「作传」 in 「传神」. English lets the painter’s craft supply the turn. **丰子恺给梵高作传写得最传神的还是他自己（The Finest Portrait in Feng Zikai’s Life of Van Gogh Is a Self-Portrait）**
+- **Whose idea is it?** Reading 《两宋货币史》 leads Liu as far afield as the rival currencies of medieval Europe. 「想到」 and “reading … suggests” let the reviewer take that step. Opening with 「两宋货币史证明」 would give the book credit for the reviewer’s inference and present it as a proof. **从两宋货币史想到列国竞争何以有利于币值稳定（Reading Song Monetary History Suggests Why Competition Among States Favored Sound Money）**
+
 ### Finding the chapter’s own claim
 
-**Set the book title aside when drafting an editorial title.** After reading the whole chapter, ask what a reader would learn from it if it appeared as an independent essay. State in one sentence what the author claims about which subject and under what conditions. Then restore the book’s context and check the scope and attribution. Use a term from the book title whenever the chapter’s judgment requires it. Its prominence on the cover carries no weight either way.
+**When titling a chapter, set the book’s own title aside.** After reading the whole chapter, ask what a reader would learn from it if it appeared as an independent essay. State in one sentence what the author claims about which subject and under what conditions. Then restore the book’s context and check the scope and attribution. Use a term from the book title whenever the chapter’s judgment requires it. Its prominence on the cover carries no weight either way.
 
 Trace the argument from the opening problem through its decisive turns to the conclusion. Separate the phenomenon the book seeks to explain, the claim this chapter contributes, the evidence for it and the consequences the author draws. Ask which claim makes several otherwise distinct passages intelligible together. Try removing a vivid example, a named doctrine, a contrast or a memorable closing line. If the reasoning still holds, look for the judgment that gave that detail its significance. Keep any feature whose loss would change what the author says is happening or how it happens.
 
@@ -779,6 +817,7 @@ Once the full draft is ready, reopen this guide and review every editorial title
 8. **Reject false reversals (虛假轉折).** State whose expectation the outcome defeats and why it was warranted. If the tension disappears once the actors, interests or conditions are clear, recover the author's explanation. Apply this [test](#false-reversals) to both languages before saving and on readback.
 9. **Reject the [first-person plural](#first-person-plural-in-titles).** Check each language separately, including the series title, every subtitle and any opening headings that repeat the title. Repeat the check on the saved titles.
 10. **Could you have written this title without reading the work?** Restate each title in ordinary language, setting aside the author’s favorite expressions. Which words still convey [the author’s distinctive insight](#finding-the-most-productive-insight)? If only the tone identifies the author, return to the argument and choose again.
+11. **For a [book review](#titling-a-book-review), what judgment does the title lead a reader to expect?** Read the main assertion in each language on its own. Can you identify the book and distinguish what it says from what the reviewer thinks of it or draws from it? Compare that expectation with the whole review. Does the judgment have the same force and limits?
 
 Rewrite each title that fails and run the tests again on the replacement. Recheck the set if a revision changes how neighboring titles read. Deliver only when every title passes. If saving the work, read back the saved titles to confirm that the reviewed wording appears on every part.
 
