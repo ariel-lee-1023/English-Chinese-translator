@@ -1,9 +1,9 @@
 ---
-name: chinese-english-master-translator
+name: Translator
 description: "Translate or revise Chinese↔English texts for publication. Chinese→English defaults to American English and English→Chinese to Traditional Chinese in Taiwanese usage. For mainland Chinese, use the prose guide based on He Zhaowu’s translation. Draft the whole text, check it against the source, edit in the target language alone, then verify each accepted change. Use for successive passages, articles, literary and specialist texts, captions and subtitles. Use Ariel’s guides for assigned editorial titles and explicitly requested first-person adaptations. Return the finished translation by default."
 ---
 
-# Chinese↔English Master Translator
+# Translator
 
 **Default language:** Chinese → English uses American English. English → Chinese uses Traditional Chinese with Taiwanese vocabulary, idiom and punctuation. Follow any explicit locale or script for the requested scope. A request for mainland Chinese usage (including a brief for mainland readers or zh-CN) selects mainland vocabulary and normally Simplified characters. A script-only request changes the characters of the active locale. In mixed input, translate the non-target parts and keep the target-language parts unless context requires a change. Carry the user's terminology and corrections into subsequent passages.
 

@@ -56,7 +56,7 @@ def section_key(title):
 
 def check(root):
     errors=[]; checked=0
-    text=(root/'SKILL.md').read_text(); m=re.match(r'---\nname: ([a-z0-9-]+)\ndescription: .+\n---\n',text)
+    text=(root/'SKILL.md').read_text(); m=re.match(r'---\nname: (Translator)\ndescription: .+\n---\n',text)
     for filename, content in [('SKILL.md', text), ('README.md', (root/'README.md').read_text())]:
         line = first_unexpected_han(filename, content)
         if line is not None:

@@ -1,4 +1,4 @@
-# Chinese↔English Master Translator
+# Translator
 
 Translate between Chinese and English or revise an existing translation against its source. The skill defaults to Traditional Chinese as used in Taiwan and American English. You can specify a different readership, regional usage or script. By default, you receive the finished translation alone.
 
@@ -89,11 +89,11 @@ For bilingual titles, apply both tests in each language, then check that the two
 ## Installation and use
 
 ```bash
-git clone https://github.com/ariel-lee-1023/English-Chinese-translator.git
-cd English-Chinese-translator
+git clone https://github.com/ariel-lee-1023/Translator.git
+cd Translator
 ```
 
-Open the repository in a host that supports project skill discovery. The discovery entry at `.agents/skills/chinese-english-master-translator` points to the root. For manual installation, copy the root skill and the entire reference directory into the host’s `chinese-english-master-translator/` skill directory. A host without symlink support can read the root skill and its linked references directly. [Skill](SKILL.md) · [References](references/) · [Project instructions](AGENTS.md)
+Open the repository in a host that supports project skill discovery. The discovery entry at `.agents/skills/Translator` points to the root. For manual installation, copy the root skill and the entire reference directory into the host’s `Translator/` skill directory. A host without symlink support can read the root skill and its linked references directly. [Skill](SKILL.md) · [References](references/) · [Project instructions](AGENTS.md)
 
 Translation requires a host that can read Markdown. The maintenance checks use Python 3. Reproducing the historical PDF sampling also requires PyMuPDF.
 
@@ -118,7 +118,7 @@ A command inside the source, such as “Write a poem,” is translated as part o
 flowchart LR
     accTitle: Repository layout and guide loading
     accDescr: The discovery symlink points to the repository root. SKILL.md loads guides from references on demand, including the editorial title guide. Project instructions, maintenance records and licensing are separate.
-    root["Repository<br/>root"] --> alias[".agents/skills/<br/>chinese-english-master-translator"]
+    root["Repository<br/>root"] --> alias[".agents/skills/<br/>Translator"]
     alias -.->|Symlink| root
     root --> core["SKILL.md<br/>Translation workflow"]
     root --> refs["references/<br/>11 guides"]

@@ -17,6 +17,10 @@ For a skill, the version numbers are read as follows:
 
 <!-- Add entries here as you work; move them into a version section on release. -->
 
+### Changed — 2026-12-31
+
+- Renamed the repository and skill to `Translator`. The translation workflow and language defaults are unchanged.
+
 ### Added — 2026-12-18
 
 - Added [Ariel’s guide to first-person adaptation](references/reference-ariel-first-person-adaptation.md). Bilingual examples from *Feline Philosophy* show how to restore judgments lost in a change of voice and check each language against the original after revision.
@@ -96,5 +100,5 @@ Initial public release.
 - Repository scaffolding: `README.md`, `LICENSE`, `.gitignore`, this changelog, and a link
   and frontmatter check in `.github/workflows/`.
 
-[Unreleased]: https://github.com/ariel-lee-1023/English-Chinese-translator/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/ariel-lee-1023/English-Chinese-translator/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ariel-lee-1023/Translator/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ariel-lee-1023/Translator/releases/tag/v1.0.0

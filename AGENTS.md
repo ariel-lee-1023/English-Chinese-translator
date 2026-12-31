@@ -26,4 +26,4 @@ When a task calls for writing, revising or reviewing editorial titles or subtitl
 
 - Project author: Ariel Lee. Preserve the existing MIT notice and third-party attribution.
 - For repository maintenance, inspect `fidelity-ledger/` for provenance, coverage and actual validation results. Do not load it during ordinary translation.
-- Keep root `SKILL.md` and `references/` canonical; the `.agents/skills/chinese-english-master-translator` alias must resolve to the root. Preserve the translation-only default and Traditional Chinese/Taiwan usage requirements when extending references.
+- Keep root `SKILL.md` and `references/` canonical; the `.agents/skills/Translator` alias must resolve to the root. Preserve the translation-only default and Traditional Chinese/Taiwan usage requirements when extending references.
